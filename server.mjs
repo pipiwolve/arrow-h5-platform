@@ -22,8 +22,10 @@ import { createDeviceController } from './src/device-controller.mjs';
 import { catalogRows, summarizeCatalog } from './src/device-catalog.mjs';
 import { actionFromCall, classifyFrame, extractAction, functionResultFrame, visibleAgent } from './src/frames.mjs';
 import { topicImage, topicModel, topicView } from './src/topic.mjs';
-import { buildRole, visibleReply } from './src/roster.mjs';
+import { buildHomeDevicesVar, buildRole, visibleReply } from './src/roster.mjs';
 import { createGateway } from './mock/iot-gateway.mjs';
+import { setVariablesFrame } from './src/aiagent.mjs';
+import { untruthfulClaim } from './src/truthful.mjs';
 
 const ENV = loadEnv(ROOT);
 const PORT = Number(ENV.PORT || 8900);
@@ -32,7 +34,16 @@ const IOT_PORT = Number(ENV.IOT_PORT || 18901);
 const DEVICE_ROUTE = ENV.DEVICE_ROUTE === 'local' ? 'local' : 'cloud';
 // on = 本机补槽收窄（默认）；off = 纯云端，只校验；card = 云端填的那台排第一，出卡让人点。
 const FILL_MODE = ['off', 'card'].includes(ENV.DEVICE_FILL) ? ENV.DEVICE_FILL : 'on';
+// variables = 走百度原生动态变量 config.variables + [SET]:[VARIABLES]；roster = 旧模式（每轮 [T] 末尾硬拼【家庭设备】）
+const CONTEXT_MODE = ENV.CONTEXT_MODE === 'roster' ? 'roster' : 'variables';
 const PUBLIC_DIR = path.join(ROOT, 'public');
+// 可选：上线前在实例级验证新模板 / 新人设，不改控制台里的应用绑定。
+//   CFG_FUNCTION_TEMPLATE_ID=1147  CFG_ROLE_PROMPT_FILE=docs/人设/角色.txt
+// 两个都不配时，完全使用控制台里的应用配置。
+const INSTANCE_OVERRIDES = {
+  functionTemplateId: Number(ENV.CFG_FUNCTION_TEMPLATE_ID) || '',
+  rolePrompt: ENV.CFG_ROLE_PROMPT_FILE ? fs.readFileSync(path.resolve(ROOT, ENV.CFG_ROLE_PROMPT_FILE), 'utf8') : '',
+};
 
 const brtc = {
   appid: ENV.BRTC_APPID || '',
@@ -52,13 +63,15 @@ const audit = createAudit(createStore({ file: path.join(STATE_DIR, 'audit.jsonl'
 const journal = createJournal(createStore({ file: path.join(STATE_DIR, 'cards.jsonl') }));
 const gate = createGate({ scenario: SCENARIO, devices: DEVICES.devices });
 
-const gateway = IOT_MODE === 'mock'
-  ? createGateway({
+let gateway = null;
+if (IOT_MODE === 'mock') {
+  const { createGateway } = await import('./mock/iot-gateway.mjs');
+  gateway = createGateway({
     commands: SCENARIO.commands,
     fixture: DEVICES,
     log: (kind, msg) => console.log(`[iot:${kind}] ${msg}`),
-  })
-  : null;
+  });
+}
 
 const iot = createIotClient({
   baseUrl: IOT_MODE === 'mock' ? `http://127.0.0.1:${IOT_PORT}` : ENV.IOT_BASE_URL,
@@ -139,11 +152,38 @@ function credentialsReady() {
   return Boolean(brtc.appid && brtc.ak && brtc.sk && brtc.licKey);
 }
 
+const STARTER_BY_CMD = {
+  switch_watering: (name) => `${name}冲一下水`,
+  switch_night_light: (name) => `打开${name}夜灯`,
+  switch_warm_air: (name) => `打开${name}暖风`,
+  switch_auto_closing: (name) => `打开${name}自动翻盖`,
+  switch_auto_oiling_porcelain: (name) => `${name}自动润瓷有什么用`,
+};
+
+// 首页推荐词只推荐现在办得成的事：按在线设备的适配能力生成，离线设备和会被误触发的句子不上首页。
+// IoT 慢或不可用时不能拖慢页面加载：最多等 1.5 秒，拿不到就用写死的推荐词。
+async function starters() {
+  const live = await Promise.race([liveDevices(), new Promise((resolve) => setTimeout(() => resolve(null), 1500))]);
+  const rows = live?.ok ? deviceRows(live).filter((row) => row.onlineStatus) : [];
+  const byDevice = new Map();
+  for (const row of rows) {
+    const short = row.deviceTagName && row.deviceTagName.length <= 4 ? row.deviceTagName : row.category;
+    const list = (row.capability || []).map((cmd) => STARTER_BY_CMD[cmd]?.(short) || '').filter(Boolean);
+    if (list.length) byDevice.set(row.deviceName, [...new Set(list)]);
+  }
+  const picked = [];
+  for (let i = 0; i < 4 && picked.length < 5; i++) {
+    for (const list of byDevice.values()) if (list[i] && picked.length < 5) picked.push(list[i]);
+  }
+  if (!picked.length) return SCENARIO.starters.map((item) => (typeof item === 'string' ? item : item.text)).filter(Boolean);
+  return [...picked, '我家里有哪些设备', '马桶不出水了，要报修'].slice(0, 6);
+}
+
 const routes = {
   async 'GET /api/config'() {
     return {
       brand: SCENARIO.brand,
-      starters: SCENARIO.starters.map((item) => (typeof item === 'string' ? item : item.text)).filter(Boolean),
+      starters: await starters(),
       ready: credentialsReady(),
       missing: ['BRTC_APPID', 'BRTC_AK', 'BRTC_SK', 'BRTC_LICKEY'].filter((k) => !ENV[k]),
       iotMode: IOT_MODE,
@@ -153,6 +193,7 @@ const routes = {
       homeId: SCENARIO.iot.homeId,
       voice: true,
       deviceRoute: DEVICE_ROUTE,
+      contextMode: CONTEXT_MODE,
       singleDeviceMode: ENV.DEVICE_SINGLE === 'card' ? 'card' : 'auto',
       deviceFill: FILL_MODE,
       deviceCard: FILL_MODE === 'card',
@@ -162,7 +203,13 @@ const routes = {
 
   async 'GET /api/roster'() {
     const live = await liveDevices(true);
-    return { text: buildRole({ scenario: SCENARIO, devices: DEVICES.devices, live }) };
+    const homeDevices = buildHomeDevicesVar({ scenario: SCENARIO, devices: DEVICES.devices, live });
+    return {
+      mode: CONTEXT_MODE,
+      text: buildRole({ scenario: SCENARIO, devices: DEVICES.devices, live }),
+      variables: { home_devices: homeDevices },
+      setFrame: setVariablesFrame({ home_devices: homeDevices }),
+    };
   },
 
   async 'POST /api/session'(req) {
@@ -170,8 +217,19 @@ const routes = {
       return { status: 400, body: { error: 'BRTC 四件套未配齐，见 .env.example' } };
     }
     const { title } = await readBody(req);
-    const opened = await sessions.open({ title });
-    return opened;
+    let variables;
+    if (CONTEXT_MODE === 'variables') {
+      const live = await liveDevices(true);
+      variables = {
+        home_devices: buildHomeDevicesVar({ scenario: SCENARIO, devices: DEVICES.devices, live }),
+      };
+    }
+    const opened = await sessions.open({ title, variables, overrides: INSTANCE_OVERRIDES });
+    return {
+      ...opened,
+      contextMode: CONTEXT_MODE,
+      ...(variables ? { variables, setVariablesFrame: setVariablesFrame(variables) } : {}),
+    };
   },
 
   async 'GET /api/session'(req, _res, url) {
@@ -220,10 +278,11 @@ const routes = {
       if (!parsed.call) return { parsed: { kind: 'function', ignored: true }, cards: [] };
       const action = actionFromCall(parsed.call);
       if (!action) {
+        // 回执里的话会被云端直接播给用户，所以只能写给用户看的话，不能写函数名。
         const reply = functionResultFrame({
           sessionId: parsed.call.sessionId,
           result: 'error',
-          message: `未接入的意图：${parsed.call.name || '空'}`,
+          message: '这个功能我这边还做不了。',
         });
         return { parsed: { kind: 'function', name: parsed.call.name }, reply, cards: [] };
       }
@@ -234,6 +293,7 @@ const routes = {
       const spoken = String(parsed.call.userText || userText || latestText).trim();
       const turnGen = Number.isFinite(Number(bodyTurn)) ? Number(bodyTurn) : sessions.currentTurn(sessionId);
       const isCurrent = () => !turnGen || sessions.currentTurn(sessionId) === turnGen;
+      sessions.noteFunction(sessionId, turnGen);
       if (!isCurrent()) return { superseded: true, cards: [] };
       const finished = DEVICE_ROUTE === 'cloud' && action.action === 'device.control'
         ? await deviceController.prepare({
@@ -276,6 +336,18 @@ const routes = {
     const asked = String(userText || '').trim();
     if (asked) sessions.noteUserText(sessionId, asked);
     const turnGen = Number.isFinite(Number(bodyTurn)) ? Number(bodyTurn) : sessions.currentTurn(sessionId);
+    // 助手没调用函数却声称正在操作：这一轮没见过函数调用，回复里却在说「正在帮你打开」。
+    // 等 1.5 秒看有没有函数调用跟上来（有的模型会先说一句再调用）；没有就不显示、不播这句，换成一句如实的话。
+    if (!sessions.hadFunction(sessionId, turnGen)) {
+      const say = untruthfulClaim(clean);
+      if (say) {
+        await new Promise((resolve) => setTimeout(resolve, 1500));
+        if (!sessions.hadFunction(sessionId, turnGen)) {
+          await audit.append({ kind: 'untruthful.claim', actor: 'app-user', sessionId, level: 'L', decision: 'DENY', result: 'REJECTED', text: clean.slice(0, 120) });
+          return redact({ parsed: { kind: 'agent', text: '', partial: false }, untruthful: true, say, cards: [] });
+        }
+      }
+    }
     // 云端设备控制只接受 Function Call；问答中的示例 JSON 不触发 IoT。
     const allowedAction = DEVICE_ROUTE === 'cloud' && action?.action === 'device.control' ? null : action;
     const finished = await turn.finish({ sessionId, action: allowedAction, userText: asked, fill: FILL_MODE });
