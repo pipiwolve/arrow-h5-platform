@@ -311,6 +311,18 @@ assert.deepEqual(env.scenes[0].actionList, [{ deviceName: single.devices[1].devi
 assert.equal(out.spoken, '好的，定时场景已经建好。');
 cases.push('定时场景端到端：语义动作翻成指令、设备由后端收窄、触发条件原样下发');
 
+env = setup(single);
+out = await env.controller.prepare(input({ action: 'device.control', targets: [{}] }, { userText: '暖风太热了' }));
+assert.equal(out.state, 'NOT_CONTROL');
+assert.equal(out.spoken, '温度、亮度这类设置请在箭牌App里调节。');
+assert.equal(env.controls.length, 0);
+out = await env.controller.prepare(input({ action: 'device.control', feature: 'warm_air', operation: 'off', targets: [{}] }, { userText: '暖风太热了', sessionId: 'session-hot' }));
+assert.equal(out.state, 'NOT_CONTROL');
+out = await env.controller.prepare(input({ action: 'device.control', feature: 'night_light', operation: 'on', targets: [{}] }, { userText: '夜灯太亮了，晚上刺眼', sessionId: 'session-bright' }));
+assert.equal(out.state, 'NOT_CONTROL');
+assert.equal(env.controls.length, 0);
+cases.push('温度/亮度等设置类抱怨即使被模型路由进 control_device 也不下发，直接提示去 App 设置');
+
 {
   const cases2 = [
     ['好的，正在帮你打开浴霸暖风。', '这一步我还没有做。想开的话，直接对我说“打开浴霸暖风”就行。'],

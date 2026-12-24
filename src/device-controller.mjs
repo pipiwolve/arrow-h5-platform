@@ -36,6 +36,8 @@ export function createDeviceController({ scenario, devices, liveDevices, gate, t
     let line = '没听清你想让我做什么，可以再说一遍吗？';
     if (reason.startsWith('小冲')) {
       line = '小冲我这边还做不了，暂时只能大冲。';
+    } else if (reason.startsWith('这是温度、亮度或定时')) {
+      line = '温度、亮度这类设置请在箭牌App里调节。';
     } else if (reason.startsWith('冲水不能关闭')) {
       line = /不用|别|不要|不冲|取消|算了/.test(said) ? '好的，这次不冲水。' : '冲水只能冲，没有关闭，这次没有操作。';
     } else if (reason.startsWith('这是使用方法') && what) {
