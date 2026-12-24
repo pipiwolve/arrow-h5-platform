@@ -37,6 +37,8 @@ const MODE_VALUES = { 臀洗: '1', 妇洗: '2', 1: '1', 2: '2', 一: '1', 二: '
 export function parseNumberText(input) {
   const raw = String(input ?? '').trim();
   if (!raw) return '';
+  // 负数（模型偶尔把“十一档”误填成 -1）不能抽成正数去反推合法档位。
+  if (/^[-−－]/.test(raw)) return '';
   const ascii = raw.match(/\d+/);
   if (ascii) return ascii[0];
   const seg = (raw.match(/[零〇一二两三四五六七八九十]+/) || [''])[0];

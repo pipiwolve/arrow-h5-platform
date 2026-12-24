@@ -30,7 +30,15 @@ const ASK = /要不要|需要帮|是否要|要我帮|需要我帮|要不要我|�
 const METHOD = /怎么(?:开|关|关闭|打开|调|用|设置|操作|弄|修)|如何|怎样|说明书|是什么|什么意思|为什么|原因|哪里|先查/;
 const KNOWLEDGE_TOKEN = /[A-Za-z]+\d+/; // AKB1357、FLM0814、E8 等型号或故障代号
 const KNOWLEDGE_CUE = /故障代码|错误代码|说明书|是什么意思|什么意思|代表什么|什么含义|什么原因|是什么故障|先查|哪里|多少/;
-const MALFUNCTION_CUE = /坏了|坏掉|失灵|失效|不好用|不能用|无法使用|没反应|没有反应|没任何反应|不工作|不出水|不冲水|冲不了水|不加热|不热|漏水|报修|维修|故障|出问题|不正常/;
+const MALFUNCTION_CUE = /坏了|坏掉|失灵|失效|不好用|不能用|无法使用|没反应|没有反应|没任何反应|不工作|不出水|不冲水|冲不了水|不加热|不制热|不热|不亮|不喷水|不烘干|不吹风|不出风|不能开机|开不了机|漏水|报警|滴滴|异响|响个不停|卡住|卡死|停不下来|报修|维修|故障|出问题|不正常/;
+// 明确表达“我要报修/要保修”时走报修；问“怎么报修/保修多久/在哪报修”属于方法或政策问答，不弹报修卡。
+const REPAIR_REQUEST = /我要报修|帮我报修|给我报修|要报修|我要保修|帮我保修/;
+const REPAIR_METHOD = /怎么报修|如何报修|怎样报修|报修流程|怎么申请|如何申请|在哪(?:里)?报修|哪里报修|去哪(?:里)?报修|怎么联系|保修期|保修多久|保修几年/;
+// 用户原话里没有逐字出现某个功能别名、但明确点到了该功能的部位/对象时，也算提到了这个功能。
+// 只用于“不张冠李戴”校验：例如说“脚还没碰到就翻盖”同时出现 脚（脚触感应）和 翻盖（自动翻盖），
+// 模型给 kicking 不应被当成张冠李戴。
+const FEATURE_MENTION_HINTS = { kicking: /脚/ };
+const EXPLICIT_KICK = /脚感|脚触|脚扫|脚踢|用脚|脚一|脚还|脚没|脚碰|脚靠|脚伸/;
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
 // 不属于已支持可控功能的抱怨对象：无法靠关闭/执行某个已支持功能解决，不弹建议卡。
 // 注意不能只写“离座”：模型会用“离座感应太灵敏”描述自动翻盖，真正表外的是“离座冲水/离座智感冲水”。
@@ -177,26 +185,40 @@ export function decideSuggest(tag, { userText = '', answerText = '', scenario } 
   if (!value || !spec.values.includes(String(value).toLowerCase())) return { accept: false, reason: 'value-not-allowed' };
   const msg = String(tag.message || '');
   const answer = String(answerText || '');
-  const body = msg || answer;
-  if (!body) return { accept: false, reason: 'empty-message' };
+  if (!msg && !answer) return { accept: false, reason: 'empty-message' };
   const label = FEATURE_LABELS[feature] || spec.desc || feature;
   const aliases = [...featureAliases(feature), spec.desc, label].filter(Boolean);
-  if (!aliases.some((a) => body.includes(a))) return { accept: false, reason: 'function-mismatch' };
-  if (/或者|或是|还是/.test(body)) return { accept: false, reason: 'ambiguous' };
-  if (UNSUPPORTED_TARGET.test(body)) return { accept: false, reason: 'unsupported-target' };
+  const hasAlias = (t) => aliases.some((a) => t.includes(a));
+  // 模型偶尔把 tag.message 直接写成用户原话、把真正的问句写在正文里：优先取既提到功能又在询问的那段。
+  const body = (msg && hasAlias(msg)) ? msg : (answer && hasAlias(answer) ? answer : (msg || answer));
+  if (!hasAlias(body)) return { accept: false, reason: 'function-mismatch' };
+  for (const t of [msg, answer]) {
+    if (!t) continue;
+    if (/或者|或是|还是/.test(t)) return { accept: false, reason: 'ambiguous' };
+    if (UNSUPPORTED_TARGET.test(t)) return { accept: false, reason: 'unsupported-target' };
+  }
   if (UNSUPPORTED_TARGET.test(String(userText || ''))) return { accept: false, reason: 'unsupported-target' };
   // 用户原话里已经明确提到另一个受控功能时，标签不能张冠李戴到别的功能上（例如说暖风却给自动翻盖）。
+  // 大冲/小冲是同一类冲水动作的两种档位，抱怨小冲效果差时改建议大冲不算张冠李戴。
   const asked = String(userText || '');
-  const mentioned = [...commands.values()].filter((c) => {
+  let mentioned = [...commands.values()].filter((c) => {
     const keys = [...featureAliases(c.feature), FEATURE_LABELS[c.feature]].filter(Boolean);
-    return keys.some((k) => asked.includes(k));
+    const hint = FEATURE_MENTION_HINTS[c.feature];
+    return keys.some((k) => asked.includes(k)) || (hint ? hint.test(asked) : false);
   }).map((c) => c.feature);
-  if (mentioned.length && !mentioned.includes(feature)) return { accept: false, reason: 'feature-user-mismatch' };
+  // 用户明确说了脚感/脚触/脚扫/用脚等脚部动作时，“翻盖”只是被触发的动作，不再算用户点名了自动翻盖/翻盖。
+  if (EXPLICIT_KICK.test(asked) && mentioned.includes('kicking')) {
+    mentioned = mentioned.filter((f) => f !== 'auto_closing' && f !== 'lid_flip');
+  }
+  const flushPair = new Set(['watering', 'small_flush']);
+  const onlyFlushSibling = flushPair.has(feature) && mentioned.length > 0 && mentioned.every((f) => flushPair.has(f));
+  if (mentioned.length && !mentioned.includes(feature) && !onlyFlushSibling) return { accept: false, reason: 'feature-user-mismatch' };
   if (METHOD.test(asked)) return { accept: false, reason: 'method-question' };
-  const hasAsk = ASK.test(msg) || ASK.test(answer);
-  if (!hasAsk) return { accept: false, reason: 'no-question' };
+  const msgAsk = ASK.test(msg) && hasAlias(msg);
+  const answerAsk = ASK.test(answer) && hasAlias(answer);
+  if (!ASK.test(msg) && !ASK.test(answer)) return { accept: false, reason: 'no-question' };
   if (CLAIMED_DONE.test(msg)) return { accept: false, reason: 'claimed-done' };
-  const question = ASK.test(msg) ? msg : answer;
+  const question = msgAsk ? msg : (answerAsk ? answer : (ASK.test(msg) ? msg : answer));
   let confirmText;
   if (feature === 'watering') confirmText = '大冲一下';
   else if (feature === 'small_flush') confirmText = '小冲一下';
@@ -227,6 +249,7 @@ export function decideRepair(tag, { userText = '' } = {}) {
   const text = String(userText || '').trim();
   if (!text) return { accept: false, reason: 'no-user-text' };
   if (KNOWLEDGE_TOKEN.test(text) || KNOWLEDGE_CUE.test(text)) return { accept: false, reason: 'knowledge-question' };
+  if (REPAIR_METHOD.test(text) && !REPAIR_REQUEST.test(text)) return { accept: false, reason: 'method-question' };
   if (!MALFUNCTION_CUE.test(text)) return { accept: false, reason: 'no-malfunction' };
   return { accept: true };
 }

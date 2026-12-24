@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { classifyFrame } from './frames.mjs';
+import { commandForFeature, normalizeParamValue } from './device-catalog.mjs';
 import {
   cardsFromTag, decideRepair, decideSuggest, normalizeTag, parseTag, parseTagText, stripTagJson,
 } from './tags.mjs';
@@ -91,15 +92,33 @@ assert.equal(ds(mkSuggest('auto_lid', 'off', '在箭牌App里设置自动翻盖�
 assert.equal(ds(mkSuggest('auto_lid', 'off', '在箭牌App里设置自动翻盖功能。'), { userText: '自动翻盖老是自己开' }).reason, 'no-question');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '已为您关闭自动翻盖，要不要帮你再检查？'), { userText: '自动翻盖太灵敏了' }).reason, 'claimed-done');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '翻盖动静太大影响睡眠。'), { userText: '翻盖动静太大', answerText: '翻盖动静太大影响睡眠，要不要帮你把自动翻盖关掉？' }).accept, true);
+// 原话同时出现“脚”和“翻盖”时，建议脚触感应不能被当成张冠李戴；建议自动翻盖也不能无视脚部动作。
+assert.equal(ds(mkSuggest('kicking', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '脚还没碰到呢就自己翻盖，太灵敏了' }).accept, true);
+assert.equal(ds(mkSuggest('kicking', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '用脚扫一下就乱翻盖，老误触发' }).accept, true);
+assert.equal(ds(mkSuggest('auto_closing', 'off', '自动翻盖太灵敏了，要不要帮你把自动翻盖关掉？'), { userText: '脚感太灵敏了，走过去就翻盖' }).reason, 'feature-user-mismatch');
+// tag.message 误写成用户原话时，正文里的问句仍然可以承担建议卡话术；大冲/小冲可互为替代建议。
+const smallFlushComplaint = mkSuggest('watering', 'on', '小冲每次都冲不干净，真麻烦', {});
+const sf = ds(smallFlushComplaint, { userText: '小冲每次都冲不干净，真麻烦', answerText: '小冲力度可能不够，要不要帮你把马桶调成大冲试试？' });
+assert.equal(sf.accept, true);
+assert.equal(sf.feature, 'watering');
+assert.equal(sf.question, '小冲力度可能不够，要不要帮你把马桶调成大冲试试？');
 
 // 5) deviceRepair 兜底：用户在说自家设备故障/要报修；问故障代号、型号、说明书知识时不弹卡。
-for (const text of ['马桶不冲水了', '座圈不加热了', '马桶操作没反应了', '马桶坏了', '我要报修', '帮我报修', '马桶冲不了水了', '座圈一直不热，是不是坏了', '按了按钮没任何反应', '马桶好像出故障了']) {
+for (const text of ['马桶不冲水了', '座圈不加热了', '马桶操作没反应了', '马桶坏了', '我要报修', '帮我报修', '马桶冲不了水了', '座圈一直不热，是不是坏了', '按了按钮没任何反应', '马桶好像出故障了', '夜灯不亮了', '马桶一直滴滴报警响个不停']) {
   assert.equal(decideRepair(parsedText.tag, { userText: text }).accept, true, '应接受报修：' + text);
 }
-for (const text of ['AKB1357显示E8是什么故障', 'E8故障代码代表什么', 'AKB1357显示E8是什么意思', '法恩莎FLM0814夜灯不亮先查哪里', '自动翻盖怎么关', 'E8是什么']) {
+for (const text of ['AKB1357显示E8是什么故障', 'E8故障代码代表什么', 'AKB1357显示E8是什么意思', '法恩莎FLM0814夜灯不亮先查哪里', '自动翻盖怎么关', 'E8是什么', '怎么报修', '箭牌马桶保修期几年']) {
   assert.equal(decideRepair(parsedText.tag, { userText: text }).accept, false, '不应弹报修卡：' + text);
 }
+assert.equal(decideRepair(parsedText.tag, { userText: '怎么报修' }).reason, 'method-question');
+assert.equal(decideRepair(parsedText.tag, { userText: '马桶坏了，帮我报修一下' }).accept, true);
 assert.equal(decideRepair({ type: 'suggestControl', message: 'x' }, { userText: '马桶坏了' }).accept, false);
+// 负数不能被抽成正数档位（模型把“十一档”误填 -1 时应按越界拒绝，而不是当成 1 档执行）。
+const seatSpec = commandForFeature('seat_heat', scenario.commands);
+assert.equal(normalizeParamValue(seatSpec, 'gear', '-1', '把座温调到十一档'), '-1');
+assert.notEqual(normalizeParamValue(seatSpec, 'gear', '-1', '把座温调到十一档'), '1');
+assert.equal(normalizeParamValue(seatSpec, 'gear', '十一档', ''), '十一档');
+assert.equal(normalizeParamValue(seatSpec, 'gear', '五档', ''), '5');
 
 // 6) 卡片生成：建议卡（全功能）/维修服务卡；未过兜底的不出卡。
 const suggestCard = cardsFromTag(suggestRaw, { scenario, userText: '马桶总是自动翻盖怎么办' });
