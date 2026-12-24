@@ -12,7 +12,7 @@ export const SUGGEST_FEATURES = {
 
 const TAG_PREFIX = /^\[E\]:\[TAG_MSG\]:?/;
 const XCUSTOM_MARK = /\{\s*"XCUSTOM"\s*:/;
-const ASK = /要不要|需要帮|是否要|要我帮|需要我帮|帮你把|要不要我/;
+const ASK = /要不要|需要帮|是否要|要我帮|需要我帮|要不要我|帮你把|帮您把|把[^，。！？?]{1,16}(?:关掉|关闭|打开|开启)[^。！!]{0,8}[吗么]/;
 // 方法/知识问句（“怎么办”是求助，不算方法问句）。
 const METHOD = /怎么(?:开|关|关闭|打开|调|用|设置|操作|弄|修)|如何|怎样|说明书|是什么|什么意思|为什么|原因|哪里|先查/;
 const KNOWLEDGE_TOKEN = /[A-Za-z]+\d+/; // AKB1357、FLM0814、E8 等型号或故障代号

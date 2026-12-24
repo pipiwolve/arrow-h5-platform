@@ -52,6 +52,7 @@ assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","messag
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"说明书未记载其他调整方法。要不要帮你把自动翻盖关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动冲水太频繁了怎么办' }).reason, 'unsupported-target');
 assert.equal(decideSuggest(suggest, { userText: '暖风太热了' }).reason, 'unsupported-target');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要不要帮你把自动翻盖或者脚触感应关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动冲水太频繁了怎么办' }).reason, 'ambiguous');
+assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要把夜灯关掉吗？这样就不会影响您睡觉了。","control":{"cmd":"night_light","value":"off","functionName":"夜灯"}}}'), { userText: '马桶夜灯一直亮着，睡觉都不舒服' }).accept, true);
 assert.equal(decideSuggest(suggest, { userText: '自动翻盖怎么关闭' }).reason, 'method-question');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"在箭牌App里设置自动翻盖功能。","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动翻盖怎么关' }).reason, 'method-question');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"在箭牌App里设置自动翻盖功能。","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动翻盖老是自己开' }).reason, 'no-question');
