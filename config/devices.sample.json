@@ -1,0 +1,37 @@
+{
+  "_note": "本地 mock 模式的示例设备目录，不对应真实家庭。接入真实 IoT 后由设备列表接口返回，本文件只用于无设备环境下跑通页面与交互。",
+  "homeId": 1,
+  "devices": [
+    {
+      "deviceName": "DEMO_TOILET_01",
+      "categoryCode": "01",
+      "deviceTagName": "示例智能坐便器",
+      "onlineStatus": 1,
+      "room": "主卫",
+      "capability": [
+        "switch_watering",
+        "switch_night_light",
+        "switch_auto_closing",
+        "switch_kicking",
+        "switch_auto_oiling_porcelain",
+        "switch_onoff"
+      ]
+    },
+    {
+      "deviceName": "DEMO_BATH_HEATER_01",
+      "categoryCode": "02",
+      "deviceTagName": "示例智能浴霸",
+      "onlineStatus": 1,
+      "room": "主卫",
+      "capability": ["switch_warm_air"]
+    },
+    {
+      "deviceName": "DEMO_MIRROR_01",
+      "categoryCode": "06",
+      "deviceTagName": "示例智能镜柜",
+      "onlineStatus": 0,
+      "room": "主卫",
+      "capability": ["switch_night_light", "switch_onoff"]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-// 场景配置。指令、风险、人设与 Agent API demo 共用同一份口径，
-// 设备清单直接读「箭牌demo打通」，避免两套名单漂开。
+// 场景配置：指令表、风险规则、人设与设备目录。
+// 设备目录优先读 IOT_FIXTURE_FILE；未设置时读仓库内置的 config/devices.sample.json（仅用于 mock/演示）。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,12 +15,10 @@ for (const k of ['id', 'brand', 'iot', 'agent', 'policy', 'commands', 'repair'])
 
 const ENV = loadEnv(ROOT);
 if (ENV.IOT_HOME_ID) SCENARIO.iot.homeId = Number(ENV.IOT_HOME_ID);
-const FIXTURE = (process.env.IOT_FIXTURE || ENV.IOT_FIXTURE) === 'real' ? 'real' : 'demo';
-const fixtureName = FIXTURE === 'real' ? 'devices.real.json' : 'devices.json';
 const fixtureFile = ENV.IOT_FIXTURE_FILE
   ? path.resolve(ROOT, ENV.IOT_FIXTURE_FILE)
-  : path.join(ROOT, '..', '箭牌demo打通', 'iot', fixtureName);
+  : path.join(ROOT, 'config', 'devices.sample.json');
 if (!fs.existsSync(fixtureFile)) throw new Error(`找不到设备清单：${fixtureFile}`);
 
 export const DEVICES = JSON.parse(fs.readFileSync(fixtureFile, 'utf8'));
-export const FIXTURE_NAME = ENV.IOT_FIXTURE_FILE ? path.basename(fixtureFile, '.json') : FIXTURE;
+export const FIXTURE_NAME = path.basename(fixtureFile, '.json');

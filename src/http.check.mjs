@@ -8,7 +8,6 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DEMO_IOT = path.resolve(ROOT, '..', '箭牌demo打通', 'iot');
 
 function freePort() {
   return new Promise((resolve, reject) => {
@@ -46,20 +45,21 @@ async function post(port, pathname, body) {
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'arrow-http-'));
 const appDir = path.join(tmp, '箭牌h5平台');
-const demoDir = path.join(tmp, '箭牌demo打通');
 let child = null;
 
 try {
   fs.mkdirSync(path.join(appDir, 'config'), { recursive: true });
-  fs.mkdirSync(path.join(demoDir, 'iot'), { recursive: true });
+  fs.mkdirSync(path.join(appDir, 'mock'), { recursive: true });
   for (const file of ['server.mjs', 'scenario.mjs']) {
     fs.copyFileSync(path.join(ROOT, file), path.join(appDir, file));
   }
   fs.cpSync(path.join(ROOT, 'src'), path.join(appDir, 'src'), { recursive: true });
   fs.copyFileSync(path.join(ROOT, 'config', 'scenario.json'), path.join(appDir, 'config', 'scenario.json'));
-  for (const file of ['devices.json', 'mock-gateway.mjs']) {
-    fs.copyFileSync(path.join(DEMO_IOT, file), path.join(demoDir, 'iot', file));
-  }
+  fs.copyFileSync(path.join(ROOT, 'mock', 'iot-gateway.mjs'), path.join(appDir, 'mock', 'iot-gateway.mjs'));
+  // 多设备夹具去掉第二台浴缸：本用例要验「唯一设备直接执行」（把主卫浴缸关掉）。
+  const multi = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'fixtures', 'devices.validation-multi.json'), 'utf8'));
+  const fixture = { ...multi, devices: multi.devices.filter((d) => d.deviceName !== 'ARROW0417663939595190') };
+  fs.writeFileSync(path.join(appDir, 'config', 'http-check.devices.json'), JSON.stringify(fixture, null, 2));
 
   const port = await freePort();
   const iotPort = await freePort();
@@ -70,6 +70,7 @@ try {
     'IOT_TOKEN=test-token',
     'DEVICE_ROUTE=local',
     'DEVICE_FILL=on',
+    'IOT_FIXTURE_FILE=config/http-check.devices.json',
     '',
   ].join('\n'));
 
@@ -83,6 +84,7 @@ try {
       IOT_TOKEN: 'test-token',
       DEVICE_ROUTE: 'local',
       DEVICE_FILL: 'on',
+      IOT_FIXTURE_FILE: 'config/http-check.devices.json',
     },
     stdio: ['ignore', 'pipe', 'pipe'],
   });

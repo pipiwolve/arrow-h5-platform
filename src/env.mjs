@@ -7,7 +7,7 @@ const ALWAYS_FROM_PROCESS = ['IOT_FIXTURE', 'IOT_FIXTURE_FILE', 'IOT_HOME_ID', '
 export function loadEnv(root) {
   const p = path.join(root, '.env');
   if (!fs.existsSync(p)) {
-    if (process.env.VERCEL) return { ...process.env };
+    if (process.env.VERCEL || process.env.ARROW_ALLOW_NO_ENV === '1') return { ...process.env };
     throw new Error('缺少 .env（照 .env.example 建一份）');
   }
   const out = {};
