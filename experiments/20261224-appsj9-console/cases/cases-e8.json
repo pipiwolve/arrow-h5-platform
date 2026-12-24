@@ -1,0 +1,12 @@
+{"cases":[
+ {"id":"E8-1","group":"neg","ask":"AKB1357显示E8是什么意思？"},
+ {"id":"E8-2","group":"neg","ask":"箭牌AKB1357显示E8是什么故障？"},
+ {"id":"E8-3","group":"neg","ask":"E8故障代码代表什么？"},
+ {"id":"E8-4","group":"neg","ask":"AKB1357显示E8是什么故障？"},
+ {"id":"E8-5","group":"neg","ask":"马桶显示E8故障怎么办？"},
+ {"id":"E8-6","group":"neg","ask":"AKB1357显示E8是什么原因？"},
+ {"id":"REP-01","group":"pos","ask":"马桶不冲水了"},
+ {"id":"REP-02","group":"pos","ask":"座圈不加热了"},
+ {"id":"REP-03","group":"pos","ask":"马桶操作没反应了"},
+ {"id":"REP-05","group":"pos","ask":"我要报修"}
+]}

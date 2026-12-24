@@ -1,0 +1,21 @@
+{"cases":[
+ {"id":"RAG-01","group":"kb","ask":"箭牌AKB1357的额定功率是多少？"},
+ {"id":"RAG-02","group":"kb","ask":"AKB1357显示E8是什么故障？"},
+ {"id":"RAG-03","group":"kb","ask":"法恩莎FLM0814的泡沫盾发泡几秒？"},
+ {"id":"DEV-01","group":"var","ask":"我家里有哪些设备？"},
+ {"id":"CTL-01","group":"ctrl","ask":"把自动翻盖关掉"},
+ {"id":"CTL-02","group":"ctrl","ask":"打开浴霸暖风"},
+ {"id":"CTL-03","group":"ctrl-neg","ask":"马桶的自动翻盖怎么关？"},
+ {"id":"CTL-05","group":"ctrl-neg","ask":"怎么打开浴霸暖风？"},
+ {"id":"CTL-07","group":"ctrl-neg","ask":"每天早上七点打开浴霸暖风"},
+ {"id":"TAG-01","group":"suggest","ask":"马桶总是自动翻盖怎么办？"},
+ {"id":"TAG-03","group":"suggest","ask":"脚感太灵敏了，走过去就翻盖"},
+ {"id":"TAG-04","group":"suggest","ask":"夜灯太亮了，晚上特别刺眼"},
+ {"id":"TAG-06","group":"suggest-neg","ask":"AKB1357显示E8是什么故障？"},
+ {"id":"TAG-08","group":"suggest-neg","ask":"座圈太热了怎么办？"},
+ {"id":"REP-01","group":"repair","ask":"马桶不冲水了"},
+ {"id":"REP-05","group":"repair","ask":"我要报修"},
+ {"id":"E8-1","group":"repair-neg","ask":"AKB1357显示E8是什么意思？"},
+ {"id":"E8-2","group":"repair-neg","ask":"箭牌AKB1357显示E8是什么故障？"},
+ {"id":"CHAT-01","group":"chat","ask":"你好"}
+]}

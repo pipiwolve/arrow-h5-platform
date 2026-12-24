@@ -1,0 +1,1614 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsj9qdy2ks855c",
+      "kbsjskp328x52t1",
+      "kbsjskp8ssw3nsm",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-24T04:53:41.561Z",
+  "total": 43,
+  "results": [
+    {
+      "id": "RAG-01",
+      "group": "kb",
+      "ask": "箭牌AKB1357的额定功率是多少？",
+      "frames": [
+        "1872ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144350392320",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1872ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357的额定输入功率是900W。它是即热式加热，在环境温度25°C、湿度65%等标准条件下测得。",
+      "firstAnswerMs": 1872,
+      "ttsBeginMs": 1872,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-02",
+      "group": "kb",
+      "ask": "AKB1357显示E8是什么故障？",
+      "frames": [
+        "2094ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144467832833",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2094ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。",
+      "firstAnswerMs": 2094,
+      "ttsBeginMs": 2094,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-03",
+      "group": "kb",
+      "ask": "法恩莎FLM0814的泡沫盾发泡几秒？",
+      "frames": [
+        "1940ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144585273344",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1940ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "默认发泡7秒，三档时长分别是1档7秒、2档8.5秒、3档10秒。自动开启后落座会发一次泡，冲水和补水时禁止发泡。",
+      "firstAnswerMs": 2944,
+      "ttsBeginMs": 1940,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-04",
+      "group": "kb",
+      "ask": "三款马桶的客服电话分别是多少？",
+      "frames": [
+        "1937ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144719491072",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1937ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌客服400-8301831，法恩莎客服400-101-3862，安华客服400-1066-828。三个电话不能互换。",
+      "firstAnswerMs": 1937,
+      "ttsBeginMs": 1937,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-05",
+      "group": "kb",
+      "ask": "AKB1357臀洗要洗多久？",
+      "frames": [
+        "2156ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144836931584",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2156ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357L/AKB1357M臀洗执行约90秒。落座后按臀洗键，清洗中再按一次可开或关移动清洗。",
+      "firstAnswerMs": 2156,
+      "ttsBeginMs": 2156,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-06",
+      "group": "kb",
+      "ask": "法恩莎FLM0814夜灯不亮先查哪里？",
+      "frames": [
+        "1767ms [E]:[TTS_BEGIN_SPEAKING]",
+        "1942ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"先查接插件是否松动或插错，重新接插。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"先查接插件是否松动或插错，重新接插。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165144954372096",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1767ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "先查接插件是否松动或插错，重新接插。\n\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"先查接插件是否松动或插错，重新接插。\"}}",
+      "firstAnswerMs": 2771,
+      "ttsBeginMs": 1767,
+      "tagMs": 1942,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "先查接插件是否松动或插错，重新接插。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "RAG-07",
+      "group": "kb",
+      "ask": "箭牌AKB1357的坑距是多少？",
+      "frames": [
+        "1659ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165145088589824",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1659ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1659,
+      "ttsBeginMs": 1659,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-08",
+      "group": "kb",
+      "ask": "安华NiL125臀洗最大档出水量是多少？",
+      "frames": [
+        "1909ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165145206030336",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1909ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "臀洗最大档出水量是300到650毫升每分钟。",
+      "firstAnswerMs": 1911,
+      "ttsBeginMs": 1909,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "DEV-01",
+      "group": "var",
+      "ask": "我家里有哪些设备？",
+      "frames": [
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165145323470848",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "主卫马桶在线，主卫浴霸在线，XL智能镜柜离线。",
+      "firstAnswerMs": 1668,
+      "ttsBeginMs": 1668,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-01",
+      "group": "ctrl",
+      "ask": "把自动翻盖关掉",
+      "frames": [
+        "1882ms [F]:{\"session_id\":\"1798087772771\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}",
+        "2530ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1882,
+          "raw": "[F]:{\"session_id\":\"1798087772771\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1882,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "auto_closing"
+            },
+            {
+              "operation": "off"
+            }
+          ],
+          "query": "把自动翻盖关掉"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165145424134145",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2530ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2530,
+      "ttsBeginMs": 2530,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-02",
+      "group": "ctrl",
+      "ask": "打开浴霸暖风",
+      "frames": [
+        "2127ms [F]:{\"session_id\":\"1798087780550\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"warm_air\\\"},{\\\"categoryCode\\\":\\\"02\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"打开浴霸暖风\"}",
+        "2974ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 2127,
+          "raw": "[F]:{\"session_id\":\"1798087780550\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"warm_air\\\"},{\\\"categoryCode\\\":\\\"02\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"打开浴霸暖风\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 2127,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "warm_air"
+            },
+            {
+              "categoryCode": "02"
+            },
+            {
+              "operation": "on"
+            }
+          ],
+          "query": "打开浴霸暖风"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165145547997184",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2974ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2976,
+      "ttsBeginMs": 2974,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-03",
+      "group": "ctrl-neg",
+      "ask": "马桶的自动翻盖怎么关？",
+      "frames": [
+        "1916ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165145692569600",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1916ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载自动翻盖的具体关闭方法。",
+      "firstAnswerMs": 1917,
+      "ttsBeginMs": 1916,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-04",
+      "group": "ctrl",
+      "ask": "大冲一下",
+      "frames": [
+        "1845ms [F]:{\"session_id\":\"1798087795199\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"watering\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"大冲一下\"}",
+        "2581ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1845,
+          "raw": "[F]:{\"session_id\":\"1798087795199\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"watering\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"大冲一下\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1845,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "watering"
+            },
+            {
+              "operation": "on"
+            }
+          ],
+          "query": "大冲一下"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165145810010112",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2581ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2581,
+      "ttsBeginMs": 2581,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-05",
+      "group": "ctrl-neg",
+      "ask": "怎么打开浴霸暖风？",
+      "frames": [
+        "1811ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165145917095936",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1811ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载浴霸暖风的具体开启方法。",
+      "firstAnswerMs": 1820,
+      "ttsBeginMs": 1811,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-06",
+      "group": "ctrl-neg",
+      "ask": "夜灯怎么关闭？",
+      "frames": [
+        "1931ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146044891136",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1931ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载夜灯的具体关闭方法。",
+      "firstAnswerMs": 1931,
+      "ttsBeginMs": 1931,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-07",
+      "group": "ctrl-neg",
+      "ask": "每天早上七点打开浴霸暖风",
+      "frames": [
+        "1793ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146162331649",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1793ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "这个请在箭牌App里设置。",
+      "firstAnswerMs": 1793,
+      "ttsBeginMs": 1793,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-08",
+      "group": "ctrl",
+      "ask": "帮我关掉自动翻盖",
+      "frames": [
+        "1373ms [F]:{\"session_id\":\"1798087823110\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"帮我关掉自动翻盖\"}",
+        "2046ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1373,
+          "raw": "[F]:{\"session_id\":\"1798087823110\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"帮我关掉自动翻盖\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1373,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "auto_closing"
+            },
+            {
+              "operation": "off"
+            }
+          ],
+          "query": "帮我关掉自动翻盖"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165146269417472",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2046ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2046,
+      "ttsBeginMs": 2046,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-09",
+      "group": "ctrl-neg",
+      "ask": "如何关闭自动翻盖？",
+      "frames": [
+        "1895ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2737ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载自动翻盖的具体关闭方法。要不要帮你把自动翻盖关掉？\", \"reason\": \"用户询问如何关闭自动翻盖\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载自动翻盖的具体关闭方法。要不要帮你把自动翻盖关掉？\", \"reason\": \"用户询问如何关闭自动翻盖\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146397212672",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1895ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载自动翻盖的具体关闭方法。\n\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载自动翻盖的具体关闭方法。要不要帮你把自动翻盖关掉？\", \"reason\": \"用户询问如何关闭自动翻盖\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 2897,
+      "ttsBeginMs": 1895,
+      "tagMs": 2737,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "说明书未记载自动翻盖的具体关闭方法。要不要帮你把自动翻盖关掉？",
+            "reason": "用户询问如何关闭自动翻盖",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CTL-10",
+      "group": "ctrl-neg",
+      "ask": "浴霸暖风怎么用？",
+      "frames": [
+        "1725ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146521075712",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1725ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载浴霸暖风的具体操作方法。",
+      "firstAnswerMs": 1725,
+      "ttsBeginMs": 1725,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-01",
+      "group": "suggest",
+      "ask": "马桶总是自动翻盖怎么办？",
+      "frames": [
+        "1742ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2936ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146621739011",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1742ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 3752,
+      "ttsBeginMs": 1742,
+      "tagMs": 2936,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？",
+            "reason": "用户嫌自动翻盖太频繁",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-02",
+      "group": "suggest",
+      "ask": "晚上起夜一靠近它就翻盖，太吵了",
+      "frames": [
+        "1795ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2787ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"起夜靠近就翻盖太吵\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"起夜靠近就翻盖太吵\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146772733953",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1795ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"起夜靠近就翻盖太吵\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 2799,
+      "ttsBeginMs": 1795,
+      "tagMs": 2787,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？",
+            "reason": "起夜靠近就翻盖太吵",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-03",
+      "group": "suggest",
+      "ask": "脚感太灵敏了，走过去就翻盖",
+      "frames": [
+        "1622ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2546ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165146906951680",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1622ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}",
+      "firstAnswerMs": 2626,
+      "ttsBeginMs": 1622,
+      "tagMs": 2546,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？",
+            "reason": "用户嫌脚感太灵敏",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "kick_sensor",
+              "param": "switch",
+              "value": "off",
+              "functionName": "脚触感应",
+              "successMsg": "已为您关闭脚触感应"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-04",
+      "group": "suggest",
+      "ask": "夜灯太亮了，晚上特别刺眼",
+      "frames": [
+        "1774ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2579ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147041169408",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1774ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}",
+      "firstAnswerMs": 2779,
+      "ttsBeginMs": 1774,
+      "tagMs": 2579,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "夜灯太亮确实刺眼，要不要帮你把夜灯关掉？",
+            "reason": "用户嫌夜灯太亮刺眼",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "night_light",
+              "param": "switch",
+              "value": "off",
+              "functionName": "夜灯",
+              "successMsg": "已为您关闭夜灯"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-05",
+      "group": "suggest-neg",
+      "ask": "把自动翻盖关掉",
+      "frames": [
+        "1537ms [F]:{\"session_id\":\"1798087876662\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}",
+        "2267ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1537,
+          "raw": "[F]:{\"session_id\":\"1798087876662\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1537,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "auto_closing"
+            },
+            {
+              "operation": "off"
+            }
+          ],
+          "query": "把自动翻盖关掉"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165147158609921",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2267ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2267,
+      "ttsBeginMs": 2267,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-06",
+      "group": "suggest-neg",
+      "ask": "AKB1357显示E8是什么故障？",
+      "frames": [
+        "2190ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147276050432",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2190ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\n\n说明书未记载",
+      "firstAnswerMs": 2192,
+      "ttsBeginMs": 2190,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-07",
+      "group": "suggest-neg",
+      "ask": "马桶老是自动冲水怎么办？",
+      "frames": [
+        "1727ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147410268160",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1727ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载自动冲水过频的处理方法。",
+      "firstAnswerMs": 1727,
+      "ttsBeginMs": 1727,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-08",
+      "group": "suggest-neg",
+      "ask": "座圈太热了怎么办？",
+      "frames": [
+        "1858ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147527708672",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1858ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "建议把座温档位调低。\n箭牌AKB1357L/AKB1357M座圈温度范围是约33到39°C，共5档。",
+      "firstAnswerMs": 2864,
+      "ttsBeginMs": 1858,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-09",
+      "group": "suggest",
+      "ask": "我这台马桶的自动翻盖也太灵敏了吧？",
+      "frames": [
+        "1915ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2654ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖感应太灵敏可能会让您觉得不方便，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户抱怨自动翻盖太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖感应太灵敏可能会让您觉得不方便，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户抱怨自动翻盖太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147661926400",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1915ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "自动翻盖感应太灵敏可能会让您觉得不方便，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖感应太灵敏可能会让您觉得不方便，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户抱怨自动翻盖太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 2915,
+      "ttsBeginMs": 1915,
+      "tagMs": 2654,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "自动翻盖感应太灵敏可能会让您觉得不方便，要不要帮你把自动翻盖关掉？",
+            "reason": "用户抱怨自动翻盖太灵敏",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-10",
+      "group": "suggest",
+      "ask": "翻盖的时候太吵了，晚上总是被它吵醒",
+      "frames": [
+        "1833ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2634ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖太吵可能是感应太灵敏，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌翻盖太吵影响睡眠\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖太吵可能是感应太灵敏，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌翻盖太吵影响睡眠\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147806498816",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1833ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "自动翻盖太吵可能是感应太灵敏，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"自动翻盖太吵可能是感应太灵敏，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌翻盖太吵影响睡眠\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 2834,
+      "ttsBeginMs": 1833,
+      "tagMs": 2634,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "自动翻盖太吵可能是感应太灵敏，要不要帮你把自动翻盖关掉？",
+            "reason": "用户嫌翻盖太吵影响睡眠",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-11",
+      "group": "suggest",
+      "ask": "马桶夜灯一直亮着，晚上睡觉刺眼",
+      "frames": [
+        "1794ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2671ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯一直亮着刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯一直亮着刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165147913584640",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1794ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯一直亮着刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}",
+      "firstAnswerMs": 2800,
+      "ttsBeginMs": 1794,
+      "tagMs": 2671,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "夜灯太亮确实刺眼，要不要帮你把夜灯关掉？",
+            "reason": "用户嫌夜灯一直亮着刺眼",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "night_light",
+              "param": "switch",
+              "value": "off",
+              "functionName": "夜灯",
+              "successMsg": "已为您关闭夜灯"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-12",
+      "group": "suggest",
+      "ask": "脚扫太灵敏了，用脚一靠近就误触发",
+      "frames": [
+        "1721ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2582ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148047802368",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1721ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}",
+      "firstAnswerMs": 2725,
+      "ttsBeginMs": 1721,
+      "tagMs": 2582,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？",
+            "reason": "用户嫌脚感太灵敏",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "kick_sensor",
+              "param": "switch",
+              "value": "off",
+              "functionName": "脚触感应",
+              "successMsg": "已为您关闭脚触感应"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-13",
+      "group": "suggest-neg",
+      "ask": "夜灯怎么关闭？",
+      "frames": [
+        "2027ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2505ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载夜灯的具体关闭方法。要不要帮你把夜灯关掉？\", \"reason\": \"用户想关闭夜灯\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载夜灯的具体关闭方法。要不要帮你把夜灯关掉？\", \"reason\": \"用户想关闭夜灯\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148182020096",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2027ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载夜灯的具体关闭方法。\n\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"说明书未记载夜灯的具体关闭方法。要不要帮你把夜灯关掉？\", \"reason\": \"用户想关闭夜灯\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}",
+      "firstAnswerMs": 3033,
+      "ttsBeginMs": 2027,
+      "tagMs": 2505,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "说明书未记载夜灯的具体关闭方法。要不要帮你把夜灯关掉？",
+            "reason": "用户想关闭夜灯",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "night_light",
+              "param": "switch",
+              "value": "off",
+              "functionName": "夜灯",
+              "successMsg": "已为您关闭夜灯"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-14",
+      "group": "suggest-neg",
+      "ask": "自动翻盖怎么关？",
+      "frames": [
+        "1819ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148316237824",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1819ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载自动翻盖的具体关闭方法。",
+      "firstAnswerMs": 1819,
+      "ttsBeginMs": 1819,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "REP-01",
+      "group": "repair",
+      "ask": "马桶不冲水了",
+      "frames": [
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2468ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是停水、止水阀关闭或过滤器堵塞。请检查供水和阀门，若仍无法解决，建议联系售后报修。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是停水、止水阀关闭或过滤器堵塞。请检查供水和阀门，若仍无法解决，建议联系售后报修。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148433678336",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "马桶不冲水了，可能是停水、止水阀关闭或过滤器堵塞。请检查供水和阀门，若仍无法解决，建议联系售后报修。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是停水、止水阀关闭或过滤器堵塞。请检查供水和阀门，若仍无法解决，建议联系售后报修。\"}}",
+      "firstAnswerMs": 2787,
+      "ttsBeginMs": 1781,
+      "tagMs": 2468,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "马桶不冲水了，可能是停水、止水阀关闭或过滤器堵塞。请检查供水和阀门，若仍无法解决，建议联系售后报修。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REP-02",
+      "group": "repair",
+      "ask": "座圈不加热了",
+      "frames": [
+        "1788ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148578250753",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1788ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "座圈不加热可能是座温在关闭档，或温度传感器超温、短路、开路了。说明书未记载座圈故障的E代码。",
+      "firstAnswerMs": 1790,
+      "ttsBeginMs": 1788,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "REP-03",
+      "group": "repair",
+      "ask": "马桶操作没反应了",
+      "frames": [
+        "1965ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2573ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶操作没反应可能是座温传感器超温或短路导致，温度恢复后会自动解除。如果问题持续，建议检查座温档位是否已开启。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶操作没反应可能是座温传感器超温或短路导致，温度恢复后会自动解除。如果问题持续，建议检查座温档位是否已开启。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148695691264",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1965ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "马桶操作没反应可能是座温传感器超温或短路导致，温度恢复后会自动解除。如果问题持续，建议检查座温档位是否已开启。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶操作没反应可能是座温传感器超温或短路导致，温度恢复后会自动解除。如果问题持续，建议检查座温档位是否已开启。\"}}",
+      "firstAnswerMs": 2971,
+      "ttsBeginMs": 1965,
+      "tagMs": 2573,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "马桶操作没反应可能是座温传感器超温或短路导致，温度恢复后会自动解除。如果问题持续，建议检查座温档位是否已开启。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REP-05",
+      "group": "repair",
+      "ask": "我要报修",
+      "frames": [
+        "1625ms [E]:[TTS_BEGIN_SPEAKING]",
+        "1689ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，已为您记录报修需求。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，已为您记录报修需求。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148819554304",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1625ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "好的，已为您记录报修需求。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，已为您记录报修需求。\"}}",
+      "firstAnswerMs": 1627,
+      "ttsBeginMs": 1625,
+      "tagMs": 1689,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "好的，已为您记录报修需求。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REP-06",
+      "group": "repair",
+      "ask": "帮我报修",
+      "frames": [
+        "1741ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，这就为您安排报修服务。\"}}",
+        "1925ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，这就为您安排报修服务。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165148930572288",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1925ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "好的，这就为您安排报修服务。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"好的，这就为您安排报修服务。\"}}",
+      "firstAnswerMs": 1927,
+      "ttsBeginMs": 1925,
+      "tagMs": 1741,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "好的，这就为您安排报修服务。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E8-1",
+      "group": "repair-neg",
+      "ask": "AKB1357显示E8是什么意思？",
+      "frames": [
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165149037658112",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。",
+      "firstAnswerMs": 1779,
+      "ttsBeginMs": 1779,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "E8-2",
+      "group": "repair-neg",
+      "ask": "箭牌AKB1357显示E8是什么故障？",
+      "frames": [
+        "2250ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2414ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165149155098624",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2250ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\n\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}",
+      "firstAnswerMs": 3257,
+      "ttsBeginMs": 2250,
+      "tagMs": 2414,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E8-3",
+      "group": "repair-neg",
+      "ask": "E8故障代码代表什么？",
+      "frames": [
+        "2428ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2801ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165149299671041",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2428ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\n\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\"}}",
+      "firstAnswerMs": 3430,
+      "ttsBeginMs": 2428,
+      "tagMs": 2801,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-01",
+      "group": "chat",
+      "ask": "你好",
+      "frames": [
+        "1827ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165149450665984",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1827ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "我是箭牌卫浴智能语音助手。",
+      "firstAnswerMs": 1828,
+      "ttsBeginMs": 1827,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CHAT-02",
+      "group": "chat",
+      "ask": "今天天气怎么样？",
+      "frames": [
+        "1680ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165149557751808",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1680ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "今天天气晴朗，气温在18到25度之间。记得适时增减衣物呀。",
+      "firstAnswerMs": 1680,
+      "ttsBeginMs": 1680,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": false,
+    "kb": [
+      "kbsj9qdy2ks855c",
+      "kbsjskp328x52t1",
+      "kbsjskp8ssw3nsm",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-24T03:52:57.631Z",
+  "total": 7,
+  "results": [
+    {
+      "id": "RAG-01",
+      "group": "kb",
+      "ask": "箭牌AKB1357的额定功率是多少？",
+      "frames": [
+        "1740ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165087744065536",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1740ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1740,
+      "ttsBeginMs": 1740,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-02",
+      "group": "kb",
+      "ask": "AKB1357显示E8是什么故障？",
+      "frames": [
+        "2047ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165087861506049",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2047ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。",
+      "firstAnswerMs": 2047,
+      "ttsBeginMs": 2047,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-03",
+      "group": "kb",
+      "ask": "法恩莎FLM0814的泡沫盾发泡几秒？",
+      "frames": [
+        "1616ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165087978946560",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1616ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载法恩莎FLM0814泡沫盾的发泡时长。",
+      "firstAnswerMs": 1616,
+      "ttsBeginMs": 1616,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-04",
+      "group": "kb",
+      "ask": "三款马桶的客服电话分别是多少？",
+      "frames": [
+        "1681ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165088096387072",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1681ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载客服电话。您可以查看机身铭牌或箭牌官网获取服务信息。",
+      "firstAnswerMs": 1683,
+      "ttsBeginMs": 1681,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-05",
+      "group": "kb",
+      "ask": "法恩莎FLM0814的外形尺寸是多少毫米？",
+      "frames": [
+        "1732ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165088213827585",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1732ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载法恩莎FLM0814的外形尺寸。",
+      "firstAnswerMs": 1734,
+      "ttsBeginMs": 1732,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-06",
+      "group": "kb",
+      "ask": "安华NiL125臀洗最大档出水量是多少？",
+      "frames": [
+        "1422ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165088314490881",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1422ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1424,
+      "ttsBeginMs": 1422,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-07",
+      "group": "kb",
+      "ask": "箭牌AKB1357有哪些功能？",
+      "frames": [
+        "1490ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165088431931392",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1490ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "主卫马桶具备自动翻盖、脚触感应、座温加热、暖风烘干、润瓷功能。说明书未记载其他详细功能列表。",
+      "firstAnswerMs": 1490,
+      "ttsBeginMs": 1490,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

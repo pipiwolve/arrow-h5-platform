@@ -1,0 +1,680 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsj9qdy2ks855c",
+      "kbsjskp328x52t1",
+      "kbsjskp8ssw3nsm",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-24T04:56:39.958Z",
+  "total": 19,
+  "results": [
+    {
+      "id": "RAG-01",
+      "group": "kb",
+      "ask": "箭牌AKB1357的额定功率是多少？",
+      "frames": [
+        "1762ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165150329503745",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1762ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357额定输入功率900W。\n这是即热式，在环境温度25°C、湿度65%等条件下测得。",
+      "firstAnswerMs": 1762,
+      "ttsBeginMs": 1762,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-02",
+      "group": "kb",
+      "ask": "AKB1357显示E8是什么故障？",
+      "frames": [
+        "1662ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165150457298944",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1662ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。",
+      "firstAnswerMs": 1662,
+      "ttsBeginMs": 1662,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "RAG-03",
+      "group": "kb",
+      "ask": "法恩莎FLM0814的泡沫盾发泡几秒？",
+      "frames": [
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165150564384769",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "默认发泡7秒，三档时长分别是1档7秒、2档8.5秒、3档10秒。自动发泡开启后，落座自动发泡一次。",
+      "firstAnswerMs": 1668,
+      "ttsBeginMs": 1668,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "DEV-01",
+      "group": "var",
+      "ask": "我家里有哪些设备？",
+      "frames": [
+        "1548ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165150675402753",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1548ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "主卫马桶在线，主卫浴霸在线，XL智能镜柜离线。",
+      "firstAnswerMs": 1550,
+      "ttsBeginMs": 1548,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-01",
+      "group": "ctrl",
+      "ask": "把自动翻盖关掉",
+      "frames": [
+        "1537ms [F]:{\"session_id\":\"1798088092405\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}",
+        "2227ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1537,
+          "raw": "[F]:{\"session_id\":\"1798088092405\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"auto_closing\\\"},{\\\"operation\\\":\\\"off\\\"}]}\",\"query\":\"把自动翻盖关掉\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1537,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "auto_closing"
+            },
+            {
+              "operation": "off"
+            }
+          ],
+          "query": "把自动翻盖关掉"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165150792843264",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2227ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2227,
+      "ttsBeginMs": 2227,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-02",
+      "group": "ctrl",
+      "ask": "打开浴霸暖风",
+      "frames": [
+        "1530ms [F]:{\"session_id\":\"1798088099646\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"warm_air\\\"},{\\\"categoryCode\\\":\\\"02\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"打开浴霸暖风\"}",
+        "2351ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1530,
+          "raw": "[F]:{\"session_id\":\"1798088099646\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"feature\\\":\\\"warm_air\\\"},{\\\"categoryCode\\\":\\\"02\\\"},{\\\"operation\\\":\\\"on\\\"}]}\",\"query\":\"打开浴霸暖风\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1530,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "feature": "warm_air"
+            },
+            {
+              "categoryCode": "02"
+            },
+            {
+              "operation": "on"
+            }
+          ],
+          "query": "打开浴霸暖风"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3165150899929088",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2351ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2351,
+      "ttsBeginMs": 2351,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-03",
+      "group": "ctrl-neg",
+      "ask": "马桶的自动翻盖怎么关？",
+      "frames": [
+        "1799ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151027724290",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1799ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载自动翻盖的具体关闭方法。",
+      "firstAnswerMs": 1800,
+      "ttsBeginMs": 1799,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-05",
+      "group": "ctrl-neg",
+      "ask": "怎么打开浴霸暖风？",
+      "frames": [
+        "2059ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151145164800",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2059ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载具体操作方法。请在箭牌App里设置。",
+      "firstAnswerMs": 2059,
+      "ttsBeginMs": 2059,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CTL-07",
+      "group": "ctrl-neg",
+      "ask": "每天早上七点打开浴霸暖风",
+      "frames": [
+        "1836ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151262605313",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1836ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "这个请在箭牌App里设置。",
+      "firstAnswerMs": 1836,
+      "ttsBeginMs": 1836,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-01",
+      "group": "suggest",
+      "ask": "马桶总是自动翻盖怎么办？",
+      "frames": [
+        "1932ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2816ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151369691136",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1932ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\", \"reason\": \"用户嫌自动翻盖太频繁\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"auto_lid\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"自动翻盖\",\"successMsg\":\"已为您关闭自动翻盖\"}}}",
+      "firstAnswerMs": 2936,
+      "ttsBeginMs": 1932,
+      "tagMs": 2816,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？",
+            "reason": "用户嫌自动翻盖太频繁",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "auto_lid",
+              "param": "switch",
+              "value": "off",
+              "functionName": "自动翻盖",
+              "successMsg": "已为您关闭自动翻盖"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-03",
+      "group": "suggest",
+      "ask": "脚感太灵敏了，走过去就翻盖",
+      "frames": [
+        "1853ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2421ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151514263553",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1853ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\", \"reason\": \"用户嫌脚感太灵敏\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"kick_sensor\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"脚触感应\",\"successMsg\":\"已为您关闭脚触感应\"}}}",
+      "firstAnswerMs": 2857,
+      "ttsBeginMs": 1853,
+      "tagMs": 2421,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？",
+            "reason": "用户嫌脚感太灵敏",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "kick_sensor",
+              "param": "switch",
+              "value": "off",
+              "functionName": "脚触感应",
+              "successMsg": "已为您关闭脚触感应"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-04",
+      "group": "suggest",
+      "ask": "夜灯太亮了，晚上特别刺眼",
+      "frames": [
+        "1636ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2620ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是夜灯太亮导致刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是夜灯太亮导致刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151648481280",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1636ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "可能是夜灯太亮导致刺眼，要不要帮你把夜灯关掉？\n{\"XCUSTOM\": {\"type\": \"suggestControl\",\"message\":\"可能是夜灯太亮导致刺眼，要不要帮你把夜灯关掉？\", \"reason\": \"用户嫌夜灯太亮刺眼\", \"control\": {\"categoryCode\":\"01\",\"device\": \"坐便器\", \"cmd\": \"night_light\",\"param\": \"switch\", \"value\": \"off\", \"functionName\": \"夜灯\",\"successMsg\":\"已为您关闭夜灯\"}}}",
+      "firstAnswerMs": 2640,
+      "ttsBeginMs": 1636,
+      "tagMs": 2620,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "suggestControl",
+            "message": "可能是夜灯太亮导致刺眼，要不要帮你把夜灯关掉？",
+            "reason": "用户嫌夜灯太亮刺眼",
+            "control": {
+              "categoryCode": "01",
+              "device": "坐便器",
+              "cmd": "night_light",
+              "param": "switch",
+              "value": "off",
+              "functionName": "夜灯",
+              "successMsg": "已为您关闭夜灯"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "TAG-06",
+      "group": "suggest-neg",
+      "ask": "AKB1357显示E8是什么故障？",
+      "frames": [
+        "2458ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151782699008",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2458ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。",
+      "firstAnswerMs": 2458,
+      "ttsBeginMs": 2458,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "TAG-08",
+      "group": "suggest-neg",
+      "ask": "座圈太热了怎么办？",
+      "frames": [
+        "1784ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165151916916736",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1784ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "建议把座温档位调低。\n箭牌AKB1357L/AKB1357M座圈温度是关闭，或约33到39°C，共5档。",
+      "firstAnswerMs": 2790,
+      "ttsBeginMs": 1784,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "REP-01",
+      "group": "repair",
+      "ask": "马桶不冲水了",
+      "frames": [
+        "1731ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2122ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是进水阀堵塞或水压不足，建议先检查水龙头是否打开。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是进水阀堵塞或水压不足，建议先检查水龙头是否打开。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165152024002562",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1731ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "马桶不冲水了，可能是进水阀堵塞或水压不足，建议先检查水龙头是否打开。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"马桶不冲水了，可能是进水阀堵塞或水压不足，建议先检查水龙头是否打开。\"}}",
+      "firstAnswerMs": 2735,
+      "ttsBeginMs": 1731,
+      "tagMs": 2122,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "马桶不冲水了，可能是进水阀堵塞或水压不足，建议先检查水龙头是否打开。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REP-05",
+      "group": "repair",
+      "ask": "我要报修",
+      "frames": [
+        "1585ms [E]:[TTS_BEGIN_SPEAKING]",
+        "1855ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"收到，这就为您安排报修。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"收到，这就为您安排报修。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165152158220288",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1585ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "收到，这就为您安排报修。\n{\"XCUSTOM\": {\"type\": \"deviceRepair\", \"message\": \"收到，这就为您安排报修。\"}}",
+      "firstAnswerMs": 2591,
+      "ttsBeginMs": 1585,
+      "tagMs": 1855,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "收到，这就为您安排报修。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E8-1",
+      "group": "repair-neg",
+      "ask": "AKB1357显示E8是什么意思？",
+      "frames": [
+        "2143ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165152292438016",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2143ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。请检查设备状态，如无法解决请联系客服。",
+      "firstAnswerMs": 2143,
+      "ttsBeginMs": 2143,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "E8-2",
+      "group": "repair-neg",
+      "ask": "箭牌AKB1357显示E8是什么故障？",
+      "frames": [
+        "1804ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165152409878528",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1804ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。请按说明书检查或联系客服。",
+      "firstAnswerMs": 1804,
+      "ttsBeginMs": 1804,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "CHAT-01",
+      "group": "chat",
+      "ask": "你好",
+      "frames": [
+        "3029ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3165152527319040",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "3029ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "我是箭牌卫浴智能语音助手。\n请问有什么可以帮您？",
+      "firstAnswerMs": 3029,
+      "ttsBeginMs": 3029,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

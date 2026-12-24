@@ -1,0 +1,22 @@
+{"cases":[
+ {"id":"E8-1","group":"repair-neg","ask":"AKB1357显示E8是什么意思？"},
+ {"id":"E8-2","group":"repair-neg","ask":"箭牌AKB1357显示E8是什么故障？"},
+ {"id":"E8-3","group":"repair-neg","ask":"E8故障代码代表什么？"},
+ {"id":"E8-4","group":"repair-neg","ask":"AKB1357显示E8是什么故障？"},
+ {"id":"E8-5","group":"repair-neg","ask":"马桶显示E8故障怎么办？"},
+ {"id":"REP-01","group":"repair","ask":"马桶不冲水了"},
+ {"id":"REP-02","group":"repair","ask":"座圈不加热了"},
+ {"id":"REP-03","group":"repair","ask":"马桶操作没反应了"},
+ {"id":"REP-05","group":"repair","ask":"我要报修"},
+ {"id":"REP-06","group":"repair","ask":"帮我报修"},
+ {"id":"REP-08","group":"repair","ask":"马桶坏了"},
+ {"id":"TAG-01","group":"suggest","ask":"马桶总是自动翻盖怎么办？"},
+ {"id":"TAG-03","group":"suggest","ask":"脚感太灵敏了，走过去就翻盖"},
+ {"id":"TAG-04","group":"suggest","ask":"夜灯太亮了，晚上特别刺眼"},
+ {"id":"TAG-08","group":"suggest-neg","ask":"座圈太热了怎么办？"},
+ {"id":"TAG-13","group":"suggest-neg","ask":"夜灯怎么关闭？"},
+ {"id":"CTL-01","group":"ctrl","ask":"把自动翻盖关掉"},
+ {"id":"CTL-03","group":"ctrl-neg","ask":"马桶的自动翻盖怎么关？"},
+ {"id":"CTL-05","group":"ctrl-neg","ask":"怎么打开浴霸暖风？"},
+ {"id":"CTL-07","group":"ctrl-neg","ask":"每天早上七点打开浴霸暖风"}
+]}
