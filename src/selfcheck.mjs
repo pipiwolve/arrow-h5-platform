@@ -152,6 +152,19 @@ const tub = narrowDevices({
 });
 assert.equal(tub.length, 1);
 assert.equal(tub[0].deviceName, 'ARROW0417663939524510');
+// 线上 IoT 不返回 room：位置只写在平台备注名里时，narrowDevices 也按备注名匹配。
+const liveNamed = [
+  { deviceName: 'ARROW0117866743127370', deviceTagName: '主卫马桶', categoryCode: '01', onlineStatus: 1, capability: ['switch_watering', 'switch_night_light'] },
+  { deviceName: 'ARROW0217833154885800', deviceTagName: '主卫浴霸', categoryCode: '02', onlineStatus: 1, capability: ['switch_warm_air'] },
+  { deviceName: 'ARROW0617979959783440', deviceTagName: 'XL智能镜柜', categoryCode: '06', onlineStatus: 1, capability: ['switch_night_light'] },
+];
+const namedHeater = narrowDevices({ devices: [], live: { rows: liveNamed }, userText: '打开主卫浴霸暖风', cmd: 'switch_warm_air' });
+assert.equal(namedHeater.length, 1);
+assert.equal(namedHeater[0].deviceName, 'ARROW0217833154885800');
+const namedLight = narrowDevices({ devices: [], live: { rows: liveNamed }, userText: '打开主卫的夜灯', cmd: 'switch_night_light' });
+assert.equal(namedLight.length, 1);
+assert.equal(namedLight[0].deviceName, 'ARROW0117866743127370');
+assert.equal(narrowDevices({ devices: [], live: { rows: liveNamed }, userText: '打开客卫的暖风', cmd: 'switch_warm_air' }).length, 0);
 const filled = completeItem(
   { deviceName: '', cmd: '', param: '', value: '' },
   '把主卫的浴缸进水打开',

@@ -166,6 +166,39 @@ assert.equal(out.state, 'SUCCEEDED');
 assert.equal(env.controls[0].cmdList[0].deviceName, 'MOCK_BATH_HEATER_1');
 cases.push('用户明确位置优先于模型提供的冲突位置');
 
+// 线上 IoT 设备列表不返回 room：设备位置只写在平台备注名里（主卫浴霸 / 主卫马桶 / XL智能镜柜）。
+const liveNamed = structuredClone(single);
+liveNamed.devices[0].deviceTagName = '主卫马桶';
+liveNamed.devices[1].deviceTagName = '主卫浴霸';
+env = setup(liveNamed);
+out = await env.controller.prepare(input({ ...semantic() }, { userText: '打开主卫浴霸暖风' }));
+assert.equal(out.state, 'SUCCEEDED');
+assert.equal(env.controls[0].cmdList[0].deviceName, 'ARROW0217833154885800');
+env = setup(liveNamed);
+out = await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'watering', operation: 'on', targets: [{}] }, { userText: '把主卫马桶的大冲打开' }));
+assert.equal(out.state, 'SUCCEEDED');
+assert.equal(env.controls[0].cmdList[0].deviceName, 'ARROW0117866743127370');
+env = setup(liveNamed, { singleMode: 'card' });
+out = await env.controller.prepare(input({ ...semantic() }, { userText: '打开主卫的暖风' }));
+assert.equal(out.state, 'WAITING_SELECTION');
+assert.equal(card(out).data.count, 1);
+assert.equal(card(out).data.choices[0].deviceName, 'ARROW0217833154885800');
+env = setup(liveNamed);
+out = await env.controller.prepare(input({ action: 'device.control', feature: 'night_light', operation: 'on', targets: [{}] }, { userText: '打开主卫的夜灯' }));
+assert.equal(out.state, 'SUCCEEDED');
+assert.equal(env.controls[0].cmdList[0].deviceName, 'ARROW0117866743127370');
+cases.push('接口不返回 room 时，按平台备注名（主卫浴霸/主卫马桶）匹配用户说的位置');
+env = setup(liveNamed);
+out = await env.controller.prepare(input({ ...semantic() }, { userText: '打开客卫的暖风' }));
+assert.equal(out.state, 'REJECTED');
+assert.equal(env.controls.length, 0);
+cases.push('备注名里也没有用户说的位置时仍不忽略位置约束');
+env = setup(liveNamed);
+out = await env.controller.prepare(input({ action: 'device.control', feature: 'night_light', operation: 'on', targets: [{}] }, { userText: '打开夜灯' }));
+assert.equal(out.state, 'WAITING_SELECTION');
+assert.equal(card(out).data.count, 2);
+cases.push('用户没提位置时不受备注名影响，仍按品类/功能出全部候选');
+
 for (const categoryCode of ['01', '06']) {
   env = setup();
   out = await env.controller.prepare(input({ action: 'device.control', categoryCode,

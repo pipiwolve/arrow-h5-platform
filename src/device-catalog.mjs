@@ -221,6 +221,17 @@ export function resolveControl(action, userText, commands) {
   };
 }
 
+/**
+ * 设备是否属于用户说的位置（主卫/客卫/…）。
+ * 显式 room 字段优先；线上 IoT 设备列表不返回 room，退回到平台备注名里找（如「主卫浴霸」「主卫马桶」）。
+ * 两处都没有位置信息时不算匹配——用户明确说了位置，不能悄悄忽略这个约束。
+ */
+export function inRoom(row, room) {
+  if (!room) return true;
+  if (row?.room) return row.room === room;
+  return String(row?.deviceTagName || '').includes(room);
+}
+
 export function controlCandidates(action, rows, userText) {
   const target = action.targets[0];
   const text = String(userText || '');
@@ -237,7 +248,7 @@ export function controlCandidates(action, rows, userText) {
     if (!CATEGORIES[row.categoryCode]) return false;
     if (action.categoryCode && row.categoryCode !== action.categoryCode) return false;
     if (!row.capability.includes(target.cmd)) return false;
-    if (room && row.room !== room) return false;
+    if (!inRoom(row, room)) return false;
     if (alias && ![row.deviceName, row.deviceTagName, row.room].some((name) => name && name.includes(alias))) return false;
     if (named && row.deviceName !== named.deviceName) return false;
     return true;

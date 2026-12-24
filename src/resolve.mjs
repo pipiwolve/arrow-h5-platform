@@ -1,7 +1,7 @@
 // 模型没填 deviceName 时，用设备列表和用户原话收窄到一台。
 // 多台都对得上就返回 choices，由页面让用户点。deviceName 只取列表里的值。
 
-import { normalizeParamValue, parseNumberText } from './device-catalog.mjs';
+import { inRoom, normalizeParamValue, parseNumberText } from './device-catalog.mjs';
 
 const CATEGORY = { '01': '马桶', '02': '浴霸', '03': '毛巾架', '04': '浴缸', '06': '镜柜' };
 // 品类只认设备名的说法。「夜灯」是动作不是品类，放进这里会把马桶的夜灯挤掉。
@@ -59,7 +59,8 @@ export function narrowDevices({ devices, live, userText, cmd }) {
   );
   const matched = rows.filter((row) => {
     const known = devices.find((d) => d.deviceName === row.deviceName) || row;
-    if (room && known.room && known.room !== room) return false;
+    const located = { room: known.room || '', deviceTagName: row.deviceTagName || known.deviceTagName || '' };
+    if (!inRoom(located, room)) return false;
     if (category && known.categoryCode && known.categoryCode !== category) return false;
     if (cmd && (!Array.isArray(known.capability) || !known.capability.length)) return false;
     if (cmd && capable.size && !known.capability.includes(cmd)) return false;
