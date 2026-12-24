@@ -23,7 +23,9 @@ let roomTimer = 0;
 const spokenLocal = new Set();
 let localIntentAt = 0;
 let deviceRoute = 'cloud';
+let contextMode = 'variables';
 let deviceContext = '';
+let pendingVariablesFrame = '';
 const functionFrames = new Map();
 
 function stopSpeech() {
@@ -162,9 +164,10 @@ function paintAgent(text) {
   else bubbleText(agentBubble).textContent = shown;
 }
 
-const DECISION_LABEL = { allow: '已放行', confirm: '等你确认', deny: '已拒绝' };
+// 卡片标题用用户的话说，不用内部术语（已放行 / 平台已受理 / 风险等级代号）。
+const DECISION_LABEL = { allow: '已执行', confirm: '需要你确认', deny: '没有执行', cancel: '已取消' };
 const RESULT_LABEL = {
-  SUCCEEDED: '平台已受理', FAILED: '未成功', REJECTED: '已拒绝', CANCELLED: '已取消',
+  SUCCEEDED: '指令已发出', FAILED: '没有成功', REJECTED: '没有执行', CANCELLED: '已取消',
 };
 
 function addCard(card) {
@@ -173,7 +176,8 @@ function addCard(card) {
   const decision = data.decision || 'allow';
   el.className = 'card ' + (card.event === 'demo.choose' ? 'choose' : decision);
   if (card.event === 'demo.gate') {
-    el.innerHTML = `<div class="lv">${esc(data.level || '')} · ${esc(DECISION_LABEL[decision] || decision)}</div><div>${esc((data.reasons || []).join('；') || data.say || '')}</div>`;
+    const risky = ['H', 'C'].includes(data.level) ? '高风险操作 · ' : '';
+    el.innerHTML = `<div class="lv">${risky}${esc(DECISION_LABEL[decision] || decision)}</div><div>${esc((data.reasons || []).join('；') || data.say || '')}</div>`;
     if (decision === 'confirm' && data.pendingId) {
       const row = document.createElement('div');
       row.className = 'actions';
@@ -191,7 +195,7 @@ function addCard(card) {
     }
   } else if (card.event === 'demo.result') {
     const body = data.iotResponse || data.response;
-    const msg = (body && typeof body === 'object' && (body.msg || body.message)) || data.error || '';
+    const msg = data.note || (body && typeof body === 'object' && (body.msg || body.message)) || data.error || '';
     const label = RESULT_LABEL[data.result] || data.result || '';
     el.innerHTML = `<div class="lv">${esc(label)}</div><div>${esc(msg)}</div>`;
   } else if (card.event === 'demo.choose') {
@@ -235,6 +239,17 @@ function addCard(card) {
   el.scrollIntoView({ block: 'end' });
 }
 
+// 一次动作同时有「放行」和「结果」时只留结果卡。用户只需要知道结果，不需要看到闸门过程。
+function addCards(cards) {
+  const list = cards || [];
+  const hasResult = list.some((card) => card.event === 'demo.result');
+  for (const card of list) {
+    if (card.event === 'demo.repair') continue;
+    if (hasResult && card.event === 'demo.gate' && (card.data?.decision || 'allow') === 'allow') continue;
+    addCard(card);
+  }
+}
+
 async function chooseDevice(action, deviceName, el) {
   if (el.dataset.sent) return;
   el.dataset.sent = '1';
@@ -247,7 +262,7 @@ async function chooseDevice(action, deviceName, el) {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
     });
     el.remove();
-    for (const card of out.cards || []) addCard(card);
+    addCards(out.cards);
     deviceFeedback(out);
   } catch (error) {
     delete el.dataset.sent;
@@ -353,10 +368,7 @@ async function onAgentFrame(msg) {
       window.BRTC_SendMessageToUser(finished.reply);
     }
     if (finished.spoken) spokenLocal.add(finished.spoken);
-    for (const card of finished.cards || []) {
-      if (card.event === 'demo.repair') continue;
-      addCard(card);
-    }
+    addCards(finished.cards);
     if (finished.spoken && !(finished.cards || []).some((card) => card.event === 'demo.choose')) addBubble('agent', finished.spoken);
     releaseRoom(gen);
     return;
@@ -451,6 +463,19 @@ async function onAgentFrame(msg) {
   });
   if (stale(gen) || finished.superseded) return;
   agentBuf = '';
+  // 助手没调用函数却声称正在操作：后端把这句拦下了。不显示它，打断播报，换一句如实的。
+  if (finished.untruthful) {
+    agentBubble?.remove();
+    agentBubble = null;
+    stopSpeech();
+    if (finished.say) {
+      addBubble('agent', finished.say);
+      speakLocal(finished.say);
+    }
+    lastAsk = '';
+    releaseRoom(gen);
+    return;
+  }
   const shown = finished.parsed?.text || '';
   window.__arrowTurn = (window.__arrowTurn || 0) + 1;
   // 空的最终帧来自本地卡片播报的尾巴。这时下一句可能已经发进房间，再发 [B] 会把它打断。
@@ -464,10 +489,7 @@ async function onAgentFrame(msg) {
   agentBubble = null;
   lastAsk = '';
   releaseRoom(gen);
-  for (const card of finished.cards || []) {
-    if (card.event === 'demo.repair') continue;
-    addCard(card);
-  }
+  addCards(finished.cards);
 }
 
 function roomControlAck(frame) {
@@ -494,7 +516,9 @@ function speakLocal(text) {
   const value = String(text || '').trim();
   if (!value || typeof window.BRTC_SendMessageToUser !== 'function') return;
   spokenLocal.add(value);
-  window.BRTC_SendMessageToUser('[E]:[CMD]:[TEXT]:' + value);
+  // 让房间播一段端侧给的话，用 [TTS]:。以前用的 [E]:[CMD]:[TEXT]: 实测没有任何效果。
+  // 房间会把这段话原样回显成一帧 [A]，localSpeech() 靠 spokenLocal 把回显认出来并忽略。
+  window.BRTC_SendMessageToUser('[TTS]:' + value);
 }
 
 function localSpeech(text) {
@@ -514,6 +538,9 @@ function setRoomMic(on) {
 }
 
 let soundOn = false;
+// 浏览器没给麦克风权限（或没有麦克风）时置位。按住说话时直接提示怎么办，不让用户对着没声音的按钮说话。
+let micBlocked = false;
+const MIC_BLOCKED_NOTE = '麦克风不可用：可以先打字，或在浏览器设置里允许麦克风后刷新页面。';
 
 function playRoomAudio() {
   $('therevideo')?.querySelectorAll('audio,video').forEach((el) => {
@@ -561,7 +588,15 @@ function startRtc(join) {
     localvideopublished_ok: () => { if (!holding) setRoomMic(false); },
     error: (error) => {
       if (!current()) return;
-      setStatus('进房失败：' + error);
+      const text = String(error && (error.msg || error.message || JSON.stringify(error)));
+      // 用户没给麦克风权限（或没有麦克风）时，房间其实连着，文字通道照常可用。
+      // 以前把它当成进房失败：状态先变「进房失败」，之后又回到「已连接」，「重新连接」按钮却一直留在页面上。
+      if (/NotAllowedError|PermissionDenied|Permission dismissed|Permission denied|NotFoundError|DevicesNotFoundError/i.test(text)) {
+        micBlocked = true;
+        micNote(MIC_BLOCKED_NOTE, true);
+        return;
+      }
+      setStatus('进房失败：' + text);
       $('booting').hidden = true;
       $('btnReconnect').hidden = false;
     },
@@ -600,9 +635,11 @@ async function startCall() {
     });
     sessionId = opened.session.id;
     licFrame = opened.licFrame || '';
+    contextMode = opened.contextMode || contextMode;
     deviceContext = '';
+    pendingVariablesFrame = opened.setVariablesFrame || '';
     functionFrames.clear();
-    if (deviceRoute === 'cloud') {
+    if (deviceRoute === 'cloud' && contextMode === 'roster') {
       try {
         const roster = await api('/api/roster');
         deviceContext = roster.text || '';
@@ -642,6 +679,7 @@ async function stopCall() {
   sessionId = null;
   licFrame = '';
   deviceContext = '';
+  pendingVariablesFrame = '';
   functionFrames.clear();
 }
 
@@ -719,7 +757,7 @@ async function openTurn(kind) {
   if (kind === 'room') {
     roomTimer = setTimeout(() => {
       if (turns.snapshot().turnBusy && !stale(gen)) {
-        addBubble('agent', '这次没有收到云端反馈。可以重新连接后继续对话；原请求不会自动重发。');
+        addBubble('agent', '这次没有收到回复，可能是网络有点慢。点「重新连接」后再说一遍就行。');
         $('btnReconnect').hidden = false;
       }
       window.__arrowTurn = (window.__arrowTurn || 0) + 1;
@@ -734,7 +772,7 @@ async function sayToRoom(value, appendix) {
   const gen = await openTurn('room');
   const latest = turns.waiting() ? turns.next() : value;
   if (!gen || stale(gen) || latest !== value) return;
-  const context = appendix || (deviceRoute === 'cloud' ? deviceContext : '');
+  const context = appendix || (deviceRoute === 'cloud' && contextMode === 'roster' ? deviceContext : '');
   const extra = context ? `\n${context}` : '';
   window.BRTC_SendMessageToUser('[T]:' + value + extra);
   sentText = value;
@@ -979,6 +1017,10 @@ function startHold() {
     micNote('当前地址是 http，浏览器不允许使用麦克风。请用 https 域名打开。', true);
     return;
   }
+  if (micBlocked) {
+    micNote(MIC_BLOCKED_NOTE, true);
+    return;
+  }
   if (holding || $('btnMic').disabled || !sessionId || !licPassed) {
     if (!licPassed) micNote('还在连接，稍等一下', true);
     return;
@@ -1078,6 +1120,7 @@ function enableStarters() {
 
 api('/api/config').then((cfg) => {
   deviceRoute = cfg.deviceRoute === 'cloud' ? 'cloud' : 'local';
+  contextMode = cfg.contextMode === 'roster' ? 'roster' : 'variables';
   renderStarters(cfg.starters);
   $('credHint').textContent = cfg.ready ? (cfg.iotMode === 'mock' ? '模拟设备测试' : '') : `还不能连接，缺 ${cfg.missing.join('、')}`;
   if (cfg.ready) startCall();
