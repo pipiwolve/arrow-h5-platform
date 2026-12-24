@@ -224,7 +224,7 @@ const after = el('stream').children.map((node) => `${node.className}:${nodeText(
 assert.ok(after.includes('已准备好报修入口'), after);
 assert.ok(after.includes('打开报修页'), after);
 assert.equal(after.includes('查看报修进度'), false);
-assert.ok(sent.some((frame) => frame.includes('[E]:[CMD]:[TEXT]:已准备好报修入口')), sent.join(' | '));
+assert.ok(sent.some((frame) => frame.startsWith('[TTS]:已准备好报修入口')), sent.join(' | '));
 
 el('stream').children.length = 0;
 sent.length = 0;
@@ -245,7 +245,7 @@ for (const [cardAsk, follow] of [
   claimDelay = 0;
   await context.__sendText(cardAsk);
   await context.__sendText(follow);
-  const spokenAt = sent.findIndex((frame) => frame.startsWith('[E]:[CMD]:[TEXT]:'));
+  const spokenAt = sent.findIndex((frame) => frame.startsWith('[TTS]:'));
   const askedAt = sent.indexOf(`[T]:${follow}`);
   assert.ok(askedAt > spokenAt, `${cardAsk} -> ${sent.join(' | ')}`);
   assert.equal(sent.slice(spokenAt + 1, askedAt).includes('[B]'), false, sent.join(' | '));

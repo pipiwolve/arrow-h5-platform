@@ -4,6 +4,7 @@ import { createDeviceController } from './device-controller.mjs';
 import { createGate } from './policy.mjs';
 import { createTurn } from './turn.mjs';
 import { actionFromCall, parseFunction } from './frames.mjs';
+import { untruthfulClaim } from './truthful.mjs';
 
 const scenario = JSON.parse(fs.readFileSync(new URL('../config/scenario.json', import.meta.url)));
 const single = JSON.parse(fs.readFileSync(new URL('../config/fixtures/devices.validation-single.json', import.meta.url)));
@@ -17,17 +18,21 @@ function setup(fixture = multi, options = {}) {
   let clock = 1000;
   let liveOk = true;
   const controls = [];
+  const scenes = [];
   const gate = createGate({ scenario: config, devices });
   const iot = { control: async (homeId, cmdList) => {
     controls.push({ homeId, cmdList });
     return { ok: !options.iotTransportFailure, httpStatus: options.iotTransportFailure ? 503 : 200, ms: 1, request: { body: { homeId, cmdList } }, response: options.iotFailure
       ? { success: false, code: 500, msg: '模拟平台拒绝' } : { success: true, code: 200, msg: 'OK' } };
+  }, createScene: async (homeId, conditionList, actionList) => {
+    scenes.push({ homeId, conditionList, actionList });
+    return { ok: true, httpStatus: 200, ms: 1, request: { body: { homeId, conditionList, actionList } }, response: { success: true, code: 200, msg: 'OK' } };
   } };
   const liveDevices = async () => ({ ok: liveOk, homeId: config.iot.homeId, rows, error: liveOk ? null : '设备列表鉴权失败' });
   const turn = createTurn({ scenario: config, devices, gate, iot, audit: { append: async () => {} }, liveDevices });
   const controller = createDeviceController({ scenario: config, devices, gate, turn, liveDevices,
     singleMode: options.singleMode || 'auto', ttlMs: 100, now: () => clock });
-  return { controller, controls, config, setRows: (value) => { rows = value; }, setLiveOk: (value) => { liveOk = value; }, advance: () => { clock += 101; } };
+  return { controller, controls, config, gate, turn, scenes, setRows: (value) => { rows = value; }, setLiveOk: (value) => { liveOk = value; }, advance: () => { clock += 101; } };
 }
 
 const semantic = () => ({ action: 'device.control', categoryCode: '02', feature: 'warm_air', operation: 'on', targets: [{}] });
@@ -87,7 +92,6 @@ assert.equal(env.controls.length, 2);
 cases.push('函数重放去重，新轮次可再次操作');
 
 for (const action of [
-  { action: 'device.control', targets: [{}] },
   { ...semantic(), feature: 'unadapted' },
   { ...semantic(), categoryCode: '06' },
   { ...semantic(), homeId: 999 },
@@ -102,16 +106,46 @@ for (const action of [
 }
 cases.push('缺功能、未知功能、品类冲突、跨家庭、指令或动作冲突均不出占位卡');
 
-for (const userText of ['怎么打开浴霸暖风', '请问怎么打开浴霸暖风', '能介绍浴霸暖风耗电情况吗', '浴霸暖风耗电吗', '介绍一下浴霸的暖风功能', '浴霸暖风现在开着吗']) {
+// 模型把问句、闲聊路由进了控制函数：不下发、不出卡、不播固定话术，把原因交还模型回答。
+for (const [action, userText] of [
+  [semantic(), '怎么打开浴霸暖风'], [semantic(), '请问怎么打开浴霸暖风'], [semantic(), '能介绍浴霸暖风耗电情况吗'],
+  [semantic(), '浴霸暖风耗电吗'], [semantic(), '介绍一下浴霸的暖风功能'], [semantic(), '浴霸暖风现在开着吗'],
+  [{ action: 'device.control', targets: [{}] }, '浴室有点冷'],
+  [{ ...semantic(), operation: '' }, '那个开一下'],
+]) {
   env = setup(single);
-  out = await env.controller.prepare(input(semantic(), { userText }));
-  assert.equal(out.state, 'REJECTED');
+  out = await env.controller.prepare(input(action, { userText }));
+  assert.equal(out.state, 'NOT_CONTROL');
+  assert.equal(out.noop, true);
   assert.equal(card(out), undefined);
+  assert.ok(out.spoken, '要有一句给用户的话');
+  assert.doesNotMatch(out.spoken, /参数|字段|使用方法|询问/);
   assert.equal(env.controls.length, 0);
 }
 env = setup(single);
+assert.match((await env.controller.prepare(input(semantic(), { userText: '怎么打开浴霸暖风' }))).spoken, /对我说“打开浴霸暖风”/);
+assert.equal((await env.controller.prepare(input({ action: 'device.control', targets: [{}] }, { userText: '浴室有点冷' }))).spoken, '没听清你想让我做什么，可以再说一遍吗？');
+env = setup(single);
 assert.equal((await env.controller.prepare(input(semantic(), { userText: '能帮我打开浴霸暖风吗' }))).state, 'SUCCEEDED');
-cases.push('云端误判知识或状态后不出设备卡、不执行；礼貌的立即控制允许');
+cases.push('云端误判知识或状态、或参数为空时不下发、不出卡，直接给一句得体的话；礼貌的立即控制允许');
+
+env = setup(single, { singleMode: 'card' });
+env.setRows(single.devices.map((row) => ({ ...row, onlineStatus: 0 })));
+out = await env.controller.prepare(input());
+assert.equal(out.state, 'REJECTED');
+assert.equal(card(out), undefined);
+assert.match(out.spoken, /离线/);
+assert.match(out.spoken, /通电/);
+assert.equal(env.controls.length, 0);
+cases.push('离线设备在出卡前就说明离线，不让用户点了才知道');
+
+env = setup(multi, { singleMode: 'card' });
+env.setRows(multi.devices.map((row) => (row.deviceName === 'MOCK_BATH_HEATER_2' ? { ...row, onlineStatus: 0 } : row)));
+out = await env.controller.prepare(input());
+assert.equal(out.state, 'WAITING_SELECTION');
+assert.equal(card(out).data.count, 1);
+assert.equal(card(out).data.choices[0].deviceName, 'MOCK_BATH_HEATER_1');
+cases.push('多台候选时离线设备不进选择卡');
 
 env = setup(single);
 out = await env.controller.prepare(input({ ...semantic(), room: '主卫' }, { userText: '打开主卫浴霸暖风' }));
@@ -233,5 +267,62 @@ assert.equal(parseFunction('[F]:' + JSON.stringify({
   content: { function_name: 'control_device', parameter_list: [] },
 })).userText, '打开浴霸暖风');
 cases.push('回调绑定云端原始 query，剔除目录上下文');
+
+env = setup(single);
+assert.equal((await env.controller.prepare(input(semantic(), { userText: '帮我来个小冲' }))).state, 'NOT_CONTROL');
+out = await env.controller.prepare(input({ ...semantic(), feature: 'watering', operation: 'on' }, { userText: '帮我来个小冲' }));
+assert.equal(out.state, 'NOT_CONTROL');
+assert.equal(out.spoken, '小冲我这边还做不了，暂时只能大冲。');
+out = await env.controller.prepare(input({ ...semantic(), feature: 'watering', operation: 'off' }, { userText: '不用冲水了' }));
+assert.equal(out.state, 'NOT_CONTROL');
+assert.equal(out.spoken, '好的，这次不冲水。');
+assert.equal(env.controls.length, 0);
+cases.push('小冲不变成大冲；「不用冲水了」是取消；都不下发');
+
+env = setup(single);
+const toiletLight = { action: 'device.control', categoryCode: '01', feature: 'night_light', operation: 'on', targets: [{}] };
+assert.equal((await env.controller.prepare(input(toiletLight, { userText: '打开马桶夜灯' }))).state, 'SUCCEEDED');
+assert.equal((await env.controller.prepare(input({ action: 'device.control', feature: 'onoff', operation: 'off', targets: [{}] }, { userText: '把它关掉' }))).state, 'SUCCEEDED');
+assert.equal(env.controls[1].cmdList[0].cmd, 'switch_night_light');
+assert.equal(env.controls[1].cmdList[0].value, 'off');
+// 云端按约定只填开/关、功能留空的裸指代句：沿用上一轮的功能。
+assert.equal((await env.controller.prepare(input({ action: 'device.control', operation: 'on', targets: [{}] }, { userText: '再打开' }))).state, 'SUCCEEDED');
+assert.equal(env.controls[2].cmdList[0].cmd, 'switch_night_light');
+assert.equal(env.controls[2].cmdList[0].value, 'on');
+// 功能留空、但这句话不是裸指代，也没有上一轮可沿用时，不能猜。
+assert.equal((await env.controller.prepare(input({ action: 'device.control', operation: 'on', targets: [{}] }, { sessionId: 'session-fresh', userText: '打开' }))).state, 'NOT_CONTROL');
+assert.equal((await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'onoff', operation: 'off', targets: [{}] }, { userText: '把马桶电源关掉' }))).state, 'SUCCEEDED');
+assert.equal(env.controls[3].cmdList[0].cmd, 'switch_onoff');
+cases.push('「把它关掉」沿用上一轮的功能而不是整机电源（模型填 onoff 或留空都一样）；明确说电源时才是电源');
+
+env = setup(single);
+const sceneAction = { deviceName: single.devices[1].deviceName, cmd: 'switch_warm_air', param: 'switch', value: 'on' };
+assert.equal(env.gate.evaluate({ action: 'scene.create', conditionList: [{ time: '07:00' }], actionList: [sceneAction] }).decision, 'allow');
+assert.equal(env.gate.evaluate({ action: 'scene.create', conditionList: [{ time: '早上' }], actionList: [sceneAction] }).decision, 'deny');
+cases.push('定时场景的触发时间是时间不是设备指令：带时间放行，时间无效拒绝');
+
+env = setup(single);
+out = await env.turn.finish({ sessionId: 's', userText: '每天早上七点打开浴霸暖风', fill: 'on', action: {
+  action: 'scene.create', conditionList: [{ time: '07:00' }], actionList: [{ feature: 'warm_air', operation: 'on', categoryCode: '02' }], say: '',
+} });
+assert.equal(env.scenes.length, 1, JSON.stringify(out.cards.map((c) => c.data)));
+assert.deepEqual(env.scenes[0].conditionList, [{ time: '07:00' }]);
+assert.deepEqual(env.scenes[0].actionList, [{ deviceName: single.devices[1].deviceName, cmd: 'switch_warm_air', param: 'switch', value: 'on' }]);
+assert.equal(out.spoken, '好的，定时场景已经建好。');
+cases.push('定时场景端到端：语义动作翻成指令、设备由后端收窄、触发条件原样下发');
+
+{
+  const cases2 = [
+    ['好的，正在帮你打开浴霸暖风。', '这一步我还没有做。想开的话，直接对我说“打开浴霸暖风”就行。'],
+    ['好的，正在帮您打开镜柜灯。不过镜柜目前离线。', '这一步我还没有做。想开的话，直接对我说“打开镜柜灯”就行。'],
+    ['收到，正在帮您冲水。', '这一步我还没有做。想冲水的话，直接对我说“马桶冲一下水”。'],
+    ['已为您开启浴室暖风。', '这一步我还没有做。想开的话，直接对我说“开启浴室暖风”就行。'],
+    ['冷的话，对我说“打开浴霸暖风”就行。', ''],
+    ['自动润瓷功能可在每次冲水后形成保护层。', ''],
+    ['打开浴霸暖风的方法是按下面板上的暖风键。', ''],
+  ];
+  for (const [text, expected] of cases2) assert.equal(untruthfulClaim(text), expected, text);
+  cases.push('没调用函数却声称正在操作的回复被识别出来，并换成一句如实的话；正常回答不误伤');
+}
 
 console.log(JSON.stringify({ result: 'PASS', cases: cases.length, checks: cases }, null, 2));

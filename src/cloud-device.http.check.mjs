@@ -107,10 +107,11 @@ try {
   cases.push('知识回答中的控制 JSON 不触发卡片或下发');
 
   const missing = await app.post('/api/frame', { ...request, frame: frame([{ categoryCode: '02' }], 'missing-command') });
-  assert.equal(missing.body.state, 'REJECTED');
-  assert.equal(missing.body.cards.some((card) => card.event === 'demo.choose'), false);
+  // v68 起「缺功能」归 NOT_CONTROL：不下发、不出卡，由后端直接给一句澄清话术。
+  assert.equal(missing.body.state, 'NOT_CONTROL');
+  assert.equal(missing.body.cards.length, 0);
   assert.equal(JSON.parse(missing.body.reply.slice(4)).result, 'error');
-  cases.push('缺少功能先澄清，不列出全部设备');
+  cases.push('缺少功能走 NOT_CONTROL：不下发不出卡，直接给澄清话术');
 
   assert.equal((await app.post('/api/intent', { sessionId: 'http-session', text: '打开浴霸暖风' })).status, 409);
   cases.push('云端模式关闭旧正则控制入口');
@@ -124,7 +125,7 @@ try {
   const pendingId = waterChoice.body.cards.find((item) => item.event === 'demo.gate').data.pendingId;
   const confirmed = await app.post('/api/confirm', { sessionId: 'http-session', pendingId, decision: 'confirm' });
   assert.equal(confirmed.body.state, 'SUCCEEDED');
-  assert.equal(confirmed.body.spoken, '平台已受理。');
+  assert.equal(confirmed.body.spoken, '好的，主卫ACH102智能浴缸进水打开指令已发出。');
   cases.push('高风险进水选择后等待确认，确认下发后返回可播报受理反馈');
   await app.stop(); app = null;
 
