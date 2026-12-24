@@ -42,7 +42,7 @@ const EXPLICIT_KICK = /脚感|脚触|脚扫|脚踢|用脚|脚一|脚还|脚没|�
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
 // 不属于已支持可控功能的抱怨对象：无法靠关闭/执行某个已支持功能解决，不弹建议卡。
 // 注意不能只写“离座”：模型会用“离座感应太灵敏”描述自动翻盖，真正表外的是“离座冲水/离座智感冲水”。
-const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|除臭|泡沫|亮度|水温|风温|风速|定时/;
+const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|除臭|泡沫|亮度|水温|风温|风速|定时(?:开|关|启动|冲水|设置|控制|功能|关闭|开启|预约)/;
 
 export function canonicalFeature(raw) {
   const name = featureName(String(raw || '').trim());

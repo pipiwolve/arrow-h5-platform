@@ -81,6 +81,9 @@ assert.equal(ds(mkSuggest('auto_lid', 'toggle', '要不要帮你把自动翻盖�
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把暖风关掉？'), { userText: '暖风太热了' }).reason, 'function-mismatch');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把自动翻盖关掉？'), { userText: '暖风太热了' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '说明书未记载其他调整方法。要不要帮你把自动翻盖关掉？'), { userText: '自动冲水太频繁了怎么办' }).reason, 'unsupported-target');
+// “定时提醒/定时”作为建议里的附带提醒语，不应把正确的进水建议卡拦掉；真正抱怨定时功能仍要拦。
+assert.equal(ds(mkSuggest('water_in', 'off', '建议检查是否开启了自动补水或设置定时提醒。要不要帮你把浴缸进水关掉？'), { userText: '浴缸进水老是忘关，水都溢出来了' }).accept, true);
+assert.equal(ds(mkSuggest('warm_air', 'off', '要不要帮你把暖风关掉？'), { userText: '每天定时开暖风太费电了' }).reason, 'unsupported-target');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '座温不太热怎么办' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '除臭一直开着太费电' }).reason, 'unsupported-target');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '夜灯亮度怎么调' }).reason, 'unsupported-target');
