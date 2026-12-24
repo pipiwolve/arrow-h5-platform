@@ -231,9 +231,16 @@ export function decideRepair(tag, { userText = '' } = {}) {
   return { accept: true };
 }
 
+/** 报修卡对应的标准话术。模型写的 tag.message 可能声称「已为您提交报修申请」，卡片不能沿用这句。 */
+export function repairSay(scenario, kind = 'report') {
+  const copy = scenario?.repair?.[kind] || {};
+  return copy.say || copy.note || '已准备好报修入口。';
+}
+
 function repairCard(scenario, tag) {
   const copy = scenario?.repair?.report || {};
   const deeplink = scenario?.repair?.deeplink?.report || '';
+  const say = repairSay(scenario, 'report');
   return {
     event: 'demo.repair',
     data: {
@@ -244,10 +251,25 @@ function repairCard(scenario, tag) {
       body: copy.cardBody || '助手不创建工单。点击后进入箭牌 App 的报修页，填写设备和问题。',
       linkText: copy.linkText || '打开报修页',
       note: copy.note || '已准备好报修入口。',
-      message: tag.message || '',
-      say: tag.message || '',
+      // 卡片和播报只认这里的标准话术；模型原始 tag.message 只留在审计记录里。
+      message: say,
+      say,
     },
   };
+}
+
+/**
+ * 卡片已经承担了这一轮的用户可见结果时，给出它对应的标准话术与类别。
+ * server.mjs 用它来识别「本轮已由卡片处理」：[A] 正文若还在声称已完成，以卡片话术为准，
+ * 不再走「这一步我还没有做」的兜底；正文与卡片话术逐字一致时也不再另画一条气泡。
+ */
+export function cardOutcome(cards) {
+  const card = (cards || []).find((item) => item?.event === 'demo.repair' || item?.event === 'demo.suggest');
+  if (!card) return null;
+  if (card.event === 'demo.repair') {
+    return { kind: 'repair', say: String(card.data?.say || card.data?.note || '').trim() };
+  }
+  return { kind: 'suggest', say: String(card.data?.message || '').trim() };
 }
 
 /** 标签 → 卡片 + 审计记录。不认识或没过兜底的标签只留审计，不弹卡。 */

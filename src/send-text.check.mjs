@@ -116,7 +116,7 @@ const appSrc = readLf('../public/app.js')
   .replace("api('/api/config').then((cfg) => {", 'Promise.resolve({ ready: false, missing: [] }).then((cfg) => {');
 context.createTurnGate = null;
 vm.runInContext(gateSrc, context);
-vm.runInContext(appSrc + '\nglobalThis.__sendText = sendText;\nglobalThis.__startHold = startHold;\nglobalThis.__stopHold = stopHold;\nglobalThis.__finishDictation = finishDictation;\nglobalThis.__onAgentFrame = onAgentFrame;\nglobalThis.__setRoute = (value) => { deviceRoute = value; };\nglobalThis.__session = () => { sessionId = "hs_test"; licPassed = true; };', context);
+vm.runInContext(appSrc + '\nglobalThis.__sendText = sendText;\nglobalThis.__startHold = startHold;\nglobalThis.__stopHold = stopHold;\nglobalThis.__finishDictation = finishDictation;\nglobalThis.__onAgentFrame = onAgentFrame;\nglobalThis.__setRoute = (value) => { deviceRoute = value; };\nglobalThis.__session = () => { sessionId = "hs_test"; licPassed = true; };\nglobalThis.__addCards = addCards;\nglobalThis.__cardShowsText = cardShowsText;', context);
 context.__session();
 context.__setRoute('local');
 
@@ -447,5 +447,98 @@ await context.__onAgentFrame({ data: '[E]:[LIC]:[RES]:[PASS]' });
 assert.equal(el('status').textContent, '授权校验失败');
 assert.equal(el('booting').hidden, true);
 context.__api = savedLicApi;
+
+// —— 卡片与文字气泡去重：函数结果卡已经写了同一句，不再画第二条气泡 ——
+context.__setRoute('cloud');
+const savedCloudApi = context.__api;
+const denyText = '主卫马桶现在是离线的，开不了。请检查它是否通电、联网，这一次没有下发。';
+el('stream').children.length = 0;
+sent.length = 0;
+context.__api = async (path, opts) => {
+  if (path === '/api/frame') {
+    const body = opts?.body ? JSON.parse(opts.body) : {};
+    if (String(body.frame || '').startsWith('[F]:')) {
+      return {
+        parsed: { kind: 'function', name: 'control_device' },
+        spoken: denyText,
+        cards: [{ event: 'demo.gate', data: { decision: 'deny', level: 'X', reasons: [denyText] } }],
+        reply: '[F]:' + JSON.stringify({ session_id: 'fn-1', result: 'error', message: denyText, post_function: [{ type: 'text', content: denyText }] }),
+      };
+    }
+  }
+  return savedCloudApi(path, opts);
+};
+await context.__sendText('呃，帮我打开马桶大冲。');
+await context.__onAgentFrame({
+  data: '[F]:' + JSON.stringify({ session_id: 'fn-1', content: JSON.stringify({ function_name: 'control_device', parameter_list: [{ feature: 'watering' }, { operation: 'on' }] }) }),
+});
+assert.equal(el('stream').children.filter((node) => String(node.className).startsWith('card')).length, 1);
+assert.equal(agentLines().some((line) => line.includes('主卫马桶现在是离线的')), false, agentLines().join(' | '));
+assert.ok(sent.some((frame) => frame.includes('post_function')), sent.join(' | '));
+
+// 选设备后：结果卡 + 同文案播报，不再多一条文字气泡。
+el('stream').children.length = 0;
+sent.length = 0;
+const okText = '好的，主卫浴霸暖风打开指令已发出。';
+const savedChooseApi = context.__api;
+context.__api = async (path, opts) => {
+  if (path === '/api/choose') {
+    return {
+      state: 'SUCCEEDED',
+      spoken: okText,
+      receipt: okText,
+      cards: [
+        { event: 'demo.gate', data: { decision: 'allow', level: 'M', reasons: ['可以下发'] } },
+        { event: 'demo.result', data: { result: 'SUCCEEDED', note: okText } },
+      ],
+    };
+  }
+  return savedChooseApi(path, opts);
+};
+context.__addCards([{
+  event: 'demo.choose',
+  data: {
+    choiceId: 'ch_1',
+    say: '找到 1 台符合条件的浴霸，请在页面选择一台。',
+    action: { action: 'device.control', targets: [{}] },
+    choices: [{ room: '主卫', deviceTagName: '主卫浴霸', deviceName: 'ARROW0217833154885800' }],
+  },
+}]);
+const chooseCard = el('stream').children.find((node) => String(node.className).includes('choose'));
+await chooseCard.children[0].children[0].onclick();
+assert.equal(el('stream').children.filter((node) => String(node.className).startsWith('card')).length, 1);
+assert.equal(agentLines().some((line) => line.includes('主卫浴霸暖风打开指令已发出')), false, agentLines().join(' | '));
+assert.ok(sent.includes('[TTS]:' + okText), sent.join(' | '));
+
+// 报修轮：模型先流式说出「好的，已为您提交…」，后端返回 corrected（卡片标准话术）。
+// 页面应换掉原气泡、停掉原播报，只显示并播报卡片话术一次，不能出现「这一步我还没有做」。
+el('stream').children.length = 0;
+sent.length = 0;
+const repairSay = '报修入口已经准备好，点击卡片上的“打开报修页”，在箭牌 App 里填写设备和问题。';
+context.__api = async (path, opts) => {
+  if (path === '/api/frame') {
+    return {
+      parsed: { kind: 'agent', text: repairSay, partial: false },
+      corrected: true,
+      say: repairSay,
+      cards: [{
+        event: 'demo.repair',
+        data: { kind: 'report', title: '维修服务', body: '助手不创建工单。点击后进入箭牌 App 的报修页，填写设备和问题。', deeplink: 'arrowhome://repair/create?from=ai_assistant', linkText: '打开报修页', note: '已准备好报修入口。', message: repairSay, say: repairSay },
+      }],
+    };
+  }
+  return savedChooseApi(path, opts);
+};
+await context.__sendText('马桶好像有点坏了，你可以帮我报修一下吗？');
+await context.__onAgentFrame({ data: '[A]:[M]:好的，已为您提交' });
+assert.ok(agentLines().some((line) => line.includes('好的，已为您提交')), agentLines().join(' | '));
+await context.__onAgentFrame({ data: '[A]:好的，已为您提交报修申请。' });
+assert.deepEqual(agentLines(), [repairSay]);
+assert.equal(agentLines().some((line) => line.includes('这一步我还没有做')), false, agentLines().join(' | '));
+assert.equal(el('stream').children.filter((node) => String(node.className).startsWith('card')).length, 1);
+assert.ok(sent.includes('[B]'), sent.join(' | '));
+assert.ok(sent.includes('[TTS]:' + repairSay), sent.join(' | '));
+assert.equal(sent.filter((frame) => frame === '[TTS]:' + repairSay).length, 1, sent.join(' | '));
+context.__api = savedChooseApi;
 
 console.log('send-text ok');

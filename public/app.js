@@ -270,6 +270,26 @@ function addCard(card) {
   el.scrollIntoView({ block: 'end' });
 }
 
+// 卡片正文（与 addCard 的渲染一致）：用来判断一句话是不是已经在卡片上出现过，避免卡片 + 气泡重复渲染。
+function cardText(card) {
+  const data = card?.data || {};
+  if (card?.event === 'demo.gate') return (data.reasons || []).join('；') || data.say || '';
+  if (card?.event === 'demo.result') {
+    const body = data.iotResponse || data.response;
+    return data.note || (body && typeof body === 'object' && (body.msg || body.message)) || data.error || '';
+  }
+  if (card?.event === 'demo.choose') return data.say || '有多台设备符合，选一台再下发。';
+  if (card?.event === 'demo.repair') return data.body || data.note || '';
+  if (card?.event === 'demo.suggest') return data.message || '';
+  return '';
+}
+
+function cardShowsText(cards, text) {
+  const want = String(text || '').replace(/\s+/g, '');
+  if (!want) return false;
+  return (cards || []).some((card) => String(cardText(card)).replace(/\s+/g, '') === want);
+}
+
 // 一次动作同时有「放行」和「结果」时只留结果卡。用户只需要知道结果，不需要看到闸门过程。
 function addCards(cards) {
   const list = cards || [];
@@ -304,7 +324,8 @@ async function chooseDevice(action, deviceName, el) {
 function deviceFeedback(out) {
   const text = String(out.spoken || out.receipt || '').trim();
   if (!text) return;
-  addBubble('agent', text);
+  // 结果卡已经写了同一句（例如「指令已发出 …」「没有执行 …」）：只播报，不再画一条重复的文字气泡。
+  if (!cardShowsText(out.cards, text)) addBubble('agent', text);
   if (typeof window.BRTC_SendMessageToUser === 'function') {
     spokenLocal.add(text);
     window.BRTC_SendMessageToUser('[TTS]:' + text);
@@ -403,7 +424,8 @@ async function onAgentFrame(msg) {
     }
     if (finished.spoken) spokenLocal.add(finished.spoken);
     addCards(finished.cards);
-    if (finished.spoken && !(finished.cards || []).some((card) => card.event === 'demo.choose')) addBubble('agent', finished.spoken);
+    // 卡片已经显示同一句时不再画文字气泡（「没有执行 …」「指令已发出 …」只留结果卡）。
+    if (finished.spoken && !cardShowsText(finished.cards, finished.spoken)) addBubble('agent', finished.spoken);
     releaseRoom(gen);
     return;
   }
@@ -497,11 +519,13 @@ async function onAgentFrame(msg) {
   });
   if (stale(gen) || finished.superseded) return;
   agentBuf = '';
-  // 助手没调用函数却声称正在操作：后端把这句拦下了。不显示它，打断播报，换一句如实的。
-  if (finished.untruthful) {
+  // 助手没调用函数却声称正在操作（untruthful），或本轮已有卡片但正文还在声称已完成（corrected）：
+  // 后端把这句拦下了。不显示它，打断原播报，只显示/播报后端给的那一句；内嵌标签兜底出的卡片一并渲染。
+  if (finished.untruthful || finished.corrected) {
     agentBubble?.remove();
     agentBubble = null;
     stopSpeech();
+    if (finished.cards?.length) addCards(finished.cards);
     if (finished.say) {
       addBubble('agent', finished.say);
       speakLocal(finished.say);
@@ -544,9 +568,20 @@ async function handleTagFrame(frame) {
         answerText: lastAgentText || '',
       }),
     });
-    if (out.accepted && out.cards?.length) addCards(out.cards);
+    if (out.accepted && out.cards?.length) {
+      addCards(out.cards);
+      // 报修卡就是这一轮的最终结果：房间若正在念模型那句「已为您提交报修申请」，先停掉，
+      // 随后 /api/frame 会返回卡片的标准话术（corrected），只播那一句。
+      if (out.cards.some((card) => card.event === 'demo.repair')) {
+        const current = agentBubble ? bubbleText(agentBubble).textContent : agentBuf;
+        if (CLAIMED_DONE.test(String(current || ''))) stopSpeech();
+      }
+    }
   } catch {}
 }
+
+// 与 src/truthful.mjs 的 CLAIM 一致：模型声称已经执行/提交的说法。
+const CLAIMED_DONE = /(?:正在|正|马上|这就|已经|已)(?:帮您|帮你|为您|给您)?(?:打开|开启|关闭|执行|冲水|冲一下|操作)|(?:已为您|已经为您|已帮您)(?:开启|打开|关闭|执行|提交|冲)/;
 
 function roomControlAck(frame) {
   let session = '';

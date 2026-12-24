@@ -26,7 +26,7 @@ import { buildHomeDevicesVar, buildRole, visibleReply } from './src/roster.mjs';
 import { createGateway } from './mock/iot-gateway.mjs';
 import { setVariablesFrame } from './src/aiagent.mjs';
 import { untruthfulClaim } from './src/truthful.mjs';
-import { cardsFromTag, parseTag, parseTagText } from './src/tags.mjs';
+import { cardOutcome, cardsFromTag, parseTag, parseTagText } from './src/tags.mjs';
 
 const ENV = loadEnv(ROOT);
 const PORT = Number(ENV.PORT || 8900);
@@ -163,6 +163,72 @@ async function settleTag({ sessionId, raw, userText, answerText, source }) {
     await journal.appendTurn({ sessionId, turnId: 't_' + Date.now(), cards: out.cards });
   }
   return { tag, cards: out.cards, duplicate: false, reason: out.audit?.reason || '' };
+}
+
+// 本轮已经由标签卡片承担结果（报修卡 / 控制建议卡）。
+// 页面把卡片当作这一轮的用户可见结果，[A] 正文要和它对齐，不能两套逻辑各说各话：
+//   - 正文与卡片话术逐字一致：正文留空，只显示卡片（语音仍由房间播一次）；
+//   - 正文还在声称「已为您提交」「已为您执行」：换成卡片的标准话术，页面停掉原播报后只播这一句；
+//   - 有卡片的一轮不再走「这一步我还没有做」的兜底。
+const CARD_TURN_MS = 15_000;
+const recentCards = new Map();
+const cardWaiters = new Map();
+function cardKey(sessionId, turnGen) {
+  return `${sessionId || ''}:${Number(turnGen) || 0}`;
+}
+function wakeCardWaiters(key) {
+  const list = cardWaiters.get(key) || [];
+  cardWaiters.delete(key);
+  for (const wake of list) wake();
+}
+function noteCard(sessionId, turnGen, cards) {
+  const outcome = cardOutcome(cards);
+  if (!outcome) return null;
+  const key = cardKey(sessionId, turnGen);
+  recentCards.set(key, { at: Date.now(), ...outcome });
+  if (recentCards.size > 200) recentCards.delete(recentCards.keys().next().value);
+  wakeCardWaiters(key);
+  return outcome;
+}
+function cardForTurn(sessionId, turnGen) {
+  const key = cardKey(sessionId, turnGen);
+  const rec = recentCards.get(key);
+  if (!rec) return null;
+  if (Date.now() - rec.at > CARD_TURN_MS) {
+    recentCards.delete(key);
+    return null;
+  }
+  return rec;
+}
+/** 等函数调用或标签卡片跟上来（有的模型会先说一句再调用）；任一到达立即返回，不白等 1.5 秒。 */
+function waitForHandled(sessionId, turnGen, ms) {
+  if (sessions.hadFunction(sessionId, turnGen) || cardForTurn(sessionId, turnGen)) return Promise.resolve(true);
+  const key = cardKey(sessionId, turnGen);
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      const list = (cardWaiters.get(key) || []).filter((fn) => fn !== finish);
+      if (list.length) cardWaiters.set(key, list); else cardWaiters.delete(key);
+      resolve(true);
+    };
+    const timer = setTimeout(() => {
+      if (done) return;
+      done = true;
+      const list = (cardWaiters.get(key) || []).filter((fn) => fn !== finish);
+      if (list.length) cardWaiters.set(key, list); else cardWaiters.delete(key);
+      resolve(false);
+    }, ms);
+    cardWaiters.set(key, [...(cardWaiters.get(key) || []), finish]);
+  });
+}
+/** 只差空白/标点时算同一句：用来判断正文是不是在复述卡片话术。 */
+function sameSpoken(a, b) {
+  const norm = (value) => String(value || '').replace(/[\s，。！？、；：,.!?;:~～“”"'‘’]+/g, '');
+  const left = norm(a);
+  return Boolean(left) && left === norm(b);
 }
 
 function sendJson(res, code, obj) {
@@ -331,6 +397,7 @@ const routes = {
       const turnGen = Number.isFinite(Number(bodyTurn)) ? Number(bodyTurn) : sessions.currentTurn(sessionId);
       const isCurrent = () => !turnGen || sessions.currentTurn(sessionId) === turnGen;
       sessions.noteFunction(sessionId, turnGen);
+      wakeCardWaiters(cardKey(sessionId, turnGen));
       if (!isCurrent()) return { superseded: true, cards: [] };
       const finished = DEVICE_ROUTE === 'cloud' && action.action === 'device.control'
         ? await deviceController.prepare({
@@ -375,17 +442,32 @@ const routes = {
     const asked = String(userText || '').trim();
     if (asked) sessions.noteUserText(sessionId, asked);
     const turnGen = Number.isFinite(Number(bodyTurn)) ? Number(bodyTurn) : sessions.currentTurn(sessionId);
-    // 助手没调用函数却声称正在操作：这一轮没见过函数调用，回复里却在说「正在帮你打开」。
-    // 等 1.5 秒看有没有函数调用跟上来（有的模型会先说一句再调用）；没有就不显示、不播这句，换成一句如实的话。
-    if (!sessions.hadFunction(sessionId, turnGen)) {
-      const say = untruthfulClaim(clean);
-      if (say) {
-        await new Promise((resolve) => setTimeout(resolve, 1500));
-        if (!sessions.hadFunction(sessionId, turnGen)) {
-          await audit.append({ kind: 'untruthful.claim', actor: 'app-user', sessionId, level: 'L', decision: 'DENY', result: 'REJECTED', text: clean.slice(0, 120) });
-          return redact({ parsed: { kind: 'agent', text: '', partial: false }, untruthful: true, say, cards: [] });
-        }
+    // 正文内嵌的标签先兜底出卡并记到本轮：后面正文的归类要认得它，卡片不能因为正文声称已完成就被丢掉。
+    let cards = [];
+    if (inlineTag) {
+      const settled = await settleTag({ sessionId, raw: inlineTag, userText: asked, answerText: text, source: 'answer' });
+      if (settled.cards.length) {
+        cards = [...settled.cards];
+        noteCard(sessionId, turnGen, settled.cards);
       }
+    }
+    // 助手没调用函数却声称正在操作：这一轮没见过函数调用或卡片，回复里却在说「正在帮你打开」。
+    // 等 1.5 秒看有没有函数调用或标签卡片跟上来（有的模型会先说一句再调用）；任一到达就立即继续。
+    const claim = untruthfulClaim(clean);
+    if (claim && !sessions.hadFunction(sessionId, turnGen) && !cardForTurn(sessionId, turnGen)) {
+      await waitForHandled(sessionId, turnGen, 1500);
+    }
+    const card = cardForTurn(sessionId, turnGen);
+    if (claim && !sessions.hadFunction(sessionId, turnGen) && !card) {
+      await audit.append({ kind: 'untruthful.claim', actor: 'app-user', sessionId, level: 'L', decision: 'DENY', result: 'REJECTED', text: clean.slice(0, 120) });
+      return redact({ parsed: { kind: 'agent', text: '', partial: false }, untruthful: true, say: claim, cards: [] });
+    }
+    // 本轮已经出过卡片（报修 / 建议），模型正文还在声称已完成：以卡片的标准话术为准，
+    // 页面会停掉原播报后只播这一句，卡片和正文不再各说各话。
+    if (claim && card) {
+      const say = card.say || claim;
+      await audit.append({ kind: 'card.corrected', actor: 'app-user', sessionId, level: 'L', decision: 'ALLOW', result: 'CORRECTED', text: clean.slice(0, 120), say });
+      return redact({ parsed: { kind: 'agent', text: say, partial: false }, corrected: true, say, cards });
     }
     // 云端设备控制只接受 Function Call；问答中的示例 JSON 不触发 IoT。
     const allowedAction = DEVICE_ROUTE === 'cloud' && action?.action === 'device.control' ? null : action;
@@ -395,14 +477,13 @@ const routes = {
     }
     if (finished.cards?.length) {
       await journal.appendTurn({ sessionId, turnId: 't_' + Date.now(), cards: finished.cards });
-    }
-    // 平台通常另发 [E]:[TAG_MSG] 帧（页面走 /api/tag）；若只在 [A] 正文里出现标签，也在这里兜底出卡（15 秒去重）。
-    let cards = Array.isArray(finished.cards) ? [...finished.cards] : [];
-    if (inlineTag) {
-      const settled = await settleTag({ sessionId, raw: inlineTag, userText: asked, answerText: text, source: 'answer' });
-      if (settled.cards.length) cards = [...cards, ...settled.cards];
+      cards = [...finished.cards, ...cards];
     }
     const spoken = String(finished.spoken || '').trim();
+    // 卡片已经逐字显示了同一句（例如建议卡的问题）：只留卡片，不再画重复的文字气泡。
+    if (card && sameSpoken(clean, card.say)) {
+      return redact({ parsed: { kind: 'agent', text: '', partial: false }, action, cards, image: null });
+    }
     const shown = visibleAgent(visibleReply(clean, userText));
     const image = topicImage(shown) ? await latestTopicImage(asked) : null;
     return redact({
@@ -419,6 +500,7 @@ const routes = {
     const asked = String(userText || rec?.lastUserText || '').trim();
     const answer = String(answerText || '').trim();
     const settled = await settleTag({ sessionId, raw, userText: asked, answerText: answer, source: 'tag' });
+    if (settled.cards.length) noteCard(sessionId, sessions.currentTurn(sessionId), settled.cards);
     return redact({
       ok: true,
       accepted: settled.cards.length > 0,

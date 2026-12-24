@@ -120,6 +120,13 @@ assert.equal(repairCard.cards.length, 1);
 assert.equal(repairCard.cards[0].event, 'demo.repair');
 assert.equal(repairCard.cards[0].data.title, '维修服务');
 assert.equal(repairCard.cards[0].data.deeplink, scenario.repair.deeplink.report);
+// 卡片话术用配置里的标准句，不沿用模型 tag.message（模型常写成「好的，已为您提交报修申请。」）。
+assert.equal(repairCard.cards[0].data.say, scenario.repair.report.say);
+assert.equal(repairCard.cards[0].data.message, scenario.repair.report.say);
+const claimedRepair = cardsFromTag('{"XCUSTOM":{"type":"deviceRepair","message":"好的，已为您提交报修申请。"}}', { scenario, userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+assert.equal(claimedRepair.cards.length, 1);
+assert.equal(claimedRepair.cards[0].data.say, scenario.repair.report.say);
+assert.equal(/已为您提交|已提交/.test(claimedRepair.cards[0].data.say), false);
 const rejected = cardsFromTag(parsedText.tag, { scenario, userText: 'AKB1357显示E8是什么故障' });
 assert.equal(rejected.cards.length, 0);
 assert.equal(rejected.audit.decision, 'IGNORED');
@@ -207,23 +214,73 @@ try {
   assert.equal(t2.body.accepted, true);
   assert.equal(t2.body.cards[0].event, 'demo.repair');
   assert.equal(t2.body.cards[0].data.title, '维修服务');
+  assert.equal(t2.body.cards[0].data.say, scenario.repair.report.say);
 
   const t3 = await post('/api/tag', { sessionId: 's-e8', tag: parsedText.tag, userText: 'AKB1357显示E8是什么故障' });
   assert.equal(t3.body.accepted, false);
   assert.equal(t3.body.reason, 'knowledge-question');
   assert.equal(t3.body.cards.length, 0);
 
+  // 报修卡 + 模型正文声称「已为您提交报修申请」：不走「这一步我还没有做」，改成卡片标准话术，只播这一句。
+  const repairClaimTag = `[E]:[TAG_MSG]:${JSON.stringify({ XCUSTOM: { type: 'deviceRepair', message: '好的，已为您提交报修申请。', reason: '' } })}`;
+  const r1 = await post('/api/tag', { sessionId: 's-repair-claim', frame: repairClaimTag, userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  assert.equal(r1.body.accepted, true);
+  assert.equal(r1.body.cards[0].data.say, scenario.repair.report.say);
+  const r1a = await post('/api/frame', { sessionId: 's-repair-claim', frame: '[A]:好的，已为您提交报修申请。', finalText: '好的，已为您提交报修申请。', userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  assert.equal(r1a.body.corrected, true);
+  assert.equal(r1a.body.untruthful, undefined);
+  assert.equal(r1a.body.say, scenario.repair.report.say);
+  assert.equal(r1a.body.parsed.text, scenario.repair.report.say);
+  // 同一轮内嵌标签 + 声称已完成：卡片不能丢，正文同样以卡片话术为准。
+  const inlineRepair = '好的，已为您提交报修申请。\n{"XCUSTOM":{"type":"deviceRepair","message":"好的，已为您提交报修申请。"}}';
+  const r2 = await post('/api/frame', { sessionId: 's-repair-inline', frame: `[A]:${inlineRepair}`, finalText: inlineRepair, userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  assert.equal(r2.body.corrected, true);
+  assert.equal(r2.body.say, scenario.repair.report.say);
+  assert.equal(r2.body.cards.length, 1);
+  assert.equal(r2.body.cards[0].event, 'demo.repair');
+  assert.equal(r2.body.cards[0].data.say, scenario.repair.report.say);
+  // 标签帧晚于 [A] 最终帧到达：不等满 1.5 秒，卡片一到就按卡片话术返回。
+  const slowStart = Date.now();
+  const waiting = post('/api/frame', { sessionId: 's-repair-race', frame: '[A]:好的，已为您提交报修申请。', finalText: '好的，已为您提交报修申请。', userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  await new Promise((resolve) => setTimeout(resolve, 120));
+  await post('/api/tag', { sessionId: 's-repair-race', frame: repairClaimTag, userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  const r3 = await waiting;
+  assert.equal(r3.body.corrected, true);
+  assert.equal(r3.body.say, scenario.repair.report.say);
+  assert.ok(Date.now() - slowStart < 1200, '卡片到达后应立即返回，不白等 1.5 秒');
+
+  // 没有任何卡片、也没调函数却声称已完成：仍走真实性兜底，小冲/报修给专用话术。
+  const u1 = await post('/api/frame', { sessionId: 's-untruthful-xiaochong', frame: '[A]:已为您执行小冲指令。', finalText: '已为您执行小冲指令。', userText: '帮我打开马桶小冲。' });
+  assert.equal(u1.body.untruthful, true);
+  assert.equal(u1.body.say, '这一步我还没有做。想小冲的话，直接对我说“马桶小冲一下”就行。');
+  const u2 = await post('/api/frame', { sessionId: 's-untruthful-repair', frame: '[A]:好的，已为您提交报修申请。', finalText: '好的，已为您提交报修申请。', userText: '马桶好像有点坏了，你可以帮我报修一下吗？' });
+  assert.equal(u2.body.untruthful, true);
+  assert.equal(u2.body.say, '报修需要你在箭牌 App 的报修页填写设备和问题，我这边没有提交工单。');
+
   // [A] 正文内嵌标签：正文只留给人看的文本，卡片走兜底（没有单独 TAG_MSG 帧时也能出卡）。
+  // 建议卡的问题与正文逐字一致时，正文留空，只显示卡片，不再画重复气泡。
   const inlineAnswer = '自动翻盖太灵敏确实不方便，要不要帮你把自动翻盖关掉？\n{"XCUSTOM":{"type":"suggestControl","message":"自动翻盖太灵敏确实不方便，要不要帮你把自动翻盖关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}';
   const a1 = await post('/api/frame', { sessionId: 's-inline', frame: `[A]:${inlineAnswer}`, finalText: inlineAnswer, userText: '翻盖老是自己开，好烦' });
-  assert.equal(a1.body.parsed.text, '自动翻盖太灵敏确实不方便，要不要帮你把自动翻盖关掉？');
+  assert.equal(a1.body.parsed.text, '');
   assert.equal(a1.body.cards.length, 1);
   assert.equal(a1.body.cards[0].event, 'demo.suggest');
+  assert.equal(a1.body.cards[0].data.message, '自动翻盖太灵敏确实不方便，要不要帮你把自动翻盖关掉？');
   // 同一轮 [A] 之后又来了同一条 TAG_MSG 帧：去重，不再弹第二张卡。
   const a2 = await post('/api/tag', { sessionId: 's-inline', frame: `[E]:[TAG_MSG]:{"XCUSTOM":{"type":"suggestControl","message":"自动翻盖太灵敏确实不方便，要不要帮你把自动翻盖关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}`, userText: '翻盖老是自己开，好烦' });
   assert.equal(a2.body.duplicate, true);
   assert.equal(a2.body.cards.length, 0);
-  httpCases.push('HTTP /api/config 暴露 rag/tags', 'HTTP /api/tag 出卡、去重、兜底拒绝', 'HTTP /api/frame 摘除正文标签 JSON 并兜底出卡');
+  // 单独的 TAG_MSG 帧先出卡，随后 [A] 正文复述同一句问题：正文留空，避免卡片 + 气泡重复。
+  const s1 = await post('/api/tag', { sessionId: 's-suggest-text', frame: `[E]:[TAG_MSG]:${suggestRaw}`, userText: '马桶总是自动翻盖怎么办' });
+  assert.equal(s1.body.accepted, true);
+  const s1a = await post('/api/frame', { sessionId: 's-suggest-text', frame: '[A]:可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？', finalText: '可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？', userText: '马桶总是自动翻盖怎么办' });
+  assert.equal(s1a.body.parsed.text, '');
+  httpCases.push(
+    'HTTP /api/config 暴露 rag/tags 状态',
+    'HTTP /api/tag 出卡、去重、兜底拒绝；报修卡话术不沿用模型声称已提交的 message',
+    'HTTP /api/frame 摘除正文标签 JSON 并兜底出卡；建议卡与正文同句时正文留空不重复渲染',
+    'HTTP 报修轮：正文声称已完成改为卡片标准话术（corrected），内嵌标签不丢卡，标签晚到立即唤醒',
+    'HTTP 无卡片无函数却声称已完成仍走 untruthful，小冲/报修给专用话术',
+  );
 } finally {
   child.kill('SIGTERM');
   await once(child, 'exit').catch(() => {});
