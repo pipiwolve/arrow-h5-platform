@@ -1,6 +1,10 @@
 // 不连 BRTC、不连真实 IoT 的模块自测。验闸门、字幕摘动作、授权帧拼接。
 import assert from 'node:assert/strict';
-import { SCENARIO, DEVICES } from '../scenario.mjs';
+import fs from 'node:fs';
+// 自测固定使用仓库内置的多设备夹具，不依赖 .env 的 IOT_FIXTURE_FILE 或仓库外目录。
+const readJson = (rel) => JSON.parse(fs.readFileSync(new URL(rel, import.meta.url), 'utf8'));
+const SCENARIO = readJson('../config/scenario.json');
+const DEVICES = readJson('../config/fixtures/devices.validation-multi.json');
 import { createGate } from './policy.mjs';
 import { actionFromCall, asrUtterance, extractAction, classifyFrame, functionResultFrame, parseFunction, visibleAgent } from './frames.mjs';
 import { topicImage, topicModel, topicView } from './topic.mjs';

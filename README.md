@@ -20,7 +20,9 @@ Domestic Agent API 那条链路要求偏高。这一版改走百度智能云 BRT
 
 ```
 config/scenario.json    人设、指令表、风险、报修地址
-scenario.mjs            读配置，设备清单指向 ../箭牌demo打通/iot/
+config/devices.sample.json  仓库内置模拟设备（mock/演示用）
+scenario.mjs            读配置，设备清单默认读 config/devices.sample.json（IOT_FIXTURE_FILE 可覆盖）
+mock/iot-gateway.mjs    本地 IoT 模拟网关（IOT_MODE=mock）
 src/aiagent.mjs         建实例、停实例、拼 LIC ACTIVE
 src/session.mjs         一次通话：进房参数与激活状态
 src/frames.mjs          字幕帧分类，从回答里摘 iot 块
@@ -92,7 +94,7 @@ npm start
 
 窄屏（760px 以下，手机浏览器）改成上栏：标志在左，通话、设备、审计在右。对话区占满剩余高度，输入栏贴在底部并让出安全区。输入字号 16px，避免 iOS 聚焦时放大页面。按住麦克风用指针捕获，手指移出按钮再松开也会结束录音。键盘弹出时用 `visualViewport` 把输入栏抬到键盘上方。桌面宽度仍是左侧导航。
 
-IoT 默认 `real`，打箭牌 UAT `https://api-uatiot.arrowgroup.com.cn`，凭证与 `箭牌demo打通` 的 `.env` 相同。设备列表、控制、建场景走接口文档的三个地址。设备号和在线状态不写进人设，只在用户要操作设备的那一轮附在文字后面。`IOT_MODE=mock` 才起本地网关 `127.0.0.1:18901`。
+IoT 默认 `real`，打箭牌 UAT `https://api-uatiot.arrowgroup.com.cn`，凭证从 `.env` 读取。设备列表、控制、建场景走接口文档的三个地址。设备号和在线状态不写进人设，只在用户要操作设备的那一轮附在文字后面。`IOT_MODE=mock` 才起本地网关 `127.0.0.1:18901`（`mock/iot-gateway.mjs`），设备目录用 `config/devices.sample.json` 或 `IOT_FIXTURE_FILE`。
 
 ## 这一版还没接上的
 

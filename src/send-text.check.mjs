@@ -106,9 +106,10 @@ const context = {
 };
 vm.createContext(context);
 
-const gateSrc = fs.readFileSync(new URL('../public/turn-gate.js', import.meta.url), 'utf8')
+const readLf = (rel) => fs.readFileSync(new URL(rel, import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+const gateSrc = readLf('../public/turn-gate.js')
   .replace('export { createTurnGate };', 'globalThis.createTurnGate = createTurnGate;');
-const appSrc = fs.readFileSync(new URL('../public/app.js', import.meta.url), 'utf8')
+const appSrc = readLf('../public/app.js')
   .replace("import { createTurnGate } from './turn-gate.js';", '')
   .replace('async function api(path, opts) {', 'async function api(path, opts) { return globalThis.__api(path, opts); /*')
   .replace('  return data;\n}', '  return data;\n*/ }')

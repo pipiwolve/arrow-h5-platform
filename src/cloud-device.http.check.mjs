@@ -27,7 +27,8 @@ async function launch(profile, singleMode = 'auto') {
   const child = spawn(process.execPath, ['server.mjs'], { cwd: root,
     env: { ...process.env, PORT: String(port), IOT_PORT: String(iotPort), IOT_MODE: 'mock',
       IOT_TOKEN: 'local-validation-token', DEVICE_ROUTE: 'cloud', DEVICE_SINGLE: singleMode,
-      IOT_FIXTURE_FILE: `config/fixtures/devices.validation-${profile}.json`, STATE_DIR: path.join(temp, `${profile}-${singleMode}`) },
+      IOT_FIXTURE_FILE: `config/fixtures/devices.validation-${profile}.json`, STATE_DIR: path.join(temp, `${profile}-${singleMode}`),
+      ARROW_ALLOW_NO_ENV: '1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   let stdout = '';

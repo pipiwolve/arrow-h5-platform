@@ -23,7 +23,7 @@ import { catalogRows, summarizeCatalog } from './src/device-catalog.mjs';
 import { actionFromCall, classifyFrame, extractAction, functionResultFrame, visibleAgent } from './src/frames.mjs';
 import { topicImage, topicModel, topicView } from './src/topic.mjs';
 import { buildRole, visibleReply } from './src/roster.mjs';
-import { createGateway } from '../箭牌demo打通/iot/mock-gateway.mjs';
+import { createGateway } from './mock/iot-gateway.mjs';
 
 const ENV = loadEnv(ROOT);
 const PORT = Number(ENV.PORT || 8900);

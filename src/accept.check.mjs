@@ -1,7 +1,11 @@
 // 各类问题验收。不进 BRTC 房间。
 // 设备类走真实闸门和模拟平台；产品、闲聊、连续提问里的房间回答只验路由，不验模型正文。
 import assert from 'node:assert/strict';
-import { SCENARIO, DEVICES } from '../scenario.mjs';
+import fs from 'node:fs';
+// 验收固定使用仓库内置的多设备夹具，不依赖 .env 的 IOT_FIXTURE_FILE 或仓库外目录。
+const readJson = (rel) => JSON.parse(fs.readFileSync(new URL(rel, import.meta.url), 'utf8'));
+const SCENARIO = readJson('../config/scenario.json');
+const DEVICES = readJson('../config/fixtures/devices.validation-multi.json');
 import { createGate } from './policy.mjs';
 import { createTurn } from './turn.mjs';
 import { asrUtterance, visibleAgent } from './frames.mjs';
