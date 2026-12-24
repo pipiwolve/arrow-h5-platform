@@ -252,7 +252,7 @@ function addCard(card) {
     const ok = document.createElement('button');
     ok.type = 'button';
     ok.className = 'yes';
-    ok.textContent = '确认关闭';
+    ok.textContent = data.confirmLabel || (data.value === 'on' ? '确认执行' : '确认关闭');
     ok.onclick = () => {
       if (el.dataset.sent) return;
       el.dataset.sent = '1';

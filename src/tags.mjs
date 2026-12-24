@@ -250,10 +250,12 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
     const title = verdict.feature === 'watering'
       ? '要不要帮你冲一下？'
       : (verdict.value === 'on' ? '要不要帮你打开？' : '要不要帮你关掉？');
+    const confirmLabel = verdict.feature === 'watering' ? '确认冲水' : (verdict.value === 'on' ? '确认打开' : '确认关闭');
     const card = {
       event: 'demo.suggest',
       data: {
         title,
+        confirmLabel,
         cmd: verdict.cmd,
         feature: verdict.feature,
         value: verdict.value,
