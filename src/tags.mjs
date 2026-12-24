@@ -4,7 +4,7 @@
 // H5 指令表（config/scenario.json 的 commands）+ 标签字段一致性 + 用户原话决定。
 // 这样提示词可以保持简短通用，白名单自动跟随控制模板/H5 后端支持的全部功能，不硬编码某几个指令。
 
-import { featureAliases, featureName } from './device-catalog.mjs';
+import { featureAliases, featureName, normalizeParamValue } from './device-catalog.mjs';
 
 // 旧版标签动作名（薄网关 action / 首版标签用词）→ control_device 语义 feature 的兼容映射。
 const LEGACY_FEATURE_ALIASES = {
@@ -16,19 +16,16 @@ const LEGACY_FEATURE_ALIASES = {
 };
 // 卡片展示名与确认话术（纯 UI 文案；是否允许建议以 scenario.commands 为准）。
 const FEATURE_LABELS = {
-  warm_air: '浴霸暖风',
-  watering: '大冲',
-  night_light: '夜灯',
-  auto_closing: '自动翻盖',
-  kicking: '脚触感应',
-  auto_oiling_porcelain: '自动润瓷',
-  onoff: '电源',
-  water_in: '浴缸进水',
+  warm_air: '浴霸暖风', water_in: '浴缸进水', onoff: '电源', night_light: '夜灯',
+  watering: '大冲', small_flush: '小冲', auto_closing: '自动翻盖', kicking: '脚触感应',
+  auto_oiling_porcelain: '自动润瓷', lid_flip: '翻盖', ring_flip: '翻圈',
+  seat_heat: '座温档位', wash_mode: '清洗模式', bath_temp: '浴霸温度', towel_temp: '毛巾架温度',
+  bath_light: '浴霸照明', ventilation: '浴霸换气', vanity_light: '镜柜照明', defog: '镜柜除雾',
 };
 
 const TAG_PREFIX = /^\[E\]:\[TAG_MSG\]:?/;
 const XCUSTOM_MARK = /\{\s*"XCUSTOM"\s*:/;
-const ASK = /要不要|需要帮|是否要|要我帮|需要我帮|要不要我|帮你把|帮您把|把[^，。！？?]{1,16}(?:关掉|关闭|打开|开启)[^。！!]{0,8}[吗么]/;
+const ASK = /要不要|需要帮|是否要|要我帮|需要我帮|要不要我|帮你把|帮您把|把[^，。！？?]{1,16}(?:关掉|关闭|打开|开启|调到|调成|设为|设置成|切换到|换成)[^。！!]{0,8}[吗么]/;
 // 方法/知识问句（“怎么办”是求助，不算方法问句）。
 const METHOD = /怎么(?:开|关|关闭|打开|调|用|设置|操作|弄|修)|如何|怎样|说明书|是什么|什么意思|为什么|原因|哪里|先查/;
 const KNOWLEDGE_TOKEN = /[A-Za-z]+\d+/; // AKB1357、FLM0814、E8 等型号或故障代号
@@ -37,7 +34,7 @@ const MALFUNCTION_CUE = /坏了|坏掉|失灵|失效|不好用|不能用|无法�
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
 // 不属于已支持可控功能的抱怨对象：无法靠关闭/执行某个已支持功能解决，不弹建议卡。
 // 注意不能只写“离座”：模型会用“离座感应太灵敏”描述自动翻盖，真正表外的是“离座冲水/离座智感冲水”。
-const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|座温|座圈加热|除臭|泡沫|亮度|水温|风温|风速|定时/;
+const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|除臭|泡沫|亮度|水温|风温|风速|定时/;
 
 export function canonicalFeature(raw) {
   const name = featureName(String(raw || '').trim());
@@ -52,11 +49,14 @@ export function suggestCommands(scenario) {
   const map = new Map();
   for (const spec of scenario?.commands || []) {
     const feature = canonicalFeature(spec.feature || String(spec.cmd || '').replace(/^switch_/, ''));
-    const values = (spec.params?.switch || []).map((v) => String(v).toLowerCase());
-    if (!feature || !values.length) continue;
+    const param = Object.keys(spec.params || {})[0] || '';
+    const values = (spec.params?.[param] || []).map((v) => String(v).toLowerCase());
+    if (!feature || !param || !values.length) continue;
     map.set(feature, {
       feature,
       cmd: spec.cmd || `switch_${feature}`,
+      param,
+      params: spec.params || {},
       desc: spec.desc || FEATURE_LABELS[feature] || feature,
       values,
       appliesTo: spec.appliesTo || [],
@@ -101,7 +101,7 @@ export function normalizeTag(obj) {
   if (type === 'suggestControl') {
     const rawCmd = String(rawControl?.cmd ?? rawControl?.action ?? '').trim();
     const cmd = canonicalFeature(rawCmd);
-    const value = String(rawControl?.value ?? rawControl?.operation ?? 'off').trim().toLowerCase();
+    const value = String(rawControl?.value ?? rawControl?.operation ?? '').trim().toLowerCase();
     return {
       type,
       message,
@@ -172,8 +172,9 @@ export function decideSuggest(tag, { userText = '', answerText = '', scenario } 
   const feature = canonicalFeature(tag.control?.cmd);
   const spec = commands.get(feature);
   if (!spec) return { accept: false, reason: 'cmd-not-allowed' };
-  const value = String(tag.control?.value || '').trim().toLowerCase();
-  if (!spec.values.includes(value)) return { accept: false, reason: 'value-not-allowed' };
+  const rawValue = String(tag.control?.value || '').trim();
+  const value = normalizeParamValue(spec, spec.param, rawValue || (spec.param === 'switch' ? 'off' : ''), '');
+  if (!value || !spec.values.includes(String(value).toLowerCase())) return { accept: false, reason: 'value-not-allowed' };
   const msg = String(tag.message || '');
   const answer = String(answerText || '');
   const body = msg || answer;
@@ -196,11 +197,20 @@ export function decideSuggest(tag, { userText = '', answerText = '', scenario } 
   if (!hasAsk) return { accept: false, reason: 'no-question' };
   if (CLAIMED_DONE.test(msg)) return { accept: false, reason: 'claimed-done' };
   const question = ASK.test(msg) ? msg : answer;
-  const confirmText = feature === 'watering' ? '大冲一下' : `把${label}${value === 'on' ? '打开' : '关掉'}`;
+  let confirmText;
+  if (feature === 'watering') confirmText = '大冲一下';
+  else if (feature === 'small_flush') confirmText = '小冲一下';
+  else if (feature === 'wash_mode') confirmText = value === '2' ? '用妇洗模式' : '用臀洗模式';
+  else if (feature === 'seat_heat') confirmText = `把座温调到${value}档`;
+  else if (feature === 'bath_temp') confirmText = `把浴霸温度调到${value}度`;
+  else if (feature === 'towel_temp') confirmText = `把毛巾架温度调到${value}度`;
+  else if (spec.param !== 'switch') confirmText = `把${label}设置为${value}`;
+  else confirmText = `把${label}${value === 'on' ? '打开' : '关掉'}`;
   return {
     accept: true,
     cmd: feature,
     feature,
+    param: spec.param,
     value,
     operation: value,
     functionName: label,
@@ -247,10 +257,14 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
   if (tag.type === 'suggestControl') {
     const verdict = decideSuggest(tag, { userText, answerText, scenario });
     if (!verdict.accept) return { cards: [], audit: { type: tag.type, decision: 'IGNORED', reason: verdict.reason, cmd: tag.control?.cmd || '', tag } };
+    const nonSwitch = verdict.param && verdict.param !== 'switch';
     const title = verdict.feature === 'watering'
       ? '要不要帮你冲一下？'
-      : (verdict.value === 'on' ? '要不要帮你打开？' : '要不要帮你关掉？');
-    const confirmLabel = verdict.feature === 'watering' ? '确认冲水' : (verdict.value === 'on' ? '确认打开' : '确认关闭');
+      : (verdict.feature === 'small_flush' ? '要不要帮你小冲一下？'
+      : (nonSwitch ? `要不要帮你调整${verdict.functionName}？` : (verdict.value === 'on' ? '要不要帮你打开？' : '要不要帮你关掉？')));
+    const confirmLabel = verdict.feature === 'watering' ? '确认冲水'
+      : (verdict.feature === 'small_flush' ? '确认小冲'
+      : (nonSwitch ? '确认设置' : (verdict.value === 'on' ? '确认打开' : '确认关闭')));
     const card = {
       event: 'demo.suggest',
       data: {
@@ -258,6 +272,7 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
         confirmLabel,
         cmd: verdict.cmd,
         feature: verdict.feature,
+        param: verdict.param,
         value: verdict.value,
         operation: verdict.operation,
         functionName: verdict.functionName,

@@ -165,17 +165,19 @@ assert.equal(vague.cmd, 'switch_onoff');
 assert.equal(commandFromText('把主卫马桶关掉', SCENARIO.commands), 'switch_onoff');
 assert.equal(commandFromText('把自动翻盖关掉', SCENARIO.commands), 'switch_auto_closing');
 assert.equal(commandFromText('关掉马桶的夜灯', SCENARIO.commands), 'switch_night_light');
-assert.equal(commandFromText('帮我小冲', SCENARIO.commands), '');
+assert.equal(commandFromText('帮我小冲', SCENARIO.commands), 'switch_watering_small');
 assert.equal(valueFromText('关一下镜柜'), 'off');
 assert.equal(valueFromText('不要关夜灯'), 'on');
 assert.equal(valueFromText('别关'), 'on');
 assert.equal(valueFromText('不要打开'), 'off');
 assert.equal(valueFromText('别夜灯了'), 'off');
-assert.equal(SCENARIO.commands.some((c) => c.cmd === 'switch_watering_small'), false);
-assert.equal(
-  retiredCommandReason({ action: 'device.control', targets: [{ cmd: '' }] }, '帮我小冲'),
-  '平台暂不支持小冲，可以说“大冲”或“冲水”。',
-);
+assert.equal(SCENARIO.commands.some((c) => c.cmd === 'switch_watering_small'), true);
+assert.equal(SCENARIO.commands.length, 19);
+assert.equal(commandFromText('把座温调到五档', SCENARIO.commands), 'gear_seat_temp');
+assert.equal(commandFromText('切换到妇洗模式', SCENARIO.commands), 'mode_cleaning');
+assert.equal(commandFromText('打开镜柜除雾', SCENARIO.commands), 'switch_defogging');
+assert.equal(commandFromText('打开浴霸照明', SCENARIO.commands), 'switch_lighting');
+assert.equal(retiredCommandReason({ action: 'device.control', targets: [{ cmd: '' }] }, '帮我小冲'), '');
 const dirty = redact({
   cards: [{
     data: {

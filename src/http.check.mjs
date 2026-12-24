@@ -90,14 +90,13 @@ try {
   });
   await waitReady(child);
 
-  // 小冲：平台不认，必须拒绝且不产生执行结果。
+  // 小冲：19 动作全量接入后走 switch_watering_small（不等价于大冲），先进入选设备卡。
   const small = await post(port, '/api/intent', { sessionId: 'hs_http', text: '帮我小冲', turnGen: 0 });
   assert.equal(small.status, 200);
-  const smallGate = small.body.cards.find((c) => c.event === 'demo.gate');
-  assert.ok(smallGate, JSON.stringify(small.body));
-  assert.equal(smallGate.data.decision, 'deny');
-  assert.match(smallGate.data.reasons[0], /平台暂不支持小冲/);
-  assert.equal(small.body.cards.some((c) => c.event === 'demo.result'), false);
+  const smallChoose = small.body.cards.find((c) => c.event === 'demo.choose');
+  assert.ok(smallChoose, JSON.stringify(small.body));
+  assert.equal(smallChoose.data.action.targets[0].cmd, 'switch_watering_small');
+  assert.equal(smallChoose.data.action.targets[0].value, 'on');
 
   // 裸开关：没有具体功能词时落到 switch_onoff，具体指令仍然优先。
   const onoff = await post(port, '/api/intent', { sessionId: 'hs_http', text: '把主卫马桶关掉', turnGen: 0 });

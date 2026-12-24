@@ -89,17 +89,10 @@ for (const [kind, input, category, expect] of operate) {
   record(kind, input, only && cmdOf(after) === expect && after.cards.some((c) => c.event === 'demo.result' && c.data.result === 'SUCCEEDED'), `${cmdOf(after)}，候选 ${choose.data.choices.length} 台`);
 }
 
-const beforeSmall = calls.length;
 const small = await ask('帮我小冲');
-record(
-  '小冲',
-  '帮我小冲',
-  small.cards[0]?.event === 'demo.gate'
-    && small.cards[0].data.decision === 'deny'
-    && /平台暂不支持小冲/.test(small.cards[0].data.reasons?.[0] || '')
-    && calls.length === beforeSmall,
-  small.cards[0]?.data?.reasons?.[0] || '没有拒绝',
-);
+const smallChoose = small.cards.find((c) => c.event === 'demo.choose');
+const smallAfter = await pick(small, '帮我小冲');
+record('小冲', '帮我小冲', !!smallChoose && cmdOf(smallAfter) === 'switch_watering_small/on' && smallAfter.cards.some((c) => c.event === 'demo.result' && c.data.result === 'SUCCEEDED'), `小冲不再按大冲处理，${cmdOf(smallAfter)}`);
 
 const chat = '你好';
 record('闲聊', chat, topicModel(chat) === '' && !/打开|关闭|冲|夜灯|翻盖|进水|报修/.test(chat), '留给房间，不进本地指令');

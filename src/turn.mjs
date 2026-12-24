@@ -4,8 +4,11 @@
 import { completeList, fillTargets, narrowDevices, retiredCommandReason, trustedName } from './resolve.mjs';
 
 const ACTION_PHRASE = {
-  switch_watering: '冲水', switch_warm_air: '暖风', switch_night_light: '夜灯', switch_auto_closing: '自动翻盖',
-  switch_kicking: '脚触感应', switch_auto_oiling_porcelain: '自动润瓷', switch_onoff: '电源', switch_water_in: '进水',
+  switch_watering: '冲水', switch_watering_small: '小冲', switch_warm_air: '暖风', switch_night_light: '夜灯',
+  switch_auto_closing: '自动翻盖', switch_kicking: '脚触感应', switch_auto_oiling_porcelain: '自动润瓷',
+  switch_onoff: '电源', switch_water_in: '进水', switch_plate: '翻盖', switch_race: '翻圈',
+  gear_seat_temp: '座温档位', mode_cleaning: '清洗模式', temp_set: '温度',
+  switch_lighting: '照明', switch_change_air: '换气', switch_light: '照明', switch_defogging: '除雾',
 };
 
 /** 平台受理不等于硬件已执行。话术说「指令已发出」，不说「已经打开」。 */
@@ -14,7 +17,9 @@ function acceptedLine(targets) {
   if (!first) return '好的，指令已发出。';
   const what = [first.room, first.deviceTagName].filter(Boolean).join('') || '设备';
   if (first.cmd === 'switch_watering') return `好的，${what}冲水指令已发出。`;
+  if (first.cmd === 'switch_watering_small') return `好的，${what}小冲指令已发出。`;
   const act = ACTION_PHRASE[first.cmd] || '控制';
+  if (first.param && first.param !== 'switch') return `好的，${what}${act}已设置为${first.value}。`;
   return `好的，${what}${act}${first.value === 'off' ? '关闭' : '打开'}指令已发出。`;
 }
 
@@ -23,7 +28,8 @@ function semanticToCommands(list, commands) {
   return (Array.isArray(list) ? list : []).map((item) => {
     if (!item || typeof item !== 'object' || !item.feature || item.cmd) return item;
     const spec = commands.find((c) => (c.feature || c.cmd.replace(/^switch_/, '')) === item.feature);
-    return { ...item, cmd: spec?.cmd || '', param: item.param || 'switch', value: item.operation || item.value || '' };
+    const param = item.param || Object.keys(spec?.params || {})[0] || 'switch';
+    return { ...item, cmd: spec?.cmd || '', param, value: item.operation || item.value || '' };
   });
 }
 

@@ -10,7 +10,12 @@ const ACTIONS = new Set(['device.control', 'scene.create', 'repair.open']);
 
 export function createGate({ scenario, devices }) {
   const byName = new Map(devices.map((d) => [d.deviceName, d]));
-  const commands = new Map(scenario.commands.map((c) => [c.cmd, c]));
+  // 同一 cmd 可能按品类有不同参数域（如 temp_set：浴霸 25-46 / 毛巾架 30-60），按 cmd 存列表再按品类选。
+  const commandMap = new Map();
+  for (const c of scenario.commands) {
+    if (!commandMap.has(c.cmd)) commandMap.set(c.cmd, []);
+    commandMap.get(c.cmd).push(c);
+  }
   const { homeId } = scenario.iot;
   const { maxTargetsPerCall, defaultRiskLevel } = scenario.policy;
   const pending = new Map();
@@ -33,9 +38,11 @@ export function createGate({ scenario, devices }) {
     }
     const dev = byName.get(item.deviceName);
     if (!dev) throw new Error(`设备不在该家庭：${item.deviceName}`);
-    const spec = commands.get(item.cmd);
-    if (!spec) throw new Error(`指令不在指令表内：${item.cmd}`);
-    if (!spec.appliesTo.includes(dev.categoryCode)) {
+    const specs = commandMap.get(item.cmd) || [];
+    if (!specs.length) throw new Error(`指令不在指令表内：${item.cmd}`);
+    const spec = specs.find((c) => c.appliesTo.includes(dev.categoryCode) && c.params && c.params[item.param])
+      || specs.find((c) => c.appliesTo.includes(dev.categoryCode));
+    if (!spec) {
       throw new Error(`${dev.deviceTagName} 不支持指令 ${item.cmd}`);
     }
     if (Array.isArray(dev.capability) && !dev.capability.includes(item.cmd)) {

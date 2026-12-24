@@ -46,9 +46,10 @@ export function buildRole({ scenario, devices, live }) {
     }
     lines.push('离线设备由后端停止下发并说明原因。');
   }
-  lines.push('指令参数名都是 switch，取值逐字使用：');
+  lines.push('指令表（cmd、参数、取值逐字使用）：');
   for (const c of scenario.commands) {
-    const vals = Object.entries(c.params).map(([k, v]) => `${k}=${v.join('/')}`).join(' ');
+    const fmt = (v) => (v.length > 4 && v.every((x) => /^\d+$/.test(x)) ? `${v[0]}-${v[v.length - 1]}` : v.join('/'));
+    const vals = Object.entries(c.params).map(([k, v]) => `${k}=${fmt(v)}`).join(' ');
     lines.push(`- ${c.cmd} ${vals} ${c.desc}`);
   }
   lines.push('知识问答直接回答；只有明确的执行要求才调用控制函数，后端返回结果后再反馈。');

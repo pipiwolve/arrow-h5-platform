@@ -14,7 +14,12 @@
         "switch_auto_closing",
         "switch_kicking",
         "switch_auto_oiling_porcelain",
-        "switch_onoff"
+        "switch_onoff",
+        "switch_watering_small",
+        "switch_plate",
+        "switch_race",
+        "gear_seat_temp",
+        "mode_cleaning"
       ]
     },
     {
@@ -24,7 +29,10 @@
       "onlineStatus": 1,
       "room": "",
       "capability": [
-        "switch_warm_air"
+        "switch_warm_air",
+        "temp_set",
+        "switch_lighting",
+        "switch_change_air"
       ]
     },
     {
@@ -35,7 +43,9 @@
       "room": "",
       "capability": [
         "switch_night_light",
-        "switch_onoff"
+        "switch_onoff",
+        "switch_light",
+        "switch_defogging"
       ]
     }
   ]

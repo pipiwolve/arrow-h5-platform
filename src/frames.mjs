@@ -92,7 +92,7 @@ export function actionFromCall(call) {
       targets: [{
         deviceName: String(row.deviceName || ''),
         cmd: String(row.cmd || ''),
-        param: String(row.param || 'switch'),
+        param: String(row.param || ''),
         value: String(row.value || ''),
       }],
       say: String(row.say || ''),

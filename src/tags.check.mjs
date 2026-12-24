@@ -58,6 +58,15 @@ const generalized = [
   ['onoff', 'off', '马桶一直通电太费电，要不要帮你把电源关掉？', '马桶一直通电太费电', '把电源关掉'],
   ['water_in', 'off', '浴缸进水一直开着太浪费水，要不要帮你把浴缸进水关掉？', '浴缸进水一直开着太浪费水', '把浴缸进水关掉'],
   ['auto_closing', 'on', '晚上起夜不方便，要不要帮你把自动翻盖打开？', '晚上起夜不方便', '把自动翻盖打开'],
+  ['small_flush', 'on', '冲不干净也可以小冲一下，要不要帮你小冲？', '马桶有点脏想小冲', '小冲一下'],
+  ['lid_flip', 'off', '用完记得把马桶盖合上，要不要帮你把翻盖关掉？', '马桶盖子总是开着', '把翻盖关掉'],
+  ['ring_flip', 'on', '要不要帮你把翻圈打开？', '翻圈没打开', '把翻圈打开'],
+  ['vanity_light', 'off', '镜柜照明一直开着费电，要不要帮你把镜柜照明关掉？', '镜柜照明一直开着太费电', '把镜柜照明关掉'],
+  ['defog', 'off', '镜柜除雾一直开着费电，要不要帮你把镜柜除雾关掉？', '镜柜除雾一直开着太费电', '把镜柜除雾关掉'],
+  ['bath_light', 'off', '浴霸照明太亮刺眼，要不要帮你把浴霸照明关掉？', '浴霸照明太亮了', '把浴霸照明关掉'],
+  ['bath_temp', '30', '浴霸温度太高了，要不要帮你把浴霸温度调到30度？', '浴霸温度太高了', '把浴霸温度调到30度'],
+  ['seat_heat', '5', '座温太高了，要不要帮你把座温调到5档？', '座温太高了', '把座温调到5档'],
+  ['wash_mode', '2', '要不要帮你切换到妇洗模式？', '想换妇洗', '用妇洗模式'],
 ];
 for (const [cmd, value, msg, userText, confirm] of generalized) {
   const v = ds(mkSuggest(cmd, value, msg), { userText });
@@ -71,7 +80,8 @@ assert.equal(ds(mkSuggest('auto_lid', 'toggle', '要不要帮你把自动翻盖�
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把暖风关掉？'), { userText: '暖风太热了' }).reason, 'function-mismatch');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把自动翻盖关掉？'), { userText: '暖风太热了' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '说明书未记载其他调整方法。要不要帮你把自动翻盖关掉？'), { userText: '自动冲水太频繁了怎么办' }).reason, 'unsupported-target');
-assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '座温不太热怎么办' }).reason, 'unsupported-target');
+assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '座温不太热怎么办' }).reason, 'feature-user-mismatch');
+assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '除臭一直开着太费电' }).reason, 'unsupported-target');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '夜灯亮度怎么调' }).reason, 'unsupported-target');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '是不是离座感应太灵敏了？要不要帮你把自动翻盖关掉？'), { userText: '马桶总是自动翻盖怎么办？' }).accept, true);
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把自动翻盖或者脚触感应关掉？'), { userText: '自动冲水太频繁了怎么办' }).reason, 'ambiguous');

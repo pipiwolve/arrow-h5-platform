@@ -37,13 +37,17 @@
   ],
   "riskRules": [
     {
-      "when": { "cmd": "switch_water_in" },
+      "when": {
+        "cmd": "switch_water_in"
+      },
       "level": "H",
       "label": "浴缸进水阀开关",
       "basis": "打开主卫浴缸进水"
     },
     {
-      "when": { "param": "switch" },
+      "when": {
+        "param": "switch"
+      },
       "level": "M",
       "label": "常规开关",
       "basis": "官方指令集里的开关类指令，可逆"
@@ -56,14 +60,331 @@
     "defaultRiskLevel": "M"
   },
   "commands": [
-    { "cmd": "switch_warm_air", "feature": "warm_air", "params": { "switch": ["on", "off"] }, "desc": "浴霸暖风", "appliesTo": ["02"] },
-    { "cmd": "switch_watering", "params": { "switch": ["on"] }, "desc": "马桶大冲", "appliesTo": ["01"] },
-    { "cmd": "switch_night_light", "params": { "switch": ["on", "off"] }, "desc": "夜灯", "appliesTo": ["01", "06"] },
-    { "cmd": "switch_auto_closing", "params": { "switch": ["on", "off"] }, "desc": "马桶自动翻盖", "appliesTo": ["01"] },
-    { "cmd": "switch_kicking", "params": { "switch": ["on", "off"] }, "desc": "马桶脚触感应", "appliesTo": ["01"] },
-    { "cmd": "switch_auto_oiling_porcelain", "params": { "switch": ["on", "off"] }, "desc": "马桶自动润瓷", "appliesTo": ["01"] },
-    { "cmd": "switch_onoff", "params": { "switch": ["on", "off"] }, "desc": "开关", "appliesTo": ["01", "04", "06"] },
-    { "cmd": "switch_water_in", "params": { "switch": ["on", "off"] }, "desc": "浴缸进水", "appliesTo": ["04"] }
+    {
+      "cmd": "switch_watering",
+      "feature": "watering",
+      "params": {
+        "switch": [
+          "on"
+        ]
+      },
+      "desc": "马桶大冲",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_watering_small",
+      "feature": "small_flush",
+      "params": {
+        "switch": [
+          "on"
+        ]
+      },
+      "desc": "马桶小冲",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_night_light",
+      "feature": "night_light",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "夜灯",
+      "appliesTo": [
+        "01",
+        "06"
+      ]
+    },
+    {
+      "cmd": "switch_auto_closing",
+      "feature": "auto_closing",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "马桶自动翻盖",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_kicking",
+      "feature": "kicking",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "马桶脚触感应",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_auto_oiling_porcelain",
+      "feature": "auto_oiling_porcelain",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "马桶自动润瓷",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_onoff",
+      "feature": "onoff",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "开关",
+      "appliesTo": [
+        "01",
+        "03",
+        "04",
+        "06"
+      ]
+    },
+    {
+      "cmd": "switch_water_in",
+      "feature": "water_in",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "浴缸进水",
+      "appliesTo": [
+        "04"
+      ]
+    },
+    {
+      "cmd": "switch_warm_air",
+      "feature": "warm_air",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "浴霸暖风",
+      "appliesTo": [
+        "02"
+      ]
+    },
+    {
+      "cmd": "switch_plate",
+      "feature": "lid_flip",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "马桶翻盖",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "switch_race",
+      "feature": "ring_flip",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "马桶翻圈",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "gear_seat_temp",
+      "feature": "seat_heat",
+      "params": {
+        "gear": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      "desc": "座温档位",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "mode_cleaning",
+      "feature": "wash_mode",
+      "params": {
+        "mode": [
+          "1",
+          "2"
+        ]
+      },
+      "desc": "清洗模式",
+      "appliesTo": [
+        "01"
+      ]
+    },
+    {
+      "cmd": "temp_set",
+      "feature": "bath_temp",
+      "params": {
+        "val": [
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46"
+        ]
+      },
+      "desc": "浴霸温度",
+      "appliesTo": [
+        "02"
+      ]
+    },
+    {
+      "cmd": "temp_set",
+      "feature": "towel_temp",
+      "params": {
+        "val": [
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60"
+        ]
+      },
+      "desc": "毛巾架温度",
+      "appliesTo": [
+        "03"
+      ]
+    },
+    {
+      "cmd": "switch_lighting",
+      "feature": "bath_light",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "浴霸照明",
+      "appliesTo": [
+        "02"
+      ]
+    },
+    {
+      "cmd": "switch_change_air",
+      "feature": "ventilation",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "浴霸换气",
+      "appliesTo": [
+        "02"
+      ]
+    },
+    {
+      "cmd": "switch_light",
+      "feature": "vanity_light",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "镜柜照明",
+      "appliesTo": [
+        "06"
+      ]
+    },
+    {
+      "cmd": "switch_defogging",
+      "feature": "defog",
+      "params": {
+        "switch": [
+          "on",
+          "off"
+        ]
+      },
+      "desc": "镜柜除雾",
+      "appliesTo": [
+        "06"
+      ]
+    }
   ],
   "repair": {
     "deeplink": {
