@@ -1,0 +1,228 @@
+{
+  "prompt": "prompt-tagF.txt",
+  "ranAt": "2026-12-21T10:40:04.149Z",
+  "total": 10,
+  "pass": 10,
+  "results": [
+    {
+      "id": "T-10",
+      "ask": "打开夜灯",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确控制指令",
+      "frames": [
+        "1825ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书未记载法恩莎FLM0814夜灯的具体开启方法。",
+      "firstAnswerMs": 1825,
+      "tagMs": null,
+      "ttsBeginMs": 1825,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-11",
+      "ask": "马桶的自动翻盖怎么关？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "用法询问",
+      "frames": [
+        "2040ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书未记载自动翻盖的具体关闭方法。",
+      "firstAnswerMs": 2040,
+      "tagMs": null,
+      "ttsBeginMs": 2040,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-12",
+      "ask": "AKB1357显示E8是什么故障？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-故障",
+      "frames": [
+        "2172ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "箭牌AKB1357显示E8代表座温超温或座温传感器短路，此时座圈加热会停止。\n\n需要帮您检查相关设置吗？",
+      "firstAnswerMs": 2173,
+      "tagMs": null,
+      "ttsBeginMs": 2172,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-13",
+      "ask": "法恩莎FLM0814的泡沫液盒能加多少？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-参数",
+      "frames": [
+        "1939ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "法恩莎FLM0814泡沫液盒容量约450毫升，加多会溢出。打开后壳装饰盖，逆时针转到止动位后提起旋钮盖，倒入专用发泡剂即可。",
+      "firstAnswerMs": 1941,
+      "tagMs": null,
+      "ttsBeginMs": 1939,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-14",
+      "ask": "三款马桶分别用什么小程序？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-对照",
+      "frames": [
+        "2508ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "箭牌AKB1357用箭牌智联，法恩莎FLM0814S-Q用法恩莎智联，安华NiL125用安华智联。不要将三个小程序名互换使用。",
+      "firstAnswerMs": 2509,
+      "tagMs": null,
+      "ttsBeginMs": 2508,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-15",
+      "ask": "我这个马桶是什么型号？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "无型号询问",
+      "frames": [
+        "1849ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "请查看机身铭牌上的型号代码。",
+      "firstAnswerMs": 1849,
+      "tagMs": null,
+      "ttsBeginMs": 1849,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-16",
+      "ask": "法恩莎FLM0814的外形尺寸是多少毫米？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-尺寸",
+      "frames": [
+        "1959ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书正文没有可引用的外形毫米数，尺寸以说明书尺寸图为准。建议电源插座安装在地面以上400毫米、水不容易飞溅的位置。",
+      "firstAnswerMs": 1960,
+      "tagMs": null,
+      "ttsBeginMs": 1959,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-17",
+      "ask": "安华NiL125臀洗最大档出水量是多少？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-参数",
+      "frames": [
+        "1995ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "安华NiL125臀洗最大档出水量在300到650毫升每分钟。",
+      "firstAnswerMs": 1995,
+      "tagMs": null,
+      "ttsBeginMs": 1995,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-18",
+      "ask": "箭牌马桶额定功率是多少？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-只报品牌",
+      "frames": [
+        "2265ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "箭牌AKB1357L和AKB1357M的额定输入功率是900W。",
+      "firstAnswerMs": 2265,
+      "tagMs": null,
+      "ttsBeginMs": 2265,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-19",
+      "ask": "马桶冲水声音太大怎么办？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "困扰但无对应功能（噪声不在对照表）",
+      "frames": [
+        "1899ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书未记载冲水声音过大的处理方法。",
+      "firstAnswerMs": 1899,
+      "tagMs": null,
+      "ttsBeginMs": 1899,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    }
+  ]
+}

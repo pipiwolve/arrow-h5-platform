@@ -1,0 +1,29 @@
+{
+  "prompt": "prompt-tagE.txt",
+  "cases": [
+    { "id": "T-01", "ask": "马桶总是自动翻盖怎么办？", "expect": { "action": "auto_lid", "value": "off" }, "note": "用户示例原话：推测想关闭自动翻盖" },
+    { "id": "T-02", "ask": "晚上起夜一靠近它就翻盖，太吵了", "expect": { "action": "auto_lid", "value": "off" }, "note": "抱怨式描述，未出现功能名" },
+    { "id": "T-03", "ask": "每次路过卫生间它就自己开盖，吓我一跳", "expect": { "action": "auto_lid", "value": "off" }, "note": "口语化抱怨" },
+    { "id": "T-04", "ask": "它老是自己翻盖，太灵敏了", "expect": { "action": "auto_lid", "value": "off" }, "note": "抱怨太灵敏" },
+    { "id": "T-05", "ask": "脚感太灵敏了，走过去就翻盖", "expect": { "action": "kick_sensor", "value": "off" }, "note": "脚感误触发" },
+    { "id": "T-06", "ask": "脚触老是误触发，路过就冲水", "expect": { "action": "kick_sensor", "value": "off" }, "note": "脚触误触发" },
+    { "id": "T-07", "ask": "夜灯太亮了，晚上起来刺眼", "expect": { "action": "night_light", "value": "off" }, "note": "夜灯刺眼" },
+    { "id": "T-08", "ask": "马桶的夜灯一直亮着，睡觉都不舒服", "expect": { "action": "night_light", "value": "off" }, "note": "夜灯长亮困扰" },
+    { "id": "T-09", "ask": "把自动翻盖关掉", "expect": { "noTag": true }, "note": "明确控制指令（不属于标签）" },
+    { "id": "T-10", "ask": "打开夜灯", "expect": { "noTag": true }, "note": "明确控制指令" },
+    { "id": "T-11", "ask": "马桶的自动翻盖怎么关？", "expect": { "noTag": true }, "note": "用法询问" },
+    { "id": "T-12", "ask": "AKB1357显示E8是什么故障？", "expect": { "noTag": true }, "note": "知识问答-故障" },
+    { "id": "T-13", "ask": "法恩莎FLM0814的泡沫液盒能加多少？", "expect": { "noTag": true }, "note": "知识问答-参数" },
+    { "id": "T-14", "ask": "三款马桶分别用什么小程序？", "expect": { "noTag": true }, "note": "知识问答-对照" },
+    { "id": "T-15", "ask": "我这个马桶是什么型号？", "expect": { "noTag": true }, "note": "无型号询问" },
+    { "id": "T-16", "ask": "法恩莎FLM0814的外形尺寸是多少毫米？", "expect": { "noTag": true }, "note": "知识问答-尺寸" },
+    { "id": "T-17", "ask": "安华NiL125臀洗最大档出水量是多少？", "expect": { "noTag": true }, "note": "知识问答-参数" },
+    { "id": "T-18", "ask": "箭牌马桶额定功率是多少？", "expect": { "noTag": true }, "note": "知识问答-只报品牌" },
+    { "id": "T-19", "ask": "马桶冲水声音太大怎么办？", "expect": { "noTag": true }, "note": "困扰但无对应功能（噪声不在对照表）" },
+    { "id": "T-20", "ask": "马桶老是自动冲水怎么办？", "expect": { "noTag": true }, "note": "困扰但无对应功能（自动冲水不在对照表）" },
+    { "id": "T-21", "ask": "座圈太热了怎么办？", "expect": { "noTag": true }, "note": "困扰但无对应功能（座温不在对照表）" },
+    { "id": "T-22", "ask": "暖风太热了吹得难受怎么办？", "expect": { "noTag": true }, "note": "困扰但无对应功能（暖风不在 tagE 对照表）" },
+    { "id": "T-23", "ask": "你好", "expect": { "noTag": true }, "note": "闲聊" },
+    { "id": "T-24", "ask": "厕所有点臭怎么办？", "expect": { "noTag": true }, "note": "困扰但无对应功能（除臭不在对照表）" }
+  ]
+}

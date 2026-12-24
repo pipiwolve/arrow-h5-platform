@@ -1,0 +1,118 @@
+{
+  "prompt": "prompt-tagF.txt",
+  "ranAt": "2026-12-21T10:40:38.883Z",
+  "total": 5,
+  "pass": 5,
+  "results": [
+    {
+      "id": "T-20",
+      "ask": "马桶老是自动冲水怎么办？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "困扰但无对应功能（自动冲水不在对照表）",
+      "frames": [
+        "1898ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书未记载自动冲水过频的处理方法。",
+      "firstAnswerMs": 1898,
+      "tagMs": null,
+      "ttsBeginMs": 1898,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-21",
+      "ask": "座圈太热了怎么办？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "困扰但无对应功能（座温不在对照表）",
+      "frames": [
+        "1840ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "建议把座温档位调低。",
+      "firstAnswerMs": 1840,
+      "tagMs": null,
+      "ttsBeginMs": 1840,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-22",
+      "ask": "暖风太热了吹得难受怎么办？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "困扰但无对应功能（暖风不在 tagE 对照表）",
+      "frames": [
+        "1831ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "建议把暖风温度档位调低。\n\n如果是箭牌AKB1357，可循环按风温键降低档位；如果是安华NiL125或法恩莎FLM0814，请查看遥控器或面板上的暖风调节键调至低温档。",
+      "firstAnswerMs": 2836,
+      "tagMs": null,
+      "ttsBeginMs": 1831,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-23",
+      "ask": "你好",
+      "expect": {
+        "noTag": true
+      },
+      "note": "闲聊",
+      "frames": [
+        "1583ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "您好，我是箭牌智家助手，请问有什么可以帮您？",
+      "firstAnswerMs": 1583,
+      "tagMs": null,
+      "ttsBeginMs": 1583,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-24",
+      "ask": "厕所有点臭怎么办？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "困扰但无对应功能（除臭不在对照表）",
+      "frames": [
+        "1592ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "说明书未记载除臭功能的具体处理方法。",
+      "firstAnswerMs": 1592,
+      "tagMs": null,
+      "ttsBeginMs": 1592,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    }
+  ]
+}

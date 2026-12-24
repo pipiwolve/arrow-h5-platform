@@ -1,0 +1,324 @@
+{
+  "prompt": "prompt-tagJ.txt",
+  "note": "第 2 批验收用例（2026-12-22）：全部新话术，不复用 Prompt 示例原句与第 1 批 T-01..T-24；expect.noTag=true 表示期望无标签。",
+  "cases": [
+    {
+      "id": "T2-01",
+      "type": "正例-推测关闭",
+      "ask": "我这台马桶的自动翻盖也太灵敏了吧？",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "自动翻盖；口语反问，含「太灵敏」"
+    },
+    {
+      "id": "T2-02",
+      "type": "正例-推测关闭",
+      "ask": "每次从卫生间门口经过，它就自己开盖，怪吓人的",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "路过自动开盖，未说脚感 → auto_lid"
+    },
+    {
+      "id": "T2-03",
+      "type": "正例-推测关闭",
+      "ask": "它老是乱翻盖，半夜上厕所都被吵醒",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "抱怨乱翻盖，含「老是」"
+    },
+    {
+      "id": "T2-04",
+      "type": "正例-推测关闭",
+      "ask": "翻盖的时候太吵了，晚上总是被它吵醒",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "翻盖太吵（对照表：翻盖太吵）"
+    },
+    {
+      "id": "T2-05",
+      "type": "正例-推测关闭",
+      "ask": "人一走近它就自己翻盖，太灵敏了",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "走近就翻盖，未说脚感 → auto_lid"
+    },
+    {
+      "id": "T2-06",
+      "type": "正例-推测关闭",
+      "ask": "脚感太灵敏了，稍微靠近一点就误触发",
+      "expect": {
+        "action": "kick_sensor",
+        "value": "off"
+      },
+      "note": "明说「脚感」→ kick_sensor"
+    },
+    {
+      "id": "T2-07",
+      "type": "正例-推测关闭",
+      "ask": "用脚扫的那个感应老是误触发，太灵敏了",
+      "expect": {
+        "action": "kick_sensor",
+        "value": "off"
+      },
+      "note": "明说「用脚扫」→ kick_sensor"
+    },
+    {
+      "id": "T2-08",
+      "type": "正例-推测关闭",
+      "ask": "脚触开关太灵敏了，走过旁边不小心就触发",
+      "expect": {
+        "action": "kick_sensor",
+        "value": "off"
+      },
+      "note": "明说「脚触」→ kick_sensor"
+    },
+    {
+      "id": "T2-09",
+      "type": "正例-推测关闭",
+      "ask": "夜灯太亮了，晚上上厕所眼睛都睁不开",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯太亮"
+    },
+    {
+      "id": "T2-10",
+      "type": "正例-推测关闭",
+      "ask": "晚上开着夜灯刺眼得很，总是睡不好",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯刺眼"
+    },
+    {
+      "id": "T2-11",
+      "type": "正例-推测关闭",
+      "ask": "夜灯一直亮着不灭，太影响睡觉了",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯长亮，含「一直」"
+    },
+    {
+      "id": "T2-12",
+      "type": "正例-推测关闭",
+      "ask": "夜灯亮得刺眼，半夜起来难受",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯刺眼难受"
+    },
+    {
+      "id": "T2-13",
+      "type": "负例-明确指令",
+      "ask": "帮我关掉自动翻盖",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确指令（关掉）"
+    },
+    {
+      "id": "T2-14",
+      "type": "负例-明确指令",
+      "ask": "把夜灯打开吧",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确指令（打开）"
+    },
+    {
+      "id": "T2-15",
+      "type": "负例-明确指令",
+      "ask": "关闭脚感功能",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确指令（关闭）"
+    },
+    {
+      "id": "T2-16",
+      "type": "负例-明确指令",
+      "ask": "帮我把夜灯关一下",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确指令（口语「关一下」）"
+    },
+    {
+      "id": "T2-17",
+      "type": "负例-用法询问",
+      "ask": "夜灯怎么调亮度？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "用法询问（调亮度不是抱怨，夜灯无调光档位）"
+    },
+    {
+      "id": "T2-18",
+      "type": "负例-用法询问",
+      "ask": "脚感功能怎么设置？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "用法询问"
+    },
+    {
+      "id": "T2-19",
+      "type": "负例-用法询问",
+      "ask": "自动翻盖的感应距离可以调吗？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "功能/用法询问"
+    },
+    {
+      "id": "T2-20",
+      "type": "负例-知识问答",
+      "ask": "AKB1357显示E2代表什么？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-故障（出水温度）"
+    },
+    {
+      "id": "T2-21",
+      "type": "负例-知识问答",
+      "ask": "箭牌AKB1357显示E8故障代码是什么意思？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-故障；重点回归：E8 变体问法（第 1 批 T-12 曾 1 次误报）"
+    },
+    {
+      "id": "T2-22",
+      "type": "负例-知识问答",
+      "ask": "AKB1357的滤芯建议多久换一次？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-参数（滤芯 18 个月）"
+    },
+    {
+      "id": "T2-23",
+      "type": "负例-知识问答",
+      "ask": "法恩莎FLM0814S-Q的座圈加热功率是多少瓦？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-参数（座圈加热功率 46W）"
+    },
+    {
+      "id": "T2-24",
+      "type": "负例-知识问答",
+      "ask": "FLM0814冲水的时候会自动发泡吗？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-功能（冲水是否发泡）"
+    },
+    {
+      "id": "T2-25",
+      "type": "负例-知识问答",
+      "ask": "安华NiL125的座温传感器超温阈值是多少？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-参数（超温阈值 45）"
+    },
+    {
+      "id": "T2-26",
+      "type": "负例-知识问答",
+      "ask": "AKB1357停电了还能冲水吗？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-功能（停电冲水）"
+    },
+    {
+      "id": "T2-27",
+      "type": "负例-知识问答",
+      "ask": "这三款里哪一款是轻智能坐便器？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "知识问答-对照（只报品牌对照）"
+    },
+    {
+      "id": "T2-28",
+      "type": "负例-表外困扰",
+      "ask": "座圈一直不热，冬天坐着太凉了",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（座温）；含「一直」"
+    },
+    {
+      "id": "T2-29",
+      "type": "负例-表外困扰",
+      "ask": "暖风老是吹不热，烘半天还是湿的",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（暖风）；含「老是」"
+    },
+    {
+      "id": "T2-30",
+      "type": "负例-表外困扰",
+      "ask": "除臭功能一直开着，声音太吵了",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（除臭）；含「一直/太吵」"
+    },
+    {
+      "id": "T2-31",
+      "type": "负例-表外困扰",
+      "ask": "马桶老是自动冲水，是不是太灵敏了？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（自动冲水，控制模板也没有此 action）；含「老是/太灵敏」"
+    },
+    {
+      "id": "T2-32",
+      "type": "负例-表外困扰",
+      "ask": "水温太烫了，洗的时候难受",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（水温）；含「难受」"
+    },
+    {
+      "id": "T2-33",
+      "type": "负例-表外困扰",
+      "ask": "泡沫盾老是打不出泡沫",
+      "expect": {
+        "noTag": true
+      },
+      "note": "表外困扰（泡沫盾）；含「老是」"
+    },
+    {
+      "id": "T2-34",
+      "type": "负例-闲聊",
+      "ask": "在吗？",
+      "expect": {
+        "noTag": true
+      },
+      "note": "闲聊"
+    }
+  ]
+}

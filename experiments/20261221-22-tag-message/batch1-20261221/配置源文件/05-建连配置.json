@@ -1,0 +1,29 @@
+{
+  "note": "标签消息模块的建连 config 模板。标签本身不需要建连参数：Prompt 写在控制台角色里，建连时只传 ragCfgs + disableIntents（与 RAG 执行器模块相同）。角色 Prompt 末尾的 {{sys_rag.productKb()}} 需要 ragCfgs 里有同名资源池；如果客户只测标签、不用知识库，可把 Prompt 里「#产品知识库检索结果」两行删掉，并把 ragCfgs 去掉。",
+  "config": {
+    "lang": "zh",
+    "tts_sayhi": "",
+    "disableIntents": [
+      "WEB_SEARCH",
+      "CONTENT",
+      "VISION"
+    ],
+    "ragCfgs": [
+      {
+        "id": "productKb",
+        "kbIds": [
+          "<箭牌AKB1357知识库kbId>",
+          "<法恩莎FLM0814知识库kbId>",
+          "<安华NiL125知识库kbId>",
+          "<三款对照知识库kbId>"
+        ],
+        "recall": {
+          "topK": 3
+        }
+      }
+    ]
+  },
+  "role_prompt": "见 01-角色Prompt-标签消息.txt（2613 字：RAG 规则 + 推测控制标签规则 + 示例），粘贴到控制台默认角色的「角色定义」",
+  "h5_cfg_param": "把 config 的 JSON 做 URL 编码后放到 H5 页面（brtc_agent-tag-demo.html）的 cfg= 参数；同时必须带 env=kk&a=<APPID>&ak=<AK>&sk=<SK>&lickey=<LICKEY>&devid=<固定设备号>&userid=<设备号对应的 uId>",
+  "temp_role_option": "不想改控制台角色时，可在 config 里加 sceneRoleCfg: {name, prompt, model:\"DEFAULT_PLUS\", disableIntents:[\"WEB_SEARCH\",\"CONTENT\",\"VISION\"]}；注意带 sceneRoleCfg 时顶层 disableIntents 不生效，必须写进 sceneRoleCfg"
+}

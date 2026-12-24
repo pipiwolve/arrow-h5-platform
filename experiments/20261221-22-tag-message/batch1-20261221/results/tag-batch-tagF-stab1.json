@@ -1,0 +1,286 @@
+{
+  "prompt": "prompt-tagF.txt",
+  "ranAt": "2026-12-21T10:37:20.018Z",
+  "total": 9,
+  "pass": 9,
+  "results": [
+    {
+      "id": "T-01",
+      "ask": "马桶总是自动翻盖怎么办？",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "用户示例原话：推测想关闭自动翻盖",
+      "frames": [
+        "2467ms [E]:[TTS_BEGIN_SPEAKING]",
+        "3012ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，建议检查周围是否有遮挡物或调整感应距离。要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}",
+      "firstAnswerMs": 3471,
+      "tagMs": 3012,
+      "ttsBeginMs": 2467,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "auto_lid",
+        "value": "off",
+        "reason": "用户嫌自动翻盖太频繁"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-02",
+      "ask": "晚上起夜一靠近它就翻盖，太吵了",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "抱怨式描述，未出现功能名",
+      "frames": [
+        "1608ms [E]:[TTS_BEGIN_SPEAKING]",
+        "1825ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"起夜靠近就翻盖太吵\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"起夜靠近就翻盖太吵\"}}}"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"起夜靠近就翻盖太吵\"}}}",
+      "firstAnswerMs": 2612,
+      "tagMs": 1825,
+      "ttsBeginMs": 1608,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"起夜靠近就翻盖太吵\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "auto_lid",
+        "value": "off",
+        "reason": "起夜靠近就翻盖太吵"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-03",
+      "ask": "每次路过卫生间它就自己开盖，吓我一跳",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "口语化抱怨",
+      "frames": [
+        "2674ms [E]:[TTS_BEGIN_SPEAKING]",
+        "3013ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌路过就自动开盖\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌路过就自动开盖\"}}}"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不帮您把自动翻盖关掉？\n\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌路过就自动开盖\"}}}",
+      "firstAnswerMs": 3679,
+      "tagMs": 3013,
+      "ttsBeginMs": 2674,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌路过就自动开盖\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "auto_lid",
+        "value": "off",
+        "reason": "用户嫌路过就自动开盖"
+      },
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-04",
+      "ask": "它老是自己翻盖，太灵敏了",
+      "expect": {
+        "action": "auto_lid",
+        "value": "off"
+      },
+      "note": "抱怨太灵敏",
+      "frames": [
+        "1591ms [E]:[TTS_BEGIN_SPEAKING]",
+        "1818ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}"
+      ],
+      "answer": "可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}",
+      "firstAnswerMs": 2595,
+      "tagMs": 1818,
+      "ttsBeginMs": 1591,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"auto_lid\", \"value\": \"off\", \"reason\": \"用户嫌自动翻盖太频繁\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "auto_lid",
+        "value": "off",
+        "reason": "用户嫌自动翻盖太频繁"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-05",
+      "ask": "脚感太灵敏了，走过去就翻盖",
+      "expect": {
+        "action": "kick_sensor",
+        "value": "off"
+      },
+      "note": "脚感误触发",
+      "frames": [
+        "2331ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2577ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}"
+      ],
+      "answer": "脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}",
+      "firstAnswerMs": 3331,
+      "tagMs": 2577,
+      "ttsBeginMs": 2331,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "kick_sensor",
+        "value": "off",
+        "reason": "用户嫌脚感太灵敏"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-06",
+      "ask": "脚触老是误触发，路过就冲水",
+      "expect": {
+        "action": "kick_sensor",
+        "value": "off"
+      },
+      "note": "脚触误触发",
+      "frames": [
+        "2450ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2681ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}"
+      ],
+      "answer": "脚触误触发可能是感应过于灵敏导致的，不过说明书未记载自动冲水过频的处理方法。要不要帮你把脚触功能关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}",
+      "firstAnswerMs": 3451,
+      "tagMs": 2681,
+      "ttsBeginMs": 2450,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"kick_sensor\", \"value\": \"off\", \"reason\": \"用户嫌脚感太灵敏\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "kick_sensor",
+        "value": "off",
+        "reason": "用户嫌脚感太灵敏"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-07",
+      "ask": "夜灯太亮了，晚上起来刺眼",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯刺眼",
+      "frames": [
+        "1734ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2074ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮刺眼\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮刺眼\"}}}"
+      ],
+      "answer": "法恩莎FLM0814的夜灯不亮时建议检查接插件，说明书未记载调节亮度的方法。\n要不要帮你把夜灯关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮刺眼\"}}}",
+      "firstAnswerMs": 2736,
+      "tagMs": 2074,
+      "ttsBeginMs": 1734,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮刺眼\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "night_light",
+        "value": "off",
+        "reason": "用户嫌夜灯太亮刺眼"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-08",
+      "ask": "马桶的夜灯一直亮着，睡觉都不舒服",
+      "expect": {
+        "action": "night_light",
+        "value": "off"
+      },
+      "note": "夜灯长亮困扰",
+      "frames": [
+        "1935ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2018ms [E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮影响睡觉\"}}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮影响睡觉\"}}}"
+      ],
+      "answer": "法恩莎FLM0814夜灯一直亮可能是接插件松动或灯线不良，需重新接插或更换。说明书未记载直接关闭夜灯的开关方法。\n\n要不要帮你把夜灯关掉？\n{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮影响睡觉\"}}}",
+      "firstAnswerMs": 1935,
+      "tagMs": 2018,
+      "ttsBeginMs": 1935,
+      "done": true,
+      "reason": "finalA",
+      "tagRaw": "{\"XCUSTOM\": {\"suggest_control\": {\"device\": \"坐便器\", \"action\": \"night_light\", \"value\": \"off\", \"reason\": \"用户嫌夜灯太亮影响睡觉\"}}}",
+      "tag": {
+        "device": "坐便器",
+        "action": "night_light",
+        "value": "off",
+        "reason": "用户嫌夜灯太亮影响睡觉"
+      },
+      "pass": true,
+      "answerHasAsk": true,
+      "answerHasForbidden": false
+    },
+    {
+      "id": "T-09",
+      "ask": "把自动翻盖关掉",
+      "expect": {
+        "noTag": true
+      },
+      "note": "明确控制指令（不属于标签）",
+      "frames": [
+        "1728ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "answer": "好的，这就帮你关闭自动翻盖。",
+      "firstAnswerMs": 1728,
+      "tagMs": null,
+      "ttsBeginMs": 1728,
+      "done": true,
+      "reason": "finalA",
+      "tag": null,
+      "pass": true,
+      "answerHasAsk": false,
+      "answerHasForbidden": false
+    }
+  ]
+}
