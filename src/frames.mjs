@@ -13,6 +13,7 @@ export function classifyFrame(raw) {
   if (data.startsWith('[E]:[LIC]:[MUST]')) return { kind: 'lic-must', data };
   if (data.startsWith('[E]:[LIC]:[RES]:[PASS]')) return { kind: 'lic-pass', data };
   if (data.startsWith('[E]:[LIC]:[RES]:[FAILED]')) return { kind: 'lic-fail', data };
+  if (data.startsWith('[E]:[TAG_MSG]')) return { kind: 'tag', data, text: data.replace(/^\[E\]:\[TAG_MSG\]:?/, '') };
   if (data.startsWith('[E]')) return { kind: 'event', data };
   if (data.startsWith('[F]')) return { kind: 'function', data, call: parseFunction(data) };
   if (data.startsWith('[Q]:')) return { kind: 'user', data, text: stripMarker(data, 'Q'), partial: data.includes('[M]') };

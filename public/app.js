@@ -10,6 +10,8 @@ let agentBuf = '';
 let agentBubble = null;
 let userBubble = null;
 let sentText = '';
+let lastAgentText = '';
+const seenTagFrames = new Set();
 let connectPromise = null;
 let greetTimer = 0;
 let licPassed = false;
@@ -125,14 +127,21 @@ function sameText(a, b) {
 const ROSTER_MARK = '【家庭设备】';
 const PARAM_CHASE = /device\s*ID|deviceId|deviceName|CMD|请提供|执行动作|具体指令|其余参数可选|其他参数可选/i;
 
+// 标签消息的 JSON（{"XCUSTOM":...}）不进入对话气泡；卡片由服务端按标签生成。
+function stripTag(text) {
+  const src = String(text || '');
+  const at = src.search(/\{\s*"XCUSTOM"\s*:/);
+  return at >= 0 ? src.slice(0, at).trim() : src;
+}
+
 function visibleAgent(text) {
-  const value = String(text || '').trim();
+  const value = stripTag(text).trim();
   if (PARAM_CHASE.test(value)) return '';
   return value;
 }
 
 function visibleReply(text, userText) {
-  let src = String(text || '').trim();
+  let src = stripTag(text).trim();
   const at = src.indexOf(ROSTER_MARK);
   if (at >= 0) src = src.slice(0, at).trim();
   if (userText && sameText(src, userText)) return '';
@@ -234,6 +243,28 @@ function addCard(card) {
       row.append(go);
       el.append(row);
     }
+  } else if (card.event === 'demo.suggest') {
+    // 待定意图建议：只是问要不要关掉，确认后才把关闭指令发进房间走正常控制链路。
+    el.className = 'card choose';
+    el.innerHTML = `<div class="lv">${esc(data.title || '要不要帮你关掉？')}</div><div>${esc(data.message || '')}</div>`;
+    const row = document.createElement('div');
+    row.className = 'actions';
+    const ok = document.createElement('button');
+    ok.type = 'button';
+    ok.className = 'yes';
+    ok.textContent = '确认关闭';
+    ok.onclick = () => {
+      if (el.dataset.sent) return;
+      el.dataset.sent = '1';
+      row.remove();
+      sendText(data.confirmText || ('把' + (data.functionName || '') + '关掉'));
+    };
+    const no = document.createElement('button');
+    no.type = 'button';
+    no.textContent = '忽略';
+    no.onclick = () => el.remove();
+    row.append(ok, no);
+    el.append(row);
   }
   $('stream').append(el);
   el.scrollIntoView({ block: 'end' });
@@ -244,7 +275,6 @@ function addCards(cards) {
   const list = cards || [];
   const hasResult = list.some((card) => card.event === 'demo.result');
   for (const card of list) {
-    if (card.event === 'demo.repair') continue;
     if (hasResult && card.event === 'demo.gate' && (card.data?.decision || 'allow') === 'allow') continue;
     addCard(card);
   }
@@ -339,6 +369,10 @@ async function onAgentFrame(msg) {
     } else {
       $('booting').hidden = true;
     }
+    return;
+  }
+  if (data.startsWith('[E]:[TAG_MSG]')) {
+    await handleTagFrame(data);
     return;
   }
   if (data.startsWith('[F]:')) {
@@ -485,11 +519,33 @@ async function onAgentFrame(msg) {
     agentBubble = null;
   }
   paintAgent(shown);
+  lastAgentText = shown;
   if (finished.image?.url) addPicture(finished.image.url, finished.image.name);
   agentBubble = null;
   lastAsk = '';
   releaseRoom(gen);
   addCards(finished.cards);
+}
+
+// 平台摘出的标签帧：交给服务端做白名单/兜底，返回的卡片（维修服务 / 要不要帮你关掉）交给页面渲染。
+async function handleTagFrame(frame) {
+  if (!sessionId) return;
+  const key = `${sessionId}:${frame}`;
+  if (seenTagFrames.has(key)) return;
+  seenTagFrames.add(key);
+  if (seenTagFrames.size > 100) seenTagFrames.delete(seenTagFrames.values().next().value);
+  try {
+    const out = await api('/api/tag', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        sessionId, frame,
+        userText: lastAsk || sentText || '',
+        answerText: lastAgentText || '',
+      }),
+    });
+    if (out.accepted && out.cards?.length) addCards(out.cards);
+  } catch {}
 }
 
 function roomControlAck(frame) {
@@ -769,6 +825,7 @@ async function openTurn(kind) {
 
 async function sayToRoom(value, appendix) {
   lastAsk = value;
+  lastAgentText = '';
   const gen = await openTurn('room');
   const latest = turns.waiting() ? turns.next() : value;
   if (!gen || stale(gen) || latest !== value) return;

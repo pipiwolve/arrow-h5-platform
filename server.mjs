@@ -26,6 +26,7 @@ import { buildHomeDevicesVar, buildRole, visibleReply } from './src/roster.mjs';
 import { createGateway } from './mock/iot-gateway.mjs';
 import { setVariablesFrame } from './src/aiagent.mjs';
 import { untruthfulClaim } from './src/truthful.mjs';
+import { cardsFromTag, parseTag, parseTagText } from './src/tags.mjs';
 
 const ENV = loadEnv(ROOT);
 const PORT = Number(ENV.PORT || 8900);
@@ -135,6 +136,34 @@ const deviceController = createDeviceController({
   singleMode: ENV.DEVICE_SINGLE === 'card' ? 'card' : 'auto',
 });
 
+// 同一轮里标签可能以两种形式各来一次：单独的 [E]:[TAG_MSG] 帧 + [A] 正文里内嵌的同一段 JSON。
+// 按会话 + 标签内容在 15 秒内去重，只弹一张卡、只记一条审计。
+const recentTags = new Map();
+function tagKey(sessionId, tag) {
+  return `${sessionId}:${tag.type}:${tag.control?.cmd || ''}:${tag.message || ''}`;
+}
+function pruneRecentTags(now = Date.now()) {
+  for (const [key, at] of recentTags) if (now - at > 15_000) recentTags.delete(key);
+  if (recentTags.size > 200) recentTags.delete(recentTags.keys().next().value);
+}
+async function settleTag({ sessionId, raw, userText, answerText, source }) {
+  const tag = parseTag(raw);
+  if (!tag) return { tag: null, cards: [], duplicate: false };
+  pruneRecentTags();
+  const key = tagKey(sessionId, tag);
+  if (recentTags.has(key)) return { tag, cards: [], duplicate: true };
+  const out = cardsFromTag(tag, { scenario: SCENARIO, userText, answerText });
+  await audit.append({
+    kind: 'tag.message', actor: 'app-user', sessionId, level: 'L', source,
+    userText: String(userText || '').slice(0, 120), ...(out.audit || {}),
+  });
+  if (out.cards.length) {
+    recentTags.set(key, Date.now());
+    await journal.appendTurn({ sessionId, turnId: 't_' + Date.now(), cards: out.cards });
+  }
+  return { tag, cards: out.cards, duplicate: false, reason: out.audit?.reason || '' };
+}
+
 function sendJson(res, code, obj) {
   res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8' });
   res.end(JSON.stringify(obj));
@@ -198,6 +227,13 @@ const routes = {
       deviceFill: FILL_MODE,
       deviceCard: FILL_MODE === 'card',
       topic: Boolean(ENV.TOPIC_API_KEY && ENV.TOPIC_ADAPTER_URL),
+      rag: {
+        enabled: Array.isArray(SCENARIO.rag?.kbIds) && SCENARIO.rag.kbIds.length > 0,
+        id: SCENARIO.rag?.id || 'productKb',
+        kbCount: (SCENARIO.rag?.kbIds || []).length,
+        topK: SCENARIO.rag?.topK || 3,
+      },
+      tags: true,
     };
   },
 
@@ -331,7 +367,9 @@ const routes = {
     if (parsed.partial || parsed.kind !== 'agent') {
       return { parsed: { kind: parsed.kind, text: parsed.text || '', partial: !!parsed.partial } };
     }
-    const text = String(finalText || parsed.text || '');
+    // 标签 JSON（{"XCUSTOM":...}）从回答正文里摘掉：正文只留给人看的文本，标签走标签卡片。
+    const { tag: inlineTag, clean: noTag } = parseTagText(String(finalText || parsed.text || ''));
+    const text = noTag;
     const { action, clean } = extractAction(text);
     const asked = String(userText || '').trim();
     if (asked) sessions.noteUserText(sessionId, asked);
@@ -357,12 +395,35 @@ const routes = {
     if (finished.cards?.length) {
       await journal.appendTurn({ sessionId, turnId: 't_' + Date.now(), cards: finished.cards });
     }
+    // 平台通常另发 [E]:[TAG_MSG] 帧（页面走 /api/tag）；若只在 [A] 正文里出现标签，也在这里兜底出卡（15 秒去重）。
+    let cards = Array.isArray(finished.cards) ? [...finished.cards] : [];
+    if (inlineTag) {
+      const settled = await settleTag({ sessionId, raw: inlineTag, userText: asked, answerText: text, source: 'answer' });
+      if (settled.cards.length) cards = [...cards, ...settled.cards];
+    }
     const spoken = String(finished.spoken || '').trim();
     const shown = visibleAgent(visibleReply(clean, userText));
     const image = topicImage(shown) ? await latestTopicImage(asked) : null;
     return redact({
       parsed: { kind: 'agent', text: shown || spoken, partial: false },
-      action, cards: finished.cards, image,
+      action, cards, image,
+    });
+  },
+
+  // 标签消息兜底与卡片生成：页面收到 [E]:[TAG_MSG] 帧后原样交过来；是否弹卡由 src/tags.mjs 决定。
+  async 'POST /api/tag'(req) {
+    const { sessionId, frame, tag, userText, answerText } = await readBody(req);
+    const raw = tag ?? frame;
+    const rec = sessions.get(sessionId);
+    const asked = String(userText || rec?.lastUserText || '').trim();
+    const answer = String(answerText || '').trim();
+    const settled = await settleTag({ sessionId, raw, userText: asked, answerText: answer, source: 'tag' });
+    return redact({
+      ok: true,
+      accepted: settled.cards.length > 0,
+      duplicate: settled.duplicate,
+      reason: settled.reason || '',
+      cards: settled.cards,
     });
   },
 
