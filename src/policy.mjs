@@ -79,7 +79,15 @@ export function createGate({ scenario, devices }) {
     let level = 'L';
     const items = [];
     const reasons = [];
-    const groups = isScene ? [['场景触发条件', conds], ['场景执行动作', acts]] : [['设备指令', acts]];
+    if (isScene) {
+      // 触发条件是时间，不是设备指令。以前把它也当指令校验，任何定时场景都会被判「指令项缺少 deviceName 字段」。
+      for (const cond of conds) {
+        if (!cond || typeof cond !== 'object' || !/^\d{1,2}:\d{2}$/.test(String(cond.time || ''))) {
+          return { decision: 'deny', level: REJECTED, action: act, reasons: ['定时场景缺少有效的触发时间'] };
+        }
+      }
+    }
+    const groups = isScene ? [['场景执行动作', acts]] : [['设备指令', acts]];
     for (const [groupName, list] of groups) {
       for (const item of list) {
         let info;

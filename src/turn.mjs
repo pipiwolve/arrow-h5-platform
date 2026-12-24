@@ -3,6 +3,30 @@
 
 import { completeList, fillTargets, narrowDevices, retiredCommandReason, trustedName } from './resolve.mjs';
 
+const ACTION_PHRASE = {
+  switch_watering: '冲水', switch_warm_air: '暖风', switch_night_light: '夜灯', switch_auto_closing: '自动翻盖',
+  switch_kicking: '脚触感应', switch_auto_oiling_porcelain: '自动润瓷', switch_onoff: '电源', switch_water_in: '进水',
+};
+
+/** 平台受理不等于硬件已执行。话术说「指令已发出」，不说「已经打开」。 */
+function acceptedLine(targets) {
+  const first = (targets || [])[0];
+  if (!first) return '好的，指令已发出。';
+  const what = [first.room, first.deviceTagName].filter(Boolean).join('') || '设备';
+  if (first.cmd === 'switch_watering') return `好的，${what}冲水指令已发出。`;
+  const act = ACTION_PHRASE[first.cmd] || '控制';
+  return `好的，${what}${act}${first.value === 'off' ? '关闭' : '打开'}指令已发出。`;
+}
+
+/** 场景动作里带 feature 的语义项翻成指令项。已经是指令项（有 cmd）的原样保留。 */
+function semanticToCommands(list, commands) {
+  return (Array.isArray(list) ? list : []).map((item) => {
+    if (!item || typeof item !== 'object' || !item.feature || item.cmd) return item;
+    const spec = commands.find((c) => (c.feature || c.cmd.replace(/^switch_/, '')) === item.feature);
+    return { ...item, cmd: spec?.cmd || '', param: item.param || 'switch', value: item.operation || item.value || '' };
+  });
+}
+
 export function createTurn({ scenario, devices, gate, iot, audit, liveDevices }) {
   function execControl(rec) {
     const cmdList = rec.items.map(({ deviceName, cmd, param, value }) => ({ deviceName, cmd, param, value }));
@@ -10,10 +34,11 @@ export function createTurn({ scenario, devices, gate, iot, audit, liveDevices })
   }
 
   function execScene(rec) {
-    const pick = (i) => ({
+    // 触发条件只有 time，不带 undefined 的指令字段。
+    const pick = (i) => Object.fromEntries(Object.entries({
       deviceName: i.deviceName, cmd: i.cmd, param: i.param, value: i.value,
       ...(i.time ? { time: i.time } : {}),
-    });
+    }).filter(([, value]) => value !== undefined));
     return iot.createScene(
       scenario.iot.homeId,
       (rec.action.conditionList || []).map(pick),
@@ -45,6 +70,8 @@ export function createTurn({ scenario, devices, gate, iot, audit, liveDevices })
       level: rec.level, reasons: rec.reasons, decision: 'EXECUTED', trigger, targets,
       iotRequest: res.request, iotResponse: res.response,
       result: accepted ? 'SUCCEEDED' : 'FAILED',
+      // 给用户看的一句话。平台返回的 msg 是 OK 这类接口文案，不直接上卡片。
+      note: accepted ? (isScene ? '好的，定时场景已经建好。' : acceptedLine(targets)) : '',
       httpStatus: res.httpStatus ?? null, error: res.error || null, ms: res.ms,
     };
     await audit.append(entry);
@@ -61,7 +88,7 @@ export function createTurn({ scenario, devices, gate, iot, audit, liveDevices })
     const body = data.iotResponse && typeof data.iotResponse === 'object' ? data.iotResponse : null;
     const msg = body?.msg || body?.message || data.error || '';
     const accepted = data.result === 'SUCCEEDED';
-    if (accepted) return '平台已受理。';
+    if (accepted) return data.kind === 'scene.create' ? '好的，定时场景已经建好。' : acceptedLine(data.targets);
     if (data.httpStatus >= 400) return `平台请求失败（HTTP ${data.httpStatus}），这一次没有成功下发。`;
     if (/设备离线/.test(msg)) return '设备当前离线，指令已送到平台，这一次没有执行。';
     return msg ? `平台返回：${msg}` : '平台没有受理。';
@@ -182,8 +209,11 @@ export function createTurn({ scenario, devices, gate, iot, audit, liveDevices })
     if (action.action === 'scene.create') {
       return {
         ...action,
-        conditionList: completeList(action.conditionList, userText, commands),
-        actionList: completeList(action.actionList, userText, commands),
+        // 触发条件是时间，不是指令，原样保留（以前会被当成指令补上 cmd / value）。
+        conditionList: action.conditionList || [],
+        // 云端新模板给出的场景动作是语义字段（feature / operation），不带设备号。
+        // 这里翻成指令表里的 cmd / value，设备号仍由后面的 chooseDevice 按原话收窄后填入。
+        actionList: completeList(semanticToCommands(action.actionList, commands), userText, commands),
       };
     }
     return action;

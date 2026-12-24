@@ -77,27 +77,35 @@ export function summarizeCatalog(rows) {
   return { totalCount: rows.length, categories: [...groups.values()] };
 }
 
+/** 模型把问句、闲聊路由进了控制函数，或参数为空。不是执行失败：不下发、不出卡，由上层直接给出回应用户的那句话。 */
+export const NOT_CONTROL = 'NOT_CONTROL';
+const notControl = (message) => Object.assign(new Error(message), { code: NOT_CONTROL });
+
 export function resolveControl(action, userText, commands) {
   // 云端已识别为控制后再检查明确的知识/状态语句；不拦截发给模型的原句。
   const text = String(userText || '').trim();
   const immediate = /^(?:请(?!问)|帮我|替我|给我|麻烦(?:你)?|(?:可以|能否|能不能|能|可否)(?:帮我|替我|给我)?)(?:把.{1,15}的?)?(?:打开|开启|关闭|关掉|启动|停用|停止|冲水|大冲|进水|放水)/.test(text);
   const informational = /(?:怎么|如何|怎样).{0,10}(?:打开|开启|关闭|关掉|使用|操作|启动)|(?:介绍|解释|说明).{0,12}(?:功能|暖风|夜灯|马桶|浴霸|镜柜)|(?:耗电|功率|原理|什么意思|有什么用|什么作用)|(?:是否|是不是|有没有|现在).{0,12}(?:开启|打开|开着|关闭|关着|运行)|(?:开着|关着|开了|关了|已开启|已关闭).{0,3}[吗么]/.test(text);
-  if (informational && !immediate) throw new Error('这是使用方法、知识或状态询问，本次没有下发控制指令。');
+  if (informational && !immediate) throw notControl('这是使用方法、知识或状态询问，本次没有下发控制指令。');
+  // 「小冲」没有对应功能。模型有时会把它当成冲水直接下发大冲，这里兜住：宁可不做，也不能把小冲变成大冲。
+  if (/小冲|小便冲|冲小/.test(text) && !/大冲/.test(text)) throw notControl('小冲还没有对应的功能。');
   const target = action.targets?.[0] || {};
   if ((action.targets || []).length > 1) throw new Error('请一次选择一个设备，多个设备的控制需要分别确认。');
   const feature = featureName(action.feature || target.feature);
+  // 冲水只能冲，没有「关」。「不用冲水了」是取消，模型偶尔会填成 off。
+  if (feature === 'watering' && operationValue(action.operation || target.operation) === 'off') throw notControl('冲水不能关闭。');
   const mapped = feature ? commandForFeature(feature, commands) : null;
   if (feature && !mapped) throw new Error('这个功能尚未适配，请先选择已支持的控制功能。');
   if (target.cmd && mapped && target.cmd !== mapped.cmd) throw new Error('识别出的功能与控制指令不一致，这一次没有下发。');
   const cmd = target.cmd || mapped?.cmd || '';
   const spec = commands.find((item) => item.cmd === cmd);
-  if (!spec) throw new Error(cmd ? '这个控制功能尚未适配，这一次没有下发。' : '还没有明确要控制的功能，请补充具体功能。');
+  if (!spec) throw (cmd ? new Error('这个控制功能尚未适配，这一次没有下发。') : notControl('还没有明确要控制的功能。'));
   const param = target.param || 'switch';
   const legacyValue = operationValue(target.value);
   const semanticValue = operationValue(action.operation || target.operation);
   if (legacyValue && semanticValue && legacyValue !== semanticValue) throw new Error('识别出的操作与控制值不一致，这一次没有下发。');
   const value = legacyValue || semanticValue;
-  if (!spec.params[param]?.includes(value)) throw new Error('还没有明确或合法的操作，请说明要打开还是关闭。');
+  if (!spec.params[param]?.includes(value)) throw notControl('还没有明确是打开还是关闭。');
   const proposedCode = categoryCode(action.categoryCode || target.categoryCode);
   if (proposedCode && (!CATEGORIES[proposedCode] || !spec.appliesTo.includes(proposedCode))) throw new Error('该品类没有适配所请求的功能，这一次没有下发。');
   const mentionedCode = Object.entries(CATEGORIES).find(([, entry]) => entry.aliases.some((name) => text.includes(name)))?.[0] || '';

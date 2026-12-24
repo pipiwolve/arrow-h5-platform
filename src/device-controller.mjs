@@ -5,11 +5,13 @@ import { catalogRows, controlCandidates, resolveControl, summarizeCatalog } from
 export function createDeviceController({ scenario, devices, liveDevices, gate, turn, singleMode = 'auto', ttlMs = 300_000, now = Date.now }) {
   const pending = new Map();
   const calls = new Map();
+  const lastFeature = new Map();
   const copy = (value) => structuredClone(value);
 
   function prune() {
     for (const [key, rec] of pending) if (now() - rec.createdAt > ttlMs) pending.delete(key);
     for (const [key, rec] of calls) if (now() - rec.at > ttlMs) calls.delete(key);
+    for (const [key, rec] of lastFeature) if (now() - rec.at > ttlMs) lastFeature.delete(key);
   }
 
   async function load(force = false) {
@@ -23,6 +25,37 @@ export function createDeviceController({ scenario, devices, liveDevices, gate, t
     return { state: 'REJECTED', catalog, spoken: message, receipt: message, cards: [
       { event: 'demo.gate', data: { decision: 'deny', level: 'X', reasons: [message] } },
     ] };
+  }
+
+  // 模型把问句、闲聊路由进了控制函数，或没填功能、动作。这不是执行失败：不下发、不出卡。
+  // 云端收到函数结果后不会再让模型说话，函数结果就是最终回应，所以该说的话必须在这里直接给出。
+  function notControl(action, reason, userText, catalog) {
+    const feature = action?.feature || '';
+    const what = scenario.commands.find((item) => item.feature === feature || item.cmd === `switch_${feature}`)?.desc || '';
+    const said = String(userText || '');
+    let line = '没听清你想让我做什么，可以再说一遍吗？';
+    if (reason.startsWith('小冲')) {
+      line = '小冲我这边还做不了，暂时只能大冲。';
+    } else if (reason.startsWith('冲水不能关闭')) {
+      line = /不用|别|不要|不冲|取消|算了/.test(said) ? '好的，这次不冲水。' : '冲水只能冲，没有关闭，这次没有操作。';
+    } else if (reason.startsWith('这是使用方法') && what) {
+      line = `想${action.operation === 'off' ? '关' : '开'}的话，直接对我说“${action.operation === 'off' ? '关闭' : '打开'}${what}”就行。`;
+    } else if (reason.startsWith('还没有明确是打开还是关闭') && what) {
+      line = `你是想打开还是关闭${what}？`;
+    }
+    return { state: 'NOT_CONTROL', noop: true, catalog, cards: [], spoken: line, receipt: line };
+  }
+
+  // 「把它关掉」「再打开」指上一轮刚操作的功能。云端对这类句子有两种表现：填成整机电源 onoff，
+  // 或者按约定只填开/关、功能留空。两种都在这里换成上一轮的功能：前一种真下发就是把设备断电。
+  const BARE_FOLLOW_UP = /^(?:请|帮我|麻烦你?|那)?(?:把|将)?(?:它|这个|那个)?(?:关掉|关闭|关上|关了|打开|开启|开一下|开开|停掉|停了|停)(?:它|吧|了|呀)?[。！!～~]*$|^(?:再|也)(?:把)?(?:它|这个|那个)?(?:打开|开启|开一下|开|关掉|关闭|关)(?:吧|了)?[。！!]*$/;
+  function followLast(input) {
+    const action = input.action;
+    const text = String(input.userText || '').trim();
+    const last = lastFeature.get(input.sessionId);
+    if (!last || !['', 'onoff'].includes(action.feature || '')) return action;
+    if (/电源|断电|通电|整机|重启/.test(text) || !BARE_FOLLOW_UP.test(text)) return action;
+    return { ...action, feature: last.feature, categoryCode: action.categoryCode || last.categoryCode };
   }
 
   async function execute(action, rows, context) {
@@ -42,33 +75,45 @@ export function createDeviceController({ scenario, devices, liveDevices, gate, t
     let summary;
     try {
       if (Number(input.action.homeId ?? scenario.iot.homeId) !== Number(scenario.iot.homeId)) return failure('请求家庭与当前家庭不一致，这一次没有下发。');
-      const action = resolveControl(input.action, input.userText, scenario.commands);
+      // 只有 followLast 真的替换了功能（返回了新对象）才沿用上一轮的品类。
+      // 模型自己猜的品类不能带进来，否则会缩小候选设备。
+      const used = followLast(input);
+      let action = resolveControl(used, input.userText, scenario.commands);
+      if (used !== input.action && used.categoryCode) action = { ...action, categoryCode: used.categoryCode };
+      if (input.sessionId) lastFeature.set(input.sessionId, { feature: action.feature, categoryCode: action.categoryCode, at: now() });
       const rows = await load(true);
       if (input.isCurrent && !input.isCurrent()) return { state: 'SUPERSEDED', superseded: true, cards: [] };
       const choices = controlCandidates(action, rows, input.userText);
       summary = { ...summarizeCatalog(rows), categoryCode: action.categoryCode, feature: action.feature, candidateCount: choices.length };
       if (!choices.length) return failure('当前家庭没有满足品类、功能和位置要求的设备，这一次没有下发。', summary);
-      if (choices.length === 1 && singleMode !== 'card') {
-        const ready = { ...action, targets: action.targets.map((item) => ({ ...item, deviceName: choices[0].deviceName })) };
+      // 目录在出卡之前就已经知道哪台在线。离线的设备不进选择卡，也不让用户点了才知道开不了。
+      const online = choices.filter((row) => row.onlineStatus);
+      if (!online.length) {
+        const names = [...new Set(choices.map((row) => row.deviceTagName))].join('、');
+        return failure(`${names}现在是离线的，开不了。请检查它是否通电、联网，这一次没有下发。`, summary);
+      }
+      if (online.length === 1 && singleMode !== 'card') {
+        const ready = { ...action, targets: action.targets.map((item) => ({ ...item, deviceName: online[0].deviceName })) };
         return { ...await execute(ready, rows, input), catalog: summary };
       }
       const requestId = 'dc_' + crypto.randomBytes(12).toString('hex');
       pending.set(requestId, {
         requestId, sessionId: input.sessionId, homeId: scenario.iot.homeId,
         action: copy(action), userText: String(input.userText || ''),
-        deviceNames: choices.map((row) => row.deviceName), createdAt: now(), status: 'WAITING_SELECTION',
+        deviceNames: online.map((row) => row.deviceName), createdAt: now(), status: 'WAITING_SELECTION',
       });
-      const category = choices.every((row) => row.categoryCode === choices[0].categoryCode) ? choices[0].category : '设备';
-      const spoken = `找到 ${choices.length} 台符合条件的${category}，请在页面选择一台。`;
+      const category = online.every((row) => row.categoryCode === online[0].categoryCode) ? online[0].category : '设备';
+      const spoken = `找到 ${online.length} 台符合条件的${category}，请在页面选择一台。`;
       return {
         state: 'WAITING_SELECTION', requestId, catalog: summary, spoken, receipt: spoken,
         cards: [{ event: 'demo.choose', data: {
           requestId, choiceId: requestId, homeId: scenario.iot.homeId,
-          count: choices.length, categoryCode: action.categoryCode, category,
-          choices: copy(choices), say: spoken,
+          count: online.length, categoryCode: action.categoryCode, category,
+          choices: copy(online), say: spoken,
         } }],
       };
     } catch (error) {
+      if (error.code === 'NOT_CONTROL') return notControl(input.action, error.message, input.userText, summary);
       return failure(error.message, summary);
     }
   }
