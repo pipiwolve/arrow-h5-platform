@@ -19,7 +19,7 @@ export function createSessions({ brtc, scenario, store }) {
     };
   }
 
-  async function open({ title = '新通话' } = {}) {
+  async function open({ title = '新通话', variables, overrides } = {}) {
     const id = 'hs_' + crypto.randomBytes(6).toString('hex');
     const call = await generateCall({
       appid: brtc.appid,
@@ -27,7 +27,7 @@ export function createSessions({ brtc, scenario, store }) {
       sk: brtc.sk,
       apiHost: brtc.apiHost,
       instanceType: brtc.instanceType,
-      config: agentConfig(scenario),
+      config: agentConfig(scenario, { variables, overrides }),
     });
     const rec = {
       id,
@@ -89,6 +89,16 @@ export function createSessions({ brtc, scenario, store }) {
     return live.get(id)?.turnGen || 0;
   }
 
+  /** 记下这一轮里云端调用过函数。助手随后说的话是否算「没做却说做了」，要靠它判断。 */
+  function noteFunction(id, turnGen) {
+    const rec = live.get(id);
+    if (rec) rec.functionTurn = turnGen;
+  }
+
+  function hadFunction(id, turnGen) {
+    return live.get(id)?.functionTurn === turnGen;
+  }
+
   /** 网关推来 [E]:[LIC]:[MUST] 后，由服务端拼激活帧。 */
   function activate(id) {
     const rec = live.get(id);
@@ -129,5 +139,5 @@ export function createSessions({ brtc, scenario, store }) {
     return state.sessions || [];
   }
 
-  return { open, get, noteUserText, beginTurn, currentTurn, activate, markLic, close, list };
+  return { open, get, noteUserText, beginTurn, currentTurn, noteFunction, hadFunction, activate, markLic, close, list };
 }

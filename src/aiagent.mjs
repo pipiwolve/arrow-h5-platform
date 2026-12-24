@@ -20,9 +20,14 @@ const HOTWORDS = [
   '进水', '放水', '坐便器', '马桶', '镜柜', '浴缸', '报修',
 ];
 
-export function agentConfig(scenario) {
+// 官方文档《意图定制与优化》：系统意图没有应用级开关，只能由建连一方在 config.disableIntents 里禁用，
+// 禁用后统一由角色回答，回复效果由人设控制。https://cloud.baidu.com/doc/RTC/s/8mq0ch1tt
+// 联网搜索会在长会话里抢答设备问题（「让我查一查.你家接入了…」）；内容资源、视觉与卫浴助手无关。
+const DISABLE_INTENTS = ['WEB_SEARCH', 'CONTENT', 'VISION'];
+
+export function agentConfig(scenario, { variables, overrides } = {}) {
   // 不传 sceneRoleCfg。人设由百度控制台「自定义角色」提供，避免每次建实例覆盖它。
-  return {
+  const cfg = {
     lang: 'zh',
     tag: 'H5.SDK',
     tts_end_delay_ms: 20,
@@ -30,9 +35,42 @@ export function agentConfig(scenario) {
     // https://cloud.baidu.com/doc/RTC/s/9mj8k5zat
     asr_long_audio_mode: true,
     disable_voice_auto_int: true,
+    disableIntents: DISABLE_INTENTS,
     hotwords: HOTWORDS.join(','),
     tts_sayhi: scenario.agent.sayhi || '',
   };
+  // 动态变量最佳实践：建连时在 config.variables 传入非 sys_ 前缀的简短自定义变量
+  if (variables && typeof variables === 'object') {
+    const clean = {};
+    for (const [k, v] of Object.entries(variables)) {
+      if (!k || k.startsWith('sys_') || v === undefined || v === null) continue;
+      clean[k] = String(v);
+    }
+    if (Object.keys(clean).length) cfg.variables = clean;
+  }
+  // 上线前验证新模板、新人设用：按官方「实例级覆盖」在建连时下发，不改控制台里的应用绑定。
+  // 两项都留空时，完全使用控制台里的应用配置。
+  if (overrides?.functionTemplateId) cfg.functionTemplateId = Number(overrides.functionTemplateId);
+  if (overrides?.rolePrompt) {
+    cfg.sceneRoleCfg = {
+      name: overrides.roleName || '箭牌智家顾问',
+      prompt: overrides.rolePrompt,
+      model: overrides.roleModel || 'DEFAULT_PLUS',
+      // 带了临时角色时，禁用意图必须放在角色配置里才生效。
+      ...(cfg.disableIntents ? { disableIntents: cfg.disableIntents } : {}),
+    };
+  }
+  return cfg;
+}
+
+/** 会话中途刷新动态变量的信令帧：[SET]:[VARIABLES]:{"home_devices":"..."} */
+export function setVariablesFrame(variables) {
+  const clean = {};
+  for (const [k, v] of Object.entries(variables || {})) {
+    if (!k || k.startsWith('sys_') || v === undefined || v === null) continue;
+    clean[k] = String(v);
+  }
+  return `[SET]:[VARIABLES]:${JSON.stringify(clean)}`;
 }
 
 function encodeHeader(s) {

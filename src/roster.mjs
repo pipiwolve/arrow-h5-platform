@@ -6,6 +6,21 @@ import { catalogRows } from './device-catalog.mjs';
 
 export const ROSTER_MARK = '【家庭设备】';
 
+/**
+ * 百度智能云动态变量最佳实践要求变量值简短明确、不塞大段指令与敏感数据。
+ * 生成适合写入 config.variables.home_devices / [SET]:[VARIABLES] 的精简设备清单。
+ */
+export function buildHomeDevicesVar({ scenario, devices, live }) {
+  const rows = catalogRows({ rows: live?.rows, devices, commands: scenario.commands });
+  if (!live?.ok) return '暂未获取到家庭设备列表';
+  if (!rows.length) return '当前家庭暂无已接入设备';
+  return rows.map((d) => {
+    const label = [d.room, d.deviceTagName || d.category].filter(Boolean).join('');
+    const status = d.onlineStatus ? '在线' : '离线';
+    return `${label}(${d.category}/${status})`;
+  }).join('、');
+}
+
 export function buildRole({ scenario, devices, live }) {
   const lines = [
     `${ROSTER_MARK}这是家庭设备目录和软件适配表，仅作为上下文。实际可选设备由后端重新查询。`,
