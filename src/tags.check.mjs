@@ -49,6 +49,8 @@ assert.equal(decideSuggest(lightTag, { userText: '晚上那灯亮得晃眼' }).f
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要不要帮你把离座智感冲水关掉？","control":{"cmd":"auto_flush","value":"off","functionName":"离座智感冲水"}}}'), { userText: '自动冲水太频繁了怎么办' }).reason, 'cmd-not-allowed');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要不要帮你把自动翻盖打开？","control":{"cmd":"auto_lid","value":"on","functionName":"自动翻盖"}}}'), { userText: '自动翻盖一直开着' }).reason, 'value-not-off');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要不要帮你把暖风关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"暖风"}}}'), { userText: '暖风太热了' }).reason, 'function-mismatch');
+assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"说明书未记载其他调整方法。要不要帮你把自动翻盖关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动冲水太频繁了怎么办' }).reason, 'unsupported-target');
+assert.equal(decideSuggest(suggest, { userText: '暖风太热了' }).reason, 'unsupported-target');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"要不要帮你把自动翻盖或者脚触感应关掉？","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动冲水太频繁了怎么办' }).reason, 'ambiguous');
 assert.equal(decideSuggest(suggest, { userText: '自动翻盖怎么关闭' }).reason, 'method-question');
 assert.equal(decideSuggest(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"在箭牌App里设置自动翻盖功能。","control":{"cmd":"auto_lid","value":"off","functionName":"自动翻盖"}}}'), { userText: '自动翻盖怎么关' }).reason, 'method-question');

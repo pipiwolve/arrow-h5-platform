@@ -19,6 +19,9 @@ const KNOWLEDGE_TOKEN = /[A-Za-z]+\d+/; // AKB1357、FLM0814、E8 等型号或�
 const KNOWLEDGE_CUE = /故障代码|错误代码|说明书|是什么意思|什么意思|代表什么|什么含义|什么原因|是什么故障|先查|哪里|多少/;
 const MALFUNCTION_CUE = /坏了|坏掉|失灵|失效|不好用|不能用|无法使用|没反应|没有反应|没任何反应|不工作|不出水|不冲水|冲不了水|不加热|不热|漏水|报修|维修|故障|出问题|不正常/;
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
+// 这三个功能之外的对象（自动冲水、座温、暖风、除臭等）不在控制建议白名单里；模型硬套 auto_lid 时在这里拦下。
+const UNSUPPORTED_TARGET = /自动冲水|离座|座温|座圈加热|暖风|风温|水温|除臭|泡沫|冲水声|噪音/;
+const SUGGEST_MENTION = /翻盖|脚触|脚感|用脚|脚扫|夜灯/;
 
 function takeJsonObject(src, start) {
   let depth = 0;
@@ -124,6 +127,10 @@ export function decideSuggest(tag, { userText = '', answerText = '' } = {}) {
   const body = msg || answer;
   if (!body || !spec.pattern.test(body)) return { accept: false, reason: 'function-mismatch' };
   if (/或者|或是|还是/.test(body)) return { accept: false, reason: 'ambiguous' };
+  if (UNSUPPORTED_TARGET.test(body)) return { accept: false, reason: 'unsupported-target' };
+  if (UNSUPPORTED_TARGET.test(String(userText || '')) && !SUGGEST_MENTION.test(String(userText || ''))) {
+    return { accept: false, reason: 'unsupported-target' };
+  }
   if (METHOD.test(String(userText || ''))) return { accept: false, reason: 'method-question' };
   const hasAsk = ASK.test(msg) || ASK.test(answer);
   if (!hasAsk) return { accept: false, reason: 'no-question' };

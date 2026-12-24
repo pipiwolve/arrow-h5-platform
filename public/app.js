@@ -774,7 +774,7 @@ function repairKind(text) {
   return 'report';
 }
 const REPAIR_PROGRESS = /进度|到哪|派工|受理/;
-const REPAIR_CREATE = /报修|保修|维修|坏了|不出水|漏水|要修/;
+const REPAIR_CREATE = /报修|保修|维修|坏了|出故障|故障了|不出水|漏水|要修/;
 const TOPIC = /调用了多少|调用次数|多少次|失败了几次|成功了几次|安排检修|检修报告|生成报告|用得最久|使用时长|用了多久|用了多少分钟/;
 const REPAIR_LINKS = {
   report: {
