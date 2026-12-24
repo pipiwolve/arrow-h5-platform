@@ -35,6 +35,7 @@ const parsedText = parseTagText(withTag);
 assert.equal(parsedText.tag.type, 'deviceRepair');
 assert.equal(parsedText.clean, '马桶不冲水了可能是故障，建议检查进水阀。');
 assert.equal(stripTagJson('普通回答，不含标签'), '普通回答，不含标签');
+assert.equal(stripTagJson('马桶不冲水了，先检查供水。\n{"XCUSTOM":{"type":"deviceRepair","message":"马桶不冲水了，先检查供水。"}} }'), '马桶不冲水了，先检查供水。');
 
 // 4) suggestControl 兜底：白名单 + value=off + 功能一致 + 非方法问句 + 确实在询问 + 没有声称已完成。
 const s1 = decideSuggest(suggest, { userText: '马桶总是自动翻盖怎么办' });

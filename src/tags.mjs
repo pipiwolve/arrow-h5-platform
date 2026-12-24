@@ -97,7 +97,9 @@ export function stripTagJson(text) {
   if (marker < 0) return src.trim();
   const body = takeJsonObject(src, marker);
   const end = body ? marker + body.length : src.length;
-  return (src.slice(0, marker) + src.slice(end)).replace(/\n{3,}/g, '\n\n').trim();
+  // 模型偶尔在标签 JSON 后面多写一个 } 或空白；摘掉标签后尾部残留的花括号一并清掉。
+  const rest = (src.slice(0, marker) + src.slice(end)).replace(/[\s{}]+$/, '');
+  return rest.replace(/\n{3,}/g, '\n\n').trim();
 }
 
 /** 同时取正文和正文里内嵌的标签。 */
