@@ -74,7 +74,7 @@ export function featureAliases(value) {
 
 export function operationValue(value) {
   const text = String(value || '').trim().toLowerCase();
-  if (['on', 'open', 'enable', 'start', '打开', '开启', '启动'].includes(text)) return 'on';
+  if (['on', 'open', 'enable', 'start', '打开', '开启', '启动', '大冲', '冲水', '冲一下', '小冲', '小便冲', 'flush', 'big_flush', 'large_flush', 'small_flush'].includes(text)) return 'on';
   if (['off', 'close', 'disable', 'stop', '关闭', '关掉', '停止'].includes(text)) return 'off';
   return text;
 }

@@ -84,6 +84,13 @@ assert.equal(ds(mkSuggest('auto_lid', 'off', '说明书未记载其他调整方�
 // “定时提醒/定时”作为建议里的附带提醒语，不应把正确的进水建议卡拦掉；真正抱怨定时功能仍要拦。
 assert.equal(ds(mkSuggest('water_in', 'off', '建议检查是否开启了自动补水或设置定时提醒。要不要帮你把浴缸进水关掉？'), { userText: '浴缸进水老是忘关，水都溢出来了' }).accept, true);
 assert.equal(ds(mkSuggest('warm_air', 'off', '要不要帮你把暖风关掉？'), { userText: '每天定时开暖风太费电了' }).reason, 'unsupported-target');
+// “暖风温度”里不含“风温”表外对象；暖风太热的正确建议不能被误拦。
+assert.equal(ds(mkSuggest('warm_air', 'off', '暖风温度确实有点高，要不要帮你把暖风关掉？'), { userText: '暖风太热了' }).accept, true);
+assert.equal(ds(mkSuggest('warm_air', 'off', '风温太高了，要不要帮你把暖风关掉？'), { userText: '风温太高了' }).reason, 'unsupported-target');
+// 冲水取值同义词（large_flush/大冲/小冲等）归一成 on；问句推荐小冲但指令是大冲要拒绝。
+assert.equal(ds(mkSuggest('watering', 'large_flush', '小冲效果有限，要不要帮你把冲水模式改成大冲？'), { userText: '小冲每次都冲不干净' }).accept, true);
+assert.equal(ds(mkSuggest('watering', 'on', '建议调大冲力试试，要不要帮你把座便器调到小冲？'), { userText: '马桶大冲老冲不干净' }).reason, 'feature-user-mismatch');
+assert.equal(ds(mkSuggest('small_flush', 'on', '要不要帮你把座便器调成大冲？'), { userText: '马桶有点脏想小冲' }).reason, 'function-mismatch');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '座温不太热怎么办' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '除臭一直开着太费电' }).reason, 'unsupported-target');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '夜灯亮度怎么调' }).reason, 'unsupported-target');
