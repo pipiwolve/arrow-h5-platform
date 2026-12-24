@@ -1,37 +1,7 @@
 // IoT 返回家庭目录；品类、软件支持的功能与设备消歧在业务层处理。
-export const CATEGORIES = {
-  '01': { name: '马桶', aliases: ['马桶', '坐便器', '智能坐便'] },
-  '02': { name: '浴霸', aliases: ['浴霸', '暖风机'] },
-  '03': { name: '毛巾架', aliases: ['毛巾架', '电热毛巾架', '毛巾杆', '浴巾架'] },
-  '04': { name: '浴缸', aliases: ['浴缸'] },
-  '06': { name: '镜柜', aliases: ['镜柜', '浴室柜', '浴室镜柜'] },
-};
-
-// 功能别名：模型/旧标签/用户原话里的说法 → 语义 feature 名（与 control_device 模板及指令表一致）。
-const FEATURES = {
-  warm_air: ['暖风', '暖风功能', '浴霸暖风', 'warm_air', 'warmAir'],
-  watering: ['大冲', '冲水', '冲一下', 'watering', 'flush', 'big_flush'],
-  small_flush: ['小冲', '小便冲', '小便冲水', '冲小', 'small_flush', 'watering_small'],
-  night_light: ['夜灯', 'night_light'],
-  auto_closing: ['自动翻盖', '翻盖', 'auto_closing', 'auto_lid'],
-  kicking: ['脚触感应', '脚触', '脚感', 'kicking', 'kick_sensor'],
-  auto_oiling_porcelain: ['自动润瓷', '润瓷', 'auto_oiling_porcelain', 'auto_glaze'],
-  water_in: ['进水', '放水', 'water_in'],
-  onoff: ['电源', '开关', 'onoff', 'power'],
-  lid_flip: ['翻盖', '翻开', '合盖', '开盖', 'lid_flip', 'switch_plate'],
-  ring_flip: ['翻圈', 'ring_flip', 'switch_race'],
-  seat_heat: ['座温档位', '座温', '座圈加热', '座圈温度', 'seat_heat', 'gear_seat_temp'],
-  wash_mode: ['清洗模式', '臀洗', '妇洗', 'wash_mode', 'mode_cleaning'],
-  bath_temp: ['浴霸温度', 'bath_temp', 'temp_set_bath'],
-  towel_temp: ['毛巾架温度', 'towel_temp', 'temp_set_towel'],
-  bath_light: ['浴霸照明', '浴霸灯', 'bath_light', 'switch_lighting'],
-  ventilation: ['浴霸换气', '换气', '排气', 'ventilation', 'switch_change_air'],
-  vanity_light: ['镜柜照明', '镜柜灯', '镜柜灯光', '浴室柜照明', '浴室柜灯', 'vanity_light', 'switch_light'],
-  defog: ['镜柜除雾', '浴室柜除雾', '除雾', 'defog', 'switch_defogging'],
-};
+import { CATEGORIES, FEATURES, MODE_VALUES } from './capabilities.generated.mjs';
 
 const CN_DIGITS = { 零: 0, 〇: 0, 一: 1, 二: 2, 两: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
-const MODE_VALUES = { 臀洗: '1', 妇洗: '2', 1: '1', 2: '2', 一: '1', 二: '2', 两: '2' };
 
 /** 从文本里取数字：优先阿拉伯数字，其次中文数字（支持 十 / 十X / X十 / X十Y，如 五、十、二十五、四十五）。 */
 export function parseNumberText(input) {
@@ -160,7 +130,7 @@ export function resolveControl(action, userText, commands) {
   // 云端已识别为控制后再检查明确的知识/状态语句；不拦截发给模型的原句。
   const text = String(userText || '').trim();
   const immediate = /^(?:请(?!问)|帮我|替我|给我|麻烦(?:你)?|(?:可以|能否|能不能|能|可否)(?:帮我|替我|给我)?)(?:把.{1,15}的?)?(?:打开|开启|关闭|关掉|启动|停用|停止|冲水|大冲|小冲|进水|放水|调到|调成|设为|设置|切换到|换成)/.test(text);
-  const informational = /(?:怎么|如何|怎样).{0,10}(?:打开|开启|关闭|关掉|使用|操作|启动)|(?:介绍|解释|说明).{0,12}(?:功能|暖风|夜灯|马桶|浴霸|镜柜)|(?:耗电|功率|原理|什么意思|有什么用|什么作用)|(?:是否|是不是|有没有|现在).{0,12}(?:开启|打开|开着|关闭|关着|运行)|(?:开着|关着|开了|关了|已开启|已关闭).{0,3}[吗么]/.test(text);
+  const informational = /(?:怎么|如何|怎样).{0,10}(?:打开|开启|关闭|关掉|使用|操作|启动|设置|调|开|关|用)|(?:介绍|解释|说明).{0,12}(?:功能|暖风|夜灯|马桶|浴霸|镜柜)|(?:耗电|功率|原理|什么意思|有什么用|什么作用)|(?:是否|是不是|有没有|现在).{0,12}(?:开启|打开|开着|关闭|关着|运行)|(?:开着|关着|开了|关了|已开启|已关闭).{0,3}[吗么]/.test(text);
   if (informational && !immediate) throw notControl('这是使用方法、知识或状态询问，本次没有下发控制指令。');
   // 不支持语音设置/调整的参数与抱怨（暖风太热、夜灯太亮、水温、亮度、风速、定时等）：
   // 模型有时会把这类抱怨路由进控制函数，一律不下发，提示去箭牌 App 设置，避免把一句抱怨变成关闭动作。
@@ -177,7 +147,7 @@ export function resolveControl(action, userText, commands) {
   if (/小冲|小便冲|冲小/.test(text) && feature && feature !== 'small_flush' && !/大冲/.test(text)) throw notControl('小冲和大冲是不同功能。');
   // 冲水只能冲，没有「关」。「不用冲水了」是取消，模型偶尔会填成 off。
   const opRaw = operationValue(action.operation || target.operation);
-  if (feature === 'watering' && opRaw === 'off') throw notControl('冲水不能关闭。');
+  if (feature === 'big_flush' && opRaw === 'off') throw notControl('冲水不能关闭。');
   const mapped = feature ? commandForFeature(feature, commands) : null;
   if (feature && !mapped) throw new Error('这个功能尚未适配，请先选择已支持的控制功能。');
   if (target.cmd && mapped && target.cmd !== mapped.cmd) throw new Error('识别出的功能与控制指令不一致，这一次没有下发。');

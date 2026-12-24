@@ -5,23 +5,8 @@
 // 这样提示词可以保持简短通用，白名单自动跟随控制模板/H5 后端支持的全部功能，不硬编码某几个指令。
 
 import { featureAliases, featureName, normalizeParamValue } from './device-catalog.mjs';
+import { FEATURE_LABELS } from './capabilities.generated.mjs';
 
-// 旧版标签动作名（薄网关 action / 首版标签用词）→ control_device 语义 feature 的兼容映射。
-const LEGACY_FEATURE_ALIASES = {
-  auto_lid: 'auto_closing',
-  kick_sensor: 'kicking',
-  auto_glaze: 'auto_oiling_porcelain',
-  power: 'onoff',
-  big_flush: 'watering',
-};
-// 卡片展示名与确认话术（纯 UI 文案；是否允许建议以 scenario.commands 为准）。
-const FEATURE_LABELS = {
-  warm_air: '浴霸暖风', water_in: '浴缸进水', onoff: '电源', night_light: '夜灯',
-  watering: '大冲', small_flush: '小冲', auto_closing: '自动翻盖', kicking: '脚触感应',
-  auto_oiling_porcelain: '自动润瓷', lid_flip: '翻盖', ring_flip: '翻圈',
-  seat_heat: '座温档位', wash_mode: '清洗模式', bath_temp: '浴霸温度', towel_temp: '毛巾架温度',
-  bath_light: '浴霸照明', ventilation: '浴霸换气', vanity_light: '镜柜照明', defog: '镜柜除雾',
-};
 
 const TAG_PREFIX = /^\[E\]:\[TAG_MSG\]:?/;
 const XCUSTOM_MARK = /\{\s*"XCUSTOM"\s*:/;
@@ -37,7 +22,7 @@ const REPAIR_METHOD = /怎么报修|如何报修|怎样报修|报修流程|怎�
 // 用户原话里没有逐字出现某个功能别名、但明确点到了该功能的部位/对象时，也算提到了这个功能。
 // 只用于“不张冠李戴”校验：例如说“脚还没碰到就翻盖”同时出现 脚（脚触感应）和 翻盖（自动翻盖），
 // 模型给 kicking 不应被当成张冠李戴。
-const FEATURE_MENTION_HINTS = { kicking: /脚/ };
+const FEATURE_MENTION_HINTS = { kick_sensor: /脚/ };
 const EXPLICIT_KICK = /脚感|脚触|脚扫|脚踢|用脚|脚一|脚还|脚没|脚碰|脚靠|脚伸/;
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
 // 不属于已支持可控功能的抱怨对象：无法靠关闭/执行某个已支持功能解决，不弹建议卡。
@@ -45,8 +30,7 @@ const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|�
 const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|除臭|泡沫|亮度|水温|(?<!暖)风温|风速|定时(?:开|关|启动|冲水|设置|控制|功能|关闭|开启|预约)/;
 
 export function canonicalFeature(raw) {
-  const name = featureName(String(raw || '').trim());
-  return LEGACY_FEATURE_ALIASES[name] || name;
+  return featureName(String(raw || '').trim());
 }
 
 /**
@@ -207,10 +191,10 @@ export function decideSuggest(tag, { userText = '', answerText = '', scenario } 
     return keys.some((k) => asked.includes(k)) || (hint ? hint.test(asked) : false);
   }).map((c) => c.feature);
   // 用户明确说了脚感/脚触/脚扫/用脚等脚部动作时，“翻盖”只是被触发的动作，不再算用户点名了自动翻盖/翻盖。
-  if (EXPLICIT_KICK.test(asked) && mentioned.includes('kicking')) {
-    mentioned = mentioned.filter((f) => f !== 'auto_closing' && f !== 'lid_flip');
+  if (EXPLICIT_KICK.test(asked) && mentioned.includes('kick_sensor')) {
+    mentioned = mentioned.filter((f) => f !== 'auto_lid' && f !== 'lid_flip');
   }
-  const flushPair = new Set(['watering', 'small_flush']);
+  const flushPair = new Set(['big_flush', 'small_flush']);
   const onlyFlushSibling = flushPair.has(feature) && mentioned.length > 0 && mentioned.every((f) => flushPair.has(f));
   if (mentioned.length && !mentioned.includes(feature) && !onlyFlushSibling) return { accept: false, reason: 'feature-user-mismatch' };
   if (METHOD.test(asked)) return { accept: false, reason: 'method-question' };
@@ -221,10 +205,10 @@ export function decideSuggest(tag, { userText = '', answerText = '', scenario } 
   const question = msgAsk ? msg : (answerAsk ? answer : (ASK.test(msg) ? msg : answer));
   // 问句里明确在建议“小冲”时不能把执行指令填成大冲，反之亦然（避免卡片按钮和问句相反）。
   const askSeg = (question.match(/(?:要不要|需要帮|是否要|要我帮|需要我帮|帮你把|帮您把)[^。！？?]*[。！？?]?/) || [''])[0];
-  if (feature === 'watering' && /小冲/.test(askSeg)) return { accept: false, reason: 'feature-user-mismatch' };
+  if (feature === 'big_flush' && /小冲/.test(askSeg)) return { accept: false, reason: 'feature-user-mismatch' };
   if (feature === 'small_flush' && /大冲/.test(askSeg)) return { accept: false, reason: 'feature-user-mismatch' };
   let confirmText;
-  if (feature === 'watering') confirmText = '大冲一下';
+  if (feature === 'big_flush') confirmText = '大冲一下';
   else if (feature === 'small_flush') confirmText = '小冲一下';
   else if (feature === 'wash_mode') confirmText = value === '2' ? '用妇洗模式' : '用臀洗模式';
   else if (feature === 'seat_heat') confirmText = `把座温调到${value}档`;
@@ -307,11 +291,11 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
     const verdict = decideSuggest(tag, { userText, answerText, scenario });
     if (!verdict.accept) return { cards: [], audit: { type: tag.type, decision: 'IGNORED', reason: verdict.reason, cmd: tag.control?.cmd || '', tag } };
     const nonSwitch = verdict.param && verdict.param !== 'switch';
-    const title = verdict.feature === 'watering'
+    const title = verdict.feature === 'big_flush'
       ? '要不要帮你冲一下？'
       : (verdict.feature === 'small_flush' ? '要不要帮你小冲一下？'
       : (nonSwitch ? `要不要帮你调整${verdict.functionName}？` : (verdict.value === 'on' ? '要不要帮你打开？' : '要不要帮你关掉？')));
-    const confirmLabel = verdict.feature === 'watering' ? '确认冲水'
+    const confirmLabel = verdict.feature === 'big_flush' ? '确认冲水'
       : (verdict.feature === 'small_flush' ? '确认小冲'
       : (nonSwitch ? '确认设置' : (verdict.value === 'on' ? '确认打开' : '确认关闭')));
     const card = {

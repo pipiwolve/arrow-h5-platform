@@ -99,9 +99,9 @@ try {
   assert.equal(smallChoose.data.action.targets[0].value, 'on');
 
   // 裸开关：没有具体功能词时落到 switch_onoff，具体指令仍然优先。
-  const onoff = await post(port, '/api/intent', { sessionId: 'hs_http', text: '把主卫马桶关掉', turnGen: 0 });
-  const onoffChoose = onoff.body.cards.find((c) => c.event === 'demo.choose');
-  assert.ok(onoffChoose, JSON.stringify(onoff.body));
+  const power = await post(port, '/api/intent', { sessionId: 'hs_http', text: '把主卫马桶关掉', turnGen: 0 });
+  const onoffChoose = power.body.cards.find((c) => c.event === 'demo.choose');
+  assert.ok(onoffChoose, JSON.stringify(power.body));
   assert.equal(onoffChoose.data.action.targets[0].cmd, 'switch_onoff');
   assert.equal(onoffChoose.data.action.targets[0].value, 'off');
   const specific = await post(port, '/api/intent', { sessionId: 'hs_http', text: '把自动翻盖关掉', turnGen: 0 });

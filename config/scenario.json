@@ -62,7 +62,7 @@
   "commands": [
     {
       "cmd": "switch_watering",
-      "feature": "watering",
+      "feature": "big_flush",
       "params": {
         "switch": [
           "on"
@@ -103,7 +103,7 @@
     },
     {
       "cmd": "switch_auto_closing",
-      "feature": "auto_closing",
+      "feature": "auto_lid",
       "params": {
         "switch": [
           "on",
@@ -117,7 +117,7 @@
     },
     {
       "cmd": "switch_kicking",
-      "feature": "kicking",
+      "feature": "kick_sensor",
       "params": {
         "switch": [
           "on",
@@ -131,7 +131,7 @@
     },
     {
       "cmd": "switch_auto_oiling_porcelain",
-      "feature": "auto_oiling_porcelain",
+      "feature": "auto_glaze",
       "params": {
         "switch": [
           "on",
@@ -145,7 +145,7 @@
     },
     {
       "cmd": "switch_onoff",
-      "feature": "onoff",
+      "feature": "power",
       "params": {
         "switch": [
           "on",

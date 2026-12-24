@@ -19,17 +19,17 @@ assert.equal(JSON.parse(cls.text).XCUSTOM.type, 'deviceRepair');
 const suggestRaw = '{"XCUSTOM":{"type":"suggestControl","message":"可能是自动翻盖感应太灵敏了，要不要帮你把自动翻盖关掉？","reason":"用户嫌翻盖太频繁","control":{"categoryCode":"01","device":"坐便器","cmd":"auto_lid","param":"switch","value":"off","functionName":"自动翻盖","successMsg":"已为您关闭自动翻盖"}}}';
 const suggest = parseTag(suggestRaw);
 assert.equal(suggest.type, 'suggestControl');
-assert.equal(suggest.control.cmd, 'auto_closing');
+assert.equal(suggest.control.cmd, 'auto_lid');
 assert.equal(suggest.control.rawCmd, 'auto_lid');
 assert.equal(suggest.control.value, 'off');
-assert.equal(suggest.control.feature, 'auto_closing');
+assert.equal(suggest.control.feature, 'auto_lid');
 const legacy = normalizeTag({ XCUSTOM: { suggest_control: { device: '坐便器', action: 'kick_sensor', value: 'off', reason: '太灵敏' } } });
 assert.equal(legacy.type, 'suggestControl');
-assert.equal(legacy.control.cmd, 'kicking');
-assert.equal(legacy.control.feature, 'kicking');
-assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'auto_glaze', value: 'off' } } }).control.cmd, 'auto_oiling_porcelain');
-assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'power', value: 'off' } } }).control.cmd, 'onoff');
-assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'big_flush', value: 'on' } } }).control.cmd, 'watering');
+assert.equal(legacy.control.cmd, 'kick_sensor');
+assert.equal(legacy.control.feature, 'kick_sensor');
+assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'auto_glaze', value: 'off' } } }).control.cmd, 'auto_glaze');
+assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'power', value: 'off' } } }).control.cmd, 'power');
+assert.equal(normalizeTag({ XCUSTOM: { type: 'suggestControl', control: { cmd: 'big_flush', value: 'on' } } }).control.cmd, 'big_flush');
 assert.equal(parseTag('not json'), null);
 assert.equal(parseTag('{"XCUSTOM":{"type":"unknown"}}').type, 'unknown');
 
@@ -47,18 +47,18 @@ const ds = (tag, opts = {}) => decideSuggest(tag, { scenario, ...opts });
 const mkSuggest = (cmd, value, message, extra = {}) => parseTag(JSON.stringify({ XCUSTOM: { type: 'suggestControl', message, control: { cmd, value, ...extra } } }));
 const s1 = ds(suggest, { userText: '马桶总是自动翻盖怎么办' });
 assert.equal(s1.accept, true);
-assert.equal(s1.feature, 'auto_closing');
+assert.equal(s1.feature, 'auto_lid');
 assert.equal(s1.confirmText, '把自动翻盖关掉');
 assert.equal(ds(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"脚感太灵敏容易误触发，要不要帮你把脚触功能关掉？","control":{"cmd":"kick_sensor","value":"off","functionName":"脚触感应"}}}'), { userText: '脚一靠近就乱触发' }).accept, true);
 assert.equal(ds(parseTag('{"XCUSTOM":{"type":"suggestControl","message":"夜灯太亮确实刺眼，要不要帮你把夜灯关掉？","control":{"cmd":"night_light","value":"off","functionName":"夜灯"}}}'), { userText: '晚上那灯亮得晃眼' }).feature, 'night_light');
 // 全功能通用：指令表支持的功能都能被建议（不再只限三个）
 const generalized = [
   ['warm_air', 'off', '浴霸暖风一直开着太费电了，要不要帮你把浴霸暖风关掉？', '浴霸暖风一直开着太费电', '把浴霸暖风关掉'],
-  ['auto_oiling_porcelain', 'off', '自动润瓷老是自己启动太浪费，要不要帮你把自动润瓷关掉？', '润瓷老是自己启动太浪费', '把自动润瓷关掉'],
-  ['watering', 'on', '马桶冲水没冲干净，要不要帮你大冲一下？', '马桶冲水没冲干净', '大冲一下'],
-  ['onoff', 'off', '马桶一直通电太费电，要不要帮你把电源关掉？', '马桶一直通电太费电', '把电源关掉'],
+  ['auto_glaze', 'off', '自动润瓷老是自己启动太浪费，要不要帮你把自动润瓷关掉？', '润瓷老是自己启动太浪费', '把自动润瓷关掉'],
+  ['big_flush', 'on', '马桶冲水没冲干净，要不要帮你大冲一下？', '马桶冲水没冲干净', '大冲一下'],
+  ['power', 'off', '马桶一直通电太费电，要不要帮你把电源关掉？', '马桶一直通电太费电', '把电源关掉'],
   ['water_in', 'off', '浴缸进水一直开着太浪费水，要不要帮你把浴缸进水关掉？', '浴缸进水一直开着太浪费水', '把浴缸进水关掉'],
-  ['auto_closing', 'on', '晚上起夜不方便，要不要帮你把自动翻盖打开？', '晚上起夜不方便', '把自动翻盖打开'],
+  ['auto_lid', 'on', '晚上起夜不方便，要不要帮你把自动翻盖打开？', '晚上起夜不方便', '把自动翻盖打开'],
   ['small_flush', 'on', '冲不干净也可以小冲一下，要不要帮你小冲？', '马桶有点脏想小冲', '小冲一下'],
   ['lid_flip', 'off', '用完记得把马桶盖合上，要不要帮你把翻盖关掉？', '马桶盖子总是开着', '把翻盖关掉'],
   ['ring_flip', 'on', '要不要帮你把翻圈打开？', '翻圈没打开', '把翻圈打开'],
@@ -76,7 +76,7 @@ for (const [cmd, value, msg, userText, confirm] of generalized) {
   assert.equal(v.confirmText, confirm);
 }
 assert.equal(ds(mkSuggest('auto_flush', 'off', '要不要帮你把离座智感冲水关掉？'), { userText: '自动冲水太频繁了怎么办' }).reason, 'cmd-not-allowed');
-assert.equal(ds(mkSuggest('watering', 'off', '要不要帮你把大冲关掉？'), { userText: '马桶冲水太慢了' }).reason, 'value-not-allowed');
+assert.equal(ds(mkSuggest('big_flush', 'off', '要不要帮你把大冲关掉？'), { userText: '马桶冲水太慢了' }).reason, 'value-not-allowed');
 assert.equal(ds(mkSuggest('auto_lid', 'toggle', '要不要帮你把自动翻盖切换一下？'), { userText: '自动翻盖太灵敏' }).reason, 'value-not-allowed');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把暖风关掉？'), { userText: '暖风太热了' }).reason, 'function-mismatch');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '要不要帮你把自动翻盖关掉？'), { userText: '暖风太热了' }).reason, 'feature-user-mismatch');
@@ -88,8 +88,8 @@ assert.equal(ds(mkSuggest('warm_air', 'off', '要不要帮你把暖风关掉？'
 assert.equal(ds(mkSuggest('warm_air', 'off', '暖风温度确实有点高，要不要帮你把暖风关掉？'), { userText: '暖风太热了' }).accept, true);
 assert.equal(ds(mkSuggest('warm_air', 'off', '风温太高了，要不要帮你把暖风关掉？'), { userText: '风温太高了' }).reason, 'unsupported-target');
 // 冲水取值同义词（large_flush/大冲/小冲等）归一成 on；问句推荐小冲但指令是大冲要拒绝。
-assert.equal(ds(mkSuggest('watering', 'large_flush', '小冲效果有限，要不要帮你把冲水模式改成大冲？'), { userText: '小冲每次都冲不干净' }).accept, true);
-assert.equal(ds(mkSuggest('watering', 'on', '建议调大冲力试试，要不要帮你把座便器调到小冲？'), { userText: '马桶大冲老冲不干净' }).reason, 'feature-user-mismatch');
+assert.equal(ds(mkSuggest('big_flush', 'large_flush', '小冲效果有限，要不要帮你把冲水模式改成大冲？'), { userText: '小冲每次都冲不干净' }).accept, true);
+assert.equal(ds(mkSuggest('big_flush', 'on', '建议调大冲力试试，要不要帮你把座便器调到小冲？'), { userText: '马桶大冲老冲不干净' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('small_flush', 'on', '要不要帮你把座便器调成大冲？'), { userText: '马桶有点脏想小冲' }).reason, 'function-mismatch');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '座温不太热怎么办' }).reason, 'feature-user-mismatch');
 assert.equal(ds(mkSuggest('night_light', 'off', '要不要帮你把夜灯关掉？'), { userText: '除臭一直开着太费电' }).reason, 'unsupported-target');
@@ -103,14 +103,14 @@ assert.equal(ds(mkSuggest('auto_lid', 'off', '在箭牌App里设置自动翻盖�
 assert.equal(ds(mkSuggest('auto_lid', 'off', '已为您关闭自动翻盖，要不要帮你再检查？'), { userText: '自动翻盖太灵敏了' }).reason, 'claimed-done');
 assert.equal(ds(mkSuggest('auto_lid', 'off', '翻盖动静太大影响睡眠。'), { userText: '翻盖动静太大', answerText: '翻盖动静太大影响睡眠，要不要帮你把自动翻盖关掉？' }).accept, true);
 // 原话同时出现“脚”和“翻盖”时，建议脚触感应不能被当成张冠李戴；建议自动翻盖也不能无视脚部动作。
-assert.equal(ds(mkSuggest('kicking', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '脚还没碰到呢就自己翻盖，太灵敏了' }).accept, true);
-assert.equal(ds(mkSuggest('kicking', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '用脚扫一下就乱翻盖，老误触发' }).accept, true);
-assert.equal(ds(mkSuggest('auto_closing', 'off', '自动翻盖太灵敏了，要不要帮你把自动翻盖关掉？'), { userText: '脚感太灵敏了，走过去就翻盖' }).reason, 'feature-user-mismatch');
+assert.equal(ds(mkSuggest('kick_sensor', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '脚还没碰到呢就自己翻盖，太灵敏了' }).accept, true);
+assert.equal(ds(mkSuggest('kick_sensor', 'off', '脚触感应太灵敏了，要不要帮你把脚触感应关掉？'), { userText: '用脚扫一下就乱翻盖，老误触发' }).accept, true);
+assert.equal(ds(mkSuggest('auto_lid', 'off', '自动翻盖太灵敏了，要不要帮你把自动翻盖关掉？'), { userText: '脚感太灵敏了，走过去就翻盖' }).reason, 'feature-user-mismatch');
 // tag.message 误写成用户原话时，正文里的问句仍然可以承担建议卡话术；大冲/小冲可互为替代建议。
-const smallFlushComplaint = mkSuggest('watering', 'on', '小冲每次都冲不干净，真麻烦', {});
+const smallFlushComplaint = mkSuggest('big_flush', 'on', '小冲每次都冲不干净，真麻烦', {});
 const sf = ds(smallFlushComplaint, { userText: '小冲每次都冲不干净，真麻烦', answerText: '小冲力度可能不够，要不要帮你把马桶调成大冲试试？' });
 assert.equal(sf.accept, true);
-assert.equal(sf.feature, 'watering');
+assert.equal(sf.feature, 'big_flush');
 assert.equal(sf.question, '小冲力度可能不够，要不要帮你把马桶调成大冲试试？');
 
 // 5) deviceRepair 兜底：用户在说自家设备故障/要报修；问故障代号、型号、说明书知识时不弹卡。
@@ -135,13 +135,13 @@ const suggestCard = cardsFromTag(suggestRaw, { scenario, userText: '马桶总是
 assert.equal(suggestCard.cards.length, 1);
 assert.equal(suggestCard.cards[0].event, 'demo.suggest');
 assert.equal(suggestCard.cards[0].data.confirmText, '把自动翻盖关掉');
-assert.equal(suggestCard.cards[0].data.feature, 'auto_closing');
+assert.equal(suggestCard.cards[0].data.feature, 'auto_lid');
 assert.equal(suggestCard.cards[0].data.title, '要不要帮你关掉？');
 assert.equal(suggestCard.audit.decision, 'ALLOW');
 const warmCard = cardsFromTag(mkSuggest('warm_air', 'off', '浴霸暖风一直开着太费电，要不要帮你把浴霸暖风关掉？'), { scenario, userText: '浴霸暖风一直开着太费电' });
 assert.equal(warmCard.cards[0].event, 'demo.suggest');
 assert.equal(warmCard.cards[0].data.confirmText, '把浴霸暖风关掉');
-const waterCard = cardsFromTag(mkSuggest('watering', 'on', '马桶冲水没冲干净，要不要帮你大冲一下？'), { scenario, userText: '马桶冲水没冲干净' });
+const waterCard = cardsFromTag(mkSuggest('big_flush', 'on', '马桶冲水没冲干净，要不要帮你大冲一下？'), { scenario, userText: '马桶冲水没冲干净' });
 assert.equal(waterCard.cards[0].data.title, '要不要帮你冲一下？');
 assert.equal(waterCard.cards[0].data.confirmText, '大冲一下');
 const repairCard = cardsFromTag(parsedText.tag, { scenario, userText: '马桶不冲水了' });

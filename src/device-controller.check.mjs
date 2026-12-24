@@ -175,7 +175,7 @@ out = await env.controller.prepare(input({ ...semantic() }, { userText: '打开�
 assert.equal(out.state, 'SUCCEEDED');
 assert.equal(env.controls[0].cmdList[0].deviceName, 'ARROW0217833154885800');
 env = setup(liveNamed);
-out = await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'watering', operation: 'on', targets: [{}] }, { userText: '把主卫马桶的大冲打开' }));
+out = await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'big_flush', operation: 'on', targets: [{}] }, { userText: '把主卫马桶的大冲打开' }));
 assert.equal(out.state, 'SUCCEEDED');
 assert.equal(env.controls[0].cmdList[0].deviceName, 'ARROW0117866743127370');
 env = setup(liveNamed, { singleMode: 'card' });
@@ -304,10 +304,10 @@ cases.push('回调绑定云端原始 query，剔除目录上下文');
 
 env = setup(single);
 assert.equal((await env.controller.prepare(input(semantic(), { userText: '帮我来个小冲' }))).state, 'NOT_CONTROL');
-out = await env.controller.prepare(input({ ...semantic(), feature: 'watering', operation: 'on' }, { userText: '帮我来个小冲' }));
+out = await env.controller.prepare(input({ ...semantic(), feature: 'big_flush', operation: 'on' }, { userText: '帮我来个小冲' }));
 assert.equal(out.state, 'NOT_CONTROL');
 assert.equal(out.spoken, '小冲和大冲是不同功能，想小冲的话直接对我说“小冲”就行。');
-out = await env.controller.prepare(input({ ...semantic(), feature: 'watering', operation: 'off' }, { userText: '不用冲水了' }));
+out = await env.controller.prepare(input({ ...semantic(), feature: 'big_flush', operation: 'off' }, { userText: '不用冲水了' }));
 assert.equal(out.state, 'NOT_CONTROL');
 assert.equal(out.spoken, '好的，这次不冲水。');
 assert.equal(env.controls.length, 0);
@@ -354,7 +354,7 @@ cases.push('温度越界不下发');
 env = setup(single);
 const toiletLight = { action: 'device.control', categoryCode: '01', feature: 'night_light', operation: 'on', targets: [{}] };
 assert.equal((await env.controller.prepare(input(toiletLight, { userText: '打开马桶夜灯' }))).state, 'SUCCEEDED');
-assert.equal((await env.controller.prepare(input({ action: 'device.control', feature: 'onoff', operation: 'off', targets: [{}] }, { userText: '把它关掉' }))).state, 'SUCCEEDED');
+assert.equal((await env.controller.prepare(input({ action: 'device.control', feature: 'power', operation: 'off', targets: [{}] }, { userText: '把它关掉' }))).state, 'SUCCEEDED');
 assert.equal(env.controls[1].cmdList[0].cmd, 'switch_night_light');
 assert.equal(env.controls[1].cmdList[0].value, 'off');
 // 云端按约定只填开/关、功能留空的裸指代句：沿用上一轮的功能。
@@ -363,9 +363,9 @@ assert.equal(env.controls[2].cmdList[0].cmd, 'switch_night_light');
 assert.equal(env.controls[2].cmdList[0].value, 'on');
 // 功能留空、但这句话不是裸指代，也没有上一轮可沿用时，不能猜。
 assert.equal((await env.controller.prepare(input({ action: 'device.control', operation: 'on', targets: [{}] }, { sessionId: 'session-fresh', userText: '打开' }))).state, 'NOT_CONTROL');
-assert.equal((await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'onoff', operation: 'off', targets: [{}] }, { userText: '把马桶电源关掉' }))).state, 'SUCCEEDED');
+assert.equal((await env.controller.prepare(input({ action: 'device.control', categoryCode: '01', feature: 'power', operation: 'off', targets: [{}] }, { userText: '把马桶电源关掉' }))).state, 'SUCCEEDED');
 assert.equal(env.controls[3].cmdList[0].cmd, 'switch_onoff');
-cases.push('「把它关掉」沿用上一轮的功能而不是整机电源（模型填 onoff 或留空都一样）；明确说电源时才是电源');
+cases.push('「把它关掉」沿用上一轮的功能而不是整机电源（模型填 power 或留空都一样）；明确说电源时才是电源');
 
 env = setup(single);
 const sceneAction = { deviceName: single.devices[1].deviceName, cmd: 'switch_warm_air', param: 'switch', value: 'on' };

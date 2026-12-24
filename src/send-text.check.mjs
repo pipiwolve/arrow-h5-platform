@@ -47,13 +47,16 @@ function el(id) {
   return elements.get(id);
 }
 
+const docListeners = [];
 const documentStub = {
   getElementById: el,
   createElement(tag) {
     return makeEl(tag);
   },
   body: { dataset: {} },
-  addEventListener() {},
+  addEventListener(type, fn, capture) {
+    if (type === 'pointerdown') docListeners.push({ fn, capture });
+  },
   querySelectorAll: () => [],
   documentElement: { style: { setProperty() {} } },
 };
@@ -116,7 +119,7 @@ const appSrc = readLf('../public/app.js')
   .replace("api('/api/config').then((cfg) => {", 'Promise.resolve({ ready: false, missing: [] }).then((cfg) => {');
 context.createTurnGate = null;
 vm.runInContext(gateSrc, context);
-vm.runInContext(appSrc + '\nglobalThis.__sendText = sendText;\nglobalThis.__startHold = startHold;\nglobalThis.__stopHold = stopHold;\nglobalThis.__finishDictation = finishDictation;\nglobalThis.__onAgentFrame = onAgentFrame;\nglobalThis.__setRoute = (value) => { deviceRoute = value; };\nglobalThis.__session = () => { sessionId = "hs_test"; licPassed = true; };\nglobalThis.__addCards = addCards;\nglobalThis.__cardShowsText = cardShowsText;', context);
+vm.runInContext(appSrc + '\nglobalThis.__sendText = sendText;\nglobalThis.__startHold = startHold;\nglobalThis.__stopHold = stopHold;\nglobalThis.__finishDictation = finishDictation;\nglobalThis.__onAgentFrame = onAgentFrame;\nglobalThis.__setRoute = (value) => { deviceRoute = value; };\nglobalThis.__session = () => { sessionId = "hs_test"; licPassed = true; };\nglobalThis.__addCards = addCards;\nglobalThis.__cardShowsText = cardShowsText;\nglobalThis.__unlockSound = unlockSound;\nglobalThis.__resetSound = () => { soundOn = false; spokenLocal.clear(); };\nglobalThis.__setGreeting = (sayhi, seen, lic) => { sayhiText = sayhi; greetSeen = seen; licPassed = lic; };', context);
 context.__session();
 context.__setRoute('local');
 
@@ -470,7 +473,7 @@ context.__api = async (path, opts) => {
 };
 await context.__sendText('呃，帮我打开马桶大冲。');
 await context.__onAgentFrame({
-  data: '[F]:' + JSON.stringify({ session_id: 'fn-1', content: JSON.stringify({ function_name: 'control_device', parameter_list: [{ feature: 'watering' }, { operation: 'on' }] }) }),
+  data: '[F]:' + JSON.stringify({ session_id: 'fn-1', content: JSON.stringify({ function_name: 'control_device', parameter_list: [{ feature: 'big_flush' }, { operation: 'on' }] }) }),
 });
 assert.equal(el('stream').children.filter((node) => String(node.className).startsWith('card')).length, 1);
 assert.equal(agentLines().some((line) => line.includes('主卫马桶现在是离线的')), false, agentLines().join(' | '));
@@ -540,5 +543,25 @@ assert.ok(sent.includes('[B]'), sent.join(' | '));
 assert.ok(sent.includes('[TTS]:' + repairSay), sent.join(' | '));
 assert.equal(sent.filter((frame) => frame === '[TTS]:' + repairSay).length, 1, sent.join(' | '));
 context.__api = savedChooseApi;
+
+// 声音解锁：页面加载即监听首次 pointerdown，不等授权通过；问候语已经静音播过时，首次解锁用 [TTS] 重播一次。
+assert.ok(docListeners.some((item) => item.fn === context.__unlockSound && item.capture === true), '页面加载时应已绑定 pointerdown 声音解锁');
+el('stream').children.length = 0;
+sent.length = 0;
+context.__resetSound();
+context.__setGreeting('你好，我是箭牌智家助手。', false, true);
+context.__unlockSound();
+assert.equal(sent.some((frame) => frame.startsWith('[TTS]:')), false, sent.join(' | '));
+
+context.__resetSound();
+sent.length = 0;
+const sayhi = '你好，我是箭牌智家助手。可以直接说想打开或关闭的设备，也可以问产品怎么用。';
+context.__setGreeting(sayhi, true, true);
+context.__unlockSound();
+assert.ok(sent.includes('[TTS]:' + sayhi), sent.join(' | '));
+assert.equal(sent.filter((frame) => frame === '[TTS]:' + sayhi).length, 1, sent.join(' | '));
+// 再点一次不重复重播。
+context.__unlockSound();
+assert.equal(sent.filter((frame) => frame === '[TTS]:' + sayhi).length, 1, sent.join(' | '));
 
 console.log('send-text ok');

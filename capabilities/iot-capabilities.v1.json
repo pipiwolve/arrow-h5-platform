@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24",
+  "sourceOfTruth": "arrow-h5-platform/capabilities/iot-capabilities.v1.json",
+  "notes": "主线 A（H5/appsj9ix04c8f57）与主线 B（薄网关/appsk93a6bsmq4u）共用的控制能力单一事实源。H5 生成 config/scenario.json + src/capabilities.generated.mjs；薄网关生成 gateway/src/capabilities.generated.js；控制台 Function 模板候选由 scripts/capabilities/generate.mjs 生成。",
+  "categories": [
+    {
+      "code": "01",
+      "h5Name": "马桶",
+      "gatewayName": "坐便器",
+      "h5Aliases": [
+        "马桶",
+        "坐便器",
+        "智能坐便"
+      ],
+      "gatewayAliases": [
+        "坐便器",
+        "马桶",
+        "便器",
+        "厕所"
+      ]
+    },
+    {
+      "code": "02",
+      "h5Name": "浴霸",
+      "gatewayName": "浴霸",
+      "h5Aliases": [
+        "浴霸",
+        "暖风机"
+      ],
+      "gatewayAliases": [
+        "浴霸",
+        "暖风机",
+        "风暖"
+      ]
+    },
+    {
+      "code": "03",
+      "h5Name": "毛巾架",
+      "gatewayName": "毛巾架",
+      "h5Aliases": [
+        "毛巾架",
+        "电热毛巾架",
+        "毛巾杆",
+        "浴巾架"
+      ],
+      "gatewayAliases": [
+        "毛巾架",
+        "电热毛巾架",
+        "毛巾杆",
+        "浴巾架"
+      ]
+    },
+    {
+      "code": "04",
+      "h5Name": "浴缸",
+      "gatewayName": "浴缸",
+      "h5Aliases": [
+        "浴缸"
+      ],
+      "gatewayAliases": [
+        "浴缸",
+        "浴盆"
+      ]
+    },
+    {
+      "code": "06",
+      "h5Name": "镜柜",
+      "gatewayName": "镜柜",
+      "h5Aliases": [
+        "镜柜",
+        "浴室柜",
+        "浴室镜柜"
+      ],
+      "gatewayAliases": [
+        "镜柜",
+        "镜子",
+        "镜柜灯",
+        "浴室柜",
+        "浴室镜柜"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "big_flush",
+      "legacyFeature": "watering",
+      "label": "大冲",
+      "cardLabel": "大冲",
+      "gatewayLabel": "大冲",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_watering",
+        "param": "switch",
+        "kind": "flush",
+        "values": [
+          "on"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "大冲",
+          "冲水",
+          "冲一下",
+          "watering",
+          "flush",
+          "big_flush"
+        ]
+      },
+      "template": {
+        "synonyms": "大冲/冲水/冲一下/冲个水",
+        "aiExample": {
+          "input": "来个大冲",
+          "params": {
+            "action": "big_flush",
+            "value": "on"
+          }
+        },
+        "bathExample": {
+          "input": "来个大冲",
+          "params": {
+            "action": "big_flush"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶大冲"
+    },
+    {
+      "id": "small_flush",
+      "label": "小冲",
+      "cardLabel": "小冲",
+      "gatewayLabel": "小冲",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_watering_small",
+        "param": "switch",
+        "kind": "flush",
+        "values": [
+          "on"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "小冲",
+          "小便冲",
+          "小便冲水",
+          "冲小",
+          "small_flush",
+          "watering_small"
+        ]
+      },
+      "template": {
+        "synonyms": "小冲/小水/轻冲",
+        "aiExample": {
+          "input": "来个小冲",
+          "params": {
+            "action": "small_flush",
+            "value": "on"
+          }
+        },
+        "bathExample": {
+          "input": "来个小冲",
+          "params": {
+            "action": "small_flush"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶小冲"
+    },
+    {
+      "id": "night_light",
+      "label": "夜灯",
+      "cardLabel": "夜灯",
+      "gatewayLabel": "夜灯",
+      "categoryCodes": [
+        "01",
+        "06"
+      ],
+      "gatewayCategory": null,
+      "iot": {
+        "cmd": "switch_night_light",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "夜灯",
+          "night_light"
+        ]
+      },
+      "template": {
+        "synonyms": "夜灯/只说灯、开灯、关灯也填它",
+        "aiExample": {
+          "input": "打开镜柜夜灯",
+          "params": {
+            "action": "night_light",
+            "value": "on",
+            "categoryCode": "06"
+          }
+        },
+        "bathExample": {
+          "input": "打开夜灯",
+          "params": {
+            "action": "night_light",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "夜灯"
+    },
+    {
+      "id": "auto_lid",
+      "legacyFeature": "auto_closing",
+      "label": "自动翻盖",
+      "cardLabel": "自动翻盖",
+      "gatewayLabel": "自动翻盖",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_auto_closing",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "自动翻盖",
+          "翻盖",
+          "auto_closing",
+          "auto_lid"
+        ]
+      },
+      "template": {
+        "synonyms": "自动翻盖功能",
+        "aiExample": {
+          "input": "把自动翻盖关掉",
+          "params": {
+            "action": "auto_lid",
+            "value": "off",
+            "categoryCode": "01"
+          }
+        },
+        "bathExample": {
+          "input": "把自动翻盖关掉",
+          "params": {
+            "action": "auto_lid",
+            "value": "off"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶自动翻盖"
+    },
+    {
+      "id": "kick_sensor",
+      "legacyFeature": "kicking",
+      "label": "脚触感应",
+      "cardLabel": "脚触感应",
+      "gatewayLabel": "脚触",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_kicking",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "脚触感应",
+          "脚触",
+          "脚感",
+          "kicking",
+          "kick_sensor"
+        ]
+      },
+      "template": {
+        "synonyms": "脚触/脚触感应/脚感",
+        "aiExample": {
+          "input": "脚触感应开一下",
+          "params": {
+            "action": "kick_sensor",
+            "value": "on"
+          }
+        },
+        "bathExample": {
+          "input": "打开脚触感应",
+          "params": {
+            "action": "kick_sensor",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶脚触感应"
+    },
+    {
+      "id": "auto_glaze",
+      "legacyFeature": "auto_oiling_porcelain",
+      "label": "自动润瓷",
+      "cardLabel": "自动润瓷",
+      "gatewayLabel": "润瓷",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_auto_oiling_porcelain",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "自动润瓷",
+          "润瓷",
+          "auto_oiling_porcelain",
+          "auto_glaze"
+        ]
+      },
+      "template": {
+        "synonyms": "自动润瓷/润瓷",
+        "aiExample": {
+          "input": "开启自动润瓷",
+          "params": {
+            "action": "auto_glaze",
+            "value": "on"
+          }
+        },
+        "bathExample": {
+          "input": "开启自动润瓷",
+          "params": {
+            "action": "auto_glaze",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶自动润瓷"
+    },
+    {
+      "id": "power",
+      "legacyFeature": "onoff",
+      "label": "电源",
+      "cardLabel": "电源",
+      "gatewayLabel": "电源",
+      "categoryCodes": [
+        "01",
+        "03",
+        "04",
+        "06"
+      ],
+      "gatewayCategory": null,
+      "iot": {
+        "cmd": "switch_onoff",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "电源",
+          "开关",
+          "onoff",
+          "power"
+        ]
+      },
+      "template": {
+        "synonyms": "电源/整机开关",
+        "aiExample": {
+          "input": "把主卫马桶电源关掉",
+          "params": {
+            "action": "power",
+            "value": "off",
+            "categoryCode": "01",
+            "room": "主卫"
+          }
+        },
+        "bathExample": {
+          "input": "把浴霸电源打开",
+          "params": {
+            "action": "power",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": false
+      },
+      "h5Desc": "开关"
+    },
+    {
+      "id": "water_in",
+      "label": "进水",
+      "cardLabel": "浴缸进水",
+      "gatewayLabel": "进水",
+      "categoryCodes": [
+        "04"
+      ],
+      "gatewayCategory": "浴缸",
+      "iot": {
+        "cmd": "switch_water_in",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "H",
+        "label": "浴缸进水阀开关",
+        "basis": "打开主卫浴缸进水"
+      },
+      "aliases": {
+        "userPhrases": [
+          "进水",
+          "放水",
+          "water_in"
+        ]
+      },
+      "template": {
+        "synonyms": "浴缸进水/放水",
+        "aiExample": {
+          "input": "浴缸放水",
+          "params": {
+            "action": "water_in",
+            "value": "on",
+            "categoryCode": "04"
+          }
+        },
+        "bathExample": {
+          "input": "浴缸放水",
+          "params": {
+            "action": "water_in",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true,
+        "lowerValueHint": null
+      },
+      "h5Desc": "浴缸进水"
+    },
+    {
+      "id": "warm_air",
+      "label": "暖风",
+      "cardLabel": "浴霸暖风",
+      "gatewayLabel": "暖风",
+      "categoryCodes": [
+        "02"
+      ],
+      "gatewayCategory": "浴霸",
+      "iot": {
+        "cmd": "switch_warm_air",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "暖风",
+          "暖风功能",
+          "浴霸暖风",
+          "warm_air",
+          "warmAir"
+        ]
+      },
+      "template": {
+        "synonyms": "暖风开关/只开或关暖风",
+        "aiExample": {
+          "input": "把浴霸暖风打开",
+          "params": {
+            "action": "warm_air",
+            "value": "on",
+            "categoryCode": "02"
+          }
+        },
+        "bathExample": {
+          "input": "把浴霸暖风打开",
+          "params": {
+            "action": "warm_air",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "浴霸暖风"
+    },
+    {
+      "id": "lid_flip",
+      "label": "翻盖",
+      "cardLabel": "翻盖",
+      "gatewayLabel": "翻盖",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_plate",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "翻盖",
+          "翻开",
+          "合盖",
+          "开盖",
+          "lid_flip",
+          "switch_plate"
+        ]
+      },
+      "template": {
+        "synonyms": "翻盖/把马桶盖翻开或合上",
+        "aiExample": {
+          "input": "把马桶盖翻开",
+          "params": {
+            "action": "lid_flip",
+            "value": "on",
+            "categoryCode": "01"
+          }
+        },
+        "bathExample": {
+          "input": "把马桶盖翻开",
+          "params": {
+            "action": "lid_flip",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": false
+      },
+      "h5Desc": "马桶翻盖"
+    },
+    {
+      "id": "ring_flip",
+      "label": "翻圈",
+      "cardLabel": "翻圈",
+      "gatewayLabel": "翻圈",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "switch_race",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "翻圈",
+          "ring_flip",
+          "switch_race"
+        ]
+      },
+      "template": {
+        "synonyms": "翻圈/打开座圈",
+        "aiExample": {
+          "input": "把翻圈打开",
+          "params": {
+            "action": "ring_flip",
+            "value": "on",
+            "categoryCode": "01"
+          }
+        },
+        "bathExample": {
+          "input": "打开翻圈",
+          "params": {
+            "action": "ring_flip",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "马桶翻圈"
+    },
+    {
+      "id": "seat_heat",
+      "label": "座温",
+      "cardLabel": "座温档位",
+      "gatewayLabel": "座温",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "gear_seat_temp",
+        "param": "gear",
+        "kind": "level",
+        "min": 1,
+        "max": 10,
+        "unit": "档"
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "座温档位",
+          "座温",
+          "座圈加热",
+          "座圈温度",
+          "seat_heat",
+          "gear_seat_temp"
+        ]
+      },
+      "template": {
+        "synonyms": "座温档位/座圈温度",
+        "aiExample": {
+          "input": "把座温调到五档",
+          "params": {
+            "action": "seat_heat",
+            "value": "5",
+            "categoryCode": "01"
+          }
+        },
+        "bathExample": {
+          "input": "把座温调到五档",
+          "params": {
+            "action": "seat_heat",
+            "value": "5"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true,
+        "lowerValueHint": 1
+      },
+      "h5Desc": "座温档位"
+    },
+    {
+      "id": "wash_mode",
+      "label": "清洗模式",
+      "cardLabel": "清洗模式",
+      "gatewayLabel": "清洗模式",
+      "categoryCodes": [
+        "01"
+      ],
+      "gatewayCategory": "坐便器",
+      "iot": {
+        "cmd": "mode_cleaning",
+        "param": "mode",
+        "kind": "enum",
+        "valueMap": {
+          "臀洗": "1",
+          "妇洗": "2"
+        },
+        "valueAliases": {
+          "1": "1",
+          "2": "2",
+          "一": "1",
+          "二": "2",
+          "两": "2"
+        },
+        "valueLabels": {
+          "1": "臀洗",
+          "2": "妇洗"
+        }
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "清洗模式",
+          "臀洗",
+          "妇洗",
+          "wash_mode",
+          "mode_cleaning"
+        ]
+      },
+      "template": {
+        "synonyms": "清洗模式/臀洗/妇洗",
+        "aiExample": {
+          "input": "用臀洗模式",
+          "params": {
+            "action": "wash_mode",
+            "value": "1",
+            "categoryCode": "01"
+          }
+        },
+        "bathExample": {
+          "input": "用臀洗模式",
+          "params": {
+            "action": "wash_mode",
+            "value": "1"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "清洗模式"
+    },
+    {
+      "id": "bath_temp",
+      "label": "浴霸温度",
+      "cardLabel": "浴霸温度",
+      "gatewayLabel": "温度",
+      "categoryCodes": [
+        "02"
+      ],
+      "gatewayCategory": "浴霸",
+      "iot": {
+        "cmd": "temp_set",
+        "param": "val",
+        "kind": "level",
+        "min": 25,
+        "max": 46,
+        "unit": "度"
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "浴霸温度",
+          "bath_temp",
+          "temp_set_bath"
+        ]
+      },
+      "template": {
+        "synonyms": "浴霸温度/暖风温度调到N度",
+        "aiExample": {
+          "input": "把浴霸温度调到30度",
+          "params": {
+            "action": "bath_temp",
+            "value": "30",
+            "categoryCode": "02"
+          }
+        },
+        "bathExample": {
+          "input": "把浴霸温度调到30度",
+          "params": {
+            "action": "bath_temp",
+            "value": "30"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true,
+        "lowerValueHint": 25
+      },
+      "h5Desc": "浴霸温度"
+    },
+    {
+      "id": "towel_temp",
+      "label": "毛巾架温度",
+      "cardLabel": "毛巾架温度",
+      "gatewayLabel": "温度",
+      "categoryCodes": [
+        "03"
+      ],
+      "gatewayCategory": "毛巾架",
+      "iot": {
+        "cmd": "temp_set",
+        "param": "val",
+        "kind": "level",
+        "min": 30,
+        "max": 60,
+        "unit": "度"
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "毛巾架温度",
+          "towel_temp",
+          "temp_set_towel"
+        ]
+      },
+      "template": {
+        "synonyms": "毛巾架温度",
+        "aiExample": {
+          "input": "把毛巾架调到50度",
+          "params": {
+            "action": "towel_temp",
+            "value": "50",
+            "categoryCode": "03"
+          }
+        },
+        "bathExample": {
+          "input": "把毛巾架调到50度",
+          "params": {
+            "action": "towel_temp",
+            "value": "50",
+            "device": "毛巾架"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true,
+        "lowerValueHint": 30
+      },
+      "h5Desc": "毛巾架温度"
+    },
+    {
+      "id": "bath_light",
+      "label": "浴霸照明",
+      "cardLabel": "浴霸照明",
+      "gatewayLabel": "照明",
+      "categoryCodes": [
+        "02"
+      ],
+      "gatewayCategory": "浴霸",
+      "iot": {
+        "cmd": "switch_lighting",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "浴霸照明",
+          "浴霸灯",
+          "bath_light",
+          "switch_lighting"
+        ]
+      },
+      "template": {
+        "synonyms": "浴霸照明/浴霸灯",
+        "aiExample": {
+          "input": "打开浴霸照明",
+          "params": {
+            "action": "bath_light",
+            "value": "on",
+            "categoryCode": "02"
+          }
+        },
+        "bathExample": {
+          "input": "打开浴霸照明",
+          "params": {
+            "action": "bath_light",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "浴霸照明"
+    },
+    {
+      "id": "ventilation",
+      "label": "换气",
+      "cardLabel": "浴霸换气",
+      "gatewayLabel": "换气",
+      "categoryCodes": [
+        "02"
+      ],
+      "gatewayCategory": "浴霸",
+      "iot": {
+        "cmd": "switch_change_air",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "浴霸换气",
+          "换气",
+          "排气",
+          "ventilation",
+          "switch_change_air"
+        ]
+      },
+      "template": {
+        "synonyms": "换气/排气",
+        "aiExample": {
+          "input": "打开浴霸换气",
+          "params": {
+            "action": "ventilation",
+            "value": "on",
+            "categoryCode": "02"
+          }
+        },
+        "bathExample": {
+          "input": "打开浴霸换气",
+          "params": {
+            "action": "ventilation",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "浴霸换气"
+    },
+    {
+      "id": "vanity_light",
+      "label": "镜柜照明",
+      "cardLabel": "镜柜照明",
+      "gatewayLabel": "照明",
+      "categoryCodes": [
+        "06"
+      ],
+      "gatewayCategory": "镜柜",
+      "iot": {
+        "cmd": "switch_light",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "镜柜照明",
+          "镜柜灯",
+          "镜柜灯光",
+          "浴室柜照明",
+          "浴室柜灯",
+          "vanity_light",
+          "switch_light"
+        ]
+      },
+      "template": {
+        "synonyms": "镜柜照明/镜柜灯光/浴室柜照明/浴室柜灯",
+        "aiExample": {
+          "input": "打开镜柜照明",
+          "params": {
+            "action": "vanity_light",
+            "value": "on",
+            "categoryCode": "06"
+          }
+        },
+        "bathExample": {
+          "input": "打开镜柜照明",
+          "params": {
+            "action": "vanity_light",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "镜柜照明"
+    },
+    {
+      "id": "defog",
+      "label": "除雾",
+      "cardLabel": "镜柜除雾",
+      "gatewayLabel": "除雾",
+      "categoryCodes": [
+        "06"
+      ],
+      "gatewayCategory": "镜柜",
+      "iot": {
+        "cmd": "switch_defogging",
+        "param": "switch",
+        "kind": "onoff",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      "risk": {
+        "level": "M",
+        "label": "常规开关"
+      },
+      "aliases": {
+        "userPhrases": [
+          "镜柜除雾",
+          "浴室柜除雾",
+          "除雾",
+          "defog",
+          "switch_defogging"
+        ]
+      },
+      "template": {
+        "synonyms": "镜柜除雾/浴室柜除雾",
+        "aiExample": {
+          "input": "打开浴室柜除雾",
+          "params": {
+            "action": "defog",
+            "value": "on",
+            "categoryCode": "06"
+          }
+        },
+        "bathExample": {
+          "input": "打开镜柜除雾",
+          "params": {
+            "action": "defog",
+            "value": "on"
+          }
+        }
+      },
+      "suggest": {
+        "allowed": true
+      },
+      "h5Desc": "镜柜除雾"
+    }
+  ],
+  "policies": {
+    "confirmAtOrAbove": "H",
+    "denyAtOrAbove": "C",
+    "maxTargetsPerCall": 3,
+    "defaultRiskLevel": "M"
+  }
+}

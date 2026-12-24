@@ -57,7 +57,7 @@ export function createDeviceController({ scenario, devices, liveDevices, gate, t
     const action = input.action;
     const text = String(input.userText || '').trim();
     const last = lastFeature.get(input.sessionId);
-    if (!last || !['', 'onoff'].includes(action.feature || '')) return action;
+    if (!last || !['', 'onoff', 'power'].includes(action.feature || '')) return action;
     if (/电源|断电|通电|整机|重启/.test(text) || !BARE_FOLLOW_UP.test(text)) return action;
     return { ...action, feature: last.feature, categoryCode: action.categoryCode || last.categoryCode };
   }

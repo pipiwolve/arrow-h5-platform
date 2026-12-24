@@ -85,7 +85,7 @@ export function actionFromCall(call) {
       action,
       ...(row.homeId !== undefined ? { homeId: row.homeId } : {}),
       categoryCode: String(row.categoryCode || row.category || row.deviceType || ''),
-      feature: String(row.feature || row.function || ''),
+      feature: String(row.feature || row.action || row.function || ''),
       operation: String(row.operation || ''),
       room: String(row.room || ''),
       deviceAlias: String(row.deviceAlias || ''),
