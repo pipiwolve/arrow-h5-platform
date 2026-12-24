@@ -207,15 +207,23 @@ function aiTemplateSpec() {
   ].join('\n');
   const examples = [];
   const paramExamples = [];
+  const keepParams = ['action', 'value'];
   for (const a of actions) {
     const ex = a.template.aiExample;
     examples.push(ex.input);
-    paramExamples.push({ inputExample: ex.input, matchedParameters: Object.entries(ex.params).map(([paramName, paramValue]) => ({ paramName, paramValue })) });
+    paramExamples.push({
+      inputExample: ex.input,
+      matchedParameters: Object.entries(ex.params)
+        .filter(([paramName]) => keepParams.includes(paramName))
+        .map(([paramName, paramValue]) => ({ paramName, paramValue })),
+    });
   }
   for (const [inputExample, params] of [['把它关掉', { value: 'off' }], ['再打开', { value: 'on' }]]) {
     examples.push(inputExample);
     paramExamples.push({ inputExample, matchedParameters: Object.entries(params).map(([paramName, paramValue]) => ({ paramName, paramValue })) });
   }
+  // L1+全示例（1333，2026-12-25 绑定）：categoryCode/room/deviceName/say 由 H5 从用户原话推导，
+  // 模板只保留 action/value 两个参数与全部 21 条示例。
   const fn = {
     name: 'control_device',
     description,
@@ -225,15 +233,11 @@ function aiTemplateSpec() {
     inputs: [
       { paramName: 'action', paramType: 'String', required: false, paramDescription: actionDesc },
       { paramName: 'value', paramType: 'String', required: false, paramDescription: valueDesc },
-      { paramName: 'categoryCode', paramType: 'String', required: false, paramDescription: '用户明确点名的品类编码：01=马桶（坐便器、厕所），02=浴霸，03=毛巾架，04=浴缸，06=镜柜（浴室柜）。没点名就留空，不要根据设备清单猜。' },
-      { paramName: 'room', paramType: 'String', required: false, paramDescription: '只填用户这句话明确说出的房间或位置，例如主卫、客卫。没说就留空。' },
-      { paramName: 'deviceName', paramType: 'String', required: false, paramDescription: '只有用户完整念出设备清单里的设备号时才填，其他情况一律留空。' },
-      { paramName: 'say', paramType: 'String', required: false, paramDescription: '一句不超过 15 字的日常话，说明准备做什么，例如「准备冲水」。不写设备号，不说已经完成。' },
     ],
   };
   return {
-    name: '箭牌AI助手控制19动作20261224c2',
-    description: '箭牌AI助手（appsj9ix04c8f57）专用：control_device 精简版，19 个 IoT 动作（action/value 对齐网关动作名）',
+    name: '箭牌AI助手控制19动作20261225',
+    description: '箭牌AI助手（appsj9ix04c8f57）专用：control_device 精简版，19 个 IoT 动作；只保留 action/value 两个参数，示例 21 条全覆盖（线上绑定 1333「箭牌AI助手控制L1全示例20261225」）',
     functions: [fn],
   };
 }
