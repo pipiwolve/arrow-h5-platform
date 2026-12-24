@@ -1,0 +1,31 @@
+{
+  "note": "建连 config 模板（知识库可用性验证）。kbIds 填客户自己控制台 4 个知识库的 kbId；variables 由端侧按当前家庭/当前马桶填写，会话中可用 [SET]:[VARIABLES] 更新。disableIntents 是验证环境用来关掉平台系统内置联网搜索/内容资源/视觉意图的开关：实测不关时这些系统意图会抢答知识库问题（见手册 9.4），建议保留；它不限制控制台已有的 Function Call 设备控制或话题模板。",
+  "config": {
+    "lang": "zh",
+    "tts_sayhi": "",
+    "disableIntents": [
+      "WEB_SEARCH",
+      "CONTENT",
+      "VISION"
+    ],
+    "variables": {
+      "product_features": "<当前马桶功能介绍：型号 + 功能清单，取自知识库「有哪些功能」那条>",
+      "toilet_status": "<在线或离线，房间>"
+    },
+    "ragCfgs": [
+      {
+        "id": "productKb",
+        "kbIds": [
+          "<箭牌AKB1357知识库kbId>",
+          "<法恩莎FLM0814知识库kbId>",
+          "<安华NiL125知识库kbId>",
+          "<三款对照知识库kbId>"
+        ],
+        "recall": {
+          "topK": 3
+        }
+      }
+    ]
+  },
+  "h5_cfg_param": "把 config 的 JSON 做 URL 编码后放到新 H5 的 cfg= 参数；同时必须带 env=kk&a=<APPID>&ak=<AK>&sk=<SK>&lickey=<LICKEY>&devid=DEVID-ARROW-EXEC-0001&userid=acs_user_DEVID-ARROW-EXEC-0001"
+}
