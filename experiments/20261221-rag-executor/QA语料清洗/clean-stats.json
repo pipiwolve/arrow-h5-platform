@@ -1,0 +1,76 @@
+{
+  "v3": {
+    "version": "v3-20261222",
+    "note": "在 v2 clean/ 最终版基础上按 2026-12-22 修改建议做 H/S/M/W 四项自动修订；srcId 指向 v2 条目 id，v3 为修订标记",
+    "stats": {
+      "srcEntries": 7184,
+      "hyphen": 137,
+      "hyphenSkip": 0,
+      "partSuffix": 372,
+      "multiSrc": 2231,
+      "multiOut": 4586,
+      "multiSeg3plus": 122,
+      "multiSkippedSplit": 191,
+      "multiSkippedNoRoot": 0,
+      "whatLead": 105,
+      "whatLeadSkipAlready": 0,
+      "fenbieOnly": 486,
+      "overflowSplit": 0,
+      "outEntries": 9539,
+      "over470": 0,
+      "metaConflicts": 0,
+      "dupQGroupsAfter": 1220,
+      "dupQEntriesAfter": 2807,
+      "dupQGroupsBefore": 771,
+      "flagCount": {
+        "S": 372,
+        "H": 219,
+        "W": 209,
+        "M": 4586
+      },
+      "byBrand": {
+        "安华": 2519,
+        "法恩莎": 1748,
+        "箭牌": 5272
+      }
+    }
+  },
+  "v31": {
+    "version": "v3.1-20261222",
+    "note": "v3.1：在 v2 clean/ 基础上仅保留 是什么产品/品牌类 H/M/W + 全部 S；撤销非型号类的连字符补根与双问句拆分（v3 小批复测证据）",
+    "stats": {
+      "srcEntries": 7184,
+      "hyphen": 61,
+      "hyphenSkip": 0,
+      "hyphenSkipNonWhat": 76,
+      "partSuffix": 372,
+      "multiSrc": 100,
+      "multiOut": 204,
+      "multiSeg3plus": 4,
+      "multiSkippedSplit": 191,
+      "multiSkippedNoRoot": 0,
+      "multiSkippedNonWhat": 2131,
+      "whatLead": 105,
+      "whatLeadSkipAlready": 0,
+      "fenbieOnly": 486,
+      "overflowSplit": 0,
+      "outEntries": 7288,
+      "over470": 0,
+      "metaConflicts": 0,
+      "dupQGroupsAfter": 901,
+      "dupQEntriesAfter": 2094,
+      "dupQGroupsBefore": 771,
+      "flagCount": {
+        "S": 372,
+        "H": 126,
+        "W": 209,
+        "M": 204
+      },
+      "byBrand": {
+        "安华": 2010,
+        "法恩莎": 1286,
+        "箭牌": 3992
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "RAG 执行器（知识库百科）模块的建连 config 模板。本模块不传 variables（动态变量属于另一个模块）。kbIds 填客户自己控制台 4 个知识库的 kbId；ragCfgs[].id 必须与角色 Prompt 里的 {{sys_rag.productKb()}} 一致；disableIntents 关平台系统内置意图（联网搜索/内容资源/视觉），实测不关会被系统意图抢答（见手册 9.4）。",
+  "config": {
+    "lang": "zh",
+    "tts_sayhi": "",
+    "disableIntents": [
+      "WEB_SEARCH",
+      "CONTENT",
+      "VISION"
+    ],
+    "ragCfgs": [
+      {
+        "id": "productKb",
+        "kbIds": [
+          "<箭牌AKB1357知识库kbId>",
+          "<法恩莎FLM0814知识库kbId>",
+          "<安华NiL125知识库kbId>",
+          "<三款对照知识库kbId>"
+        ],
+        "recall": {
+          "topK": 3
+        }
+      }
+    ]
+  },
+  "role_prompt": "见 05-角色Prompt.txt（角色定义 290 字，只含 RAG 规则 + {{sys_rag.productKb()}}）",
+  "h5_cfg_param": "把 config 的 JSON 做 URL 编码后放到新 H5 的 cfg= 参数；同时必须带 env=kk&a=<APPID>&ak=<AK>&sk=<SK>&lickey=<LICKEY>&devid=DEVID-ARROW-EXEC-0001&userid=acs_user_DEVID-ARROW-EXEC-0001"
+}
