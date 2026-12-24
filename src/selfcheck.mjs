@@ -162,8 +162,8 @@ const namedHeater = narrowDevices({ devices: [], live: { rows: liveNamed }, user
 assert.equal(namedHeater.length, 1);
 assert.equal(namedHeater[0].deviceName, 'ARROW0217833154885800');
 const namedLight = narrowDevices({ devices: [], live: { rows: liveNamed }, userText: '打开主卫的夜灯', cmd: 'switch_night_light' });
-assert.equal(namedLight.length, 1);
-assert.equal(namedLight[0].deviceName, 'ARROW0117866743127370');
+assert.equal(namedLight.length, 2);
+assert.deepEqual(namedLight.map((d) => d.deviceName).sort(), ['ARROW0117866743127370', 'ARROW0617979959783440'].sort());
 assert.equal(narrowDevices({ devices: [], live: { rows: liveNamed }, userText: '打开客卫的暖风', cmd: 'switch_warm_air' }).length, 0);
 const filled = completeItem(
   { deviceName: '', cmd: '', param: '', value: '' },

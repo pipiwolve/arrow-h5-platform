@@ -57,10 +57,11 @@ export function narrowDevices({ devices, live, userText, cmd }) {
       return Array.isArray(known.capability) && known.capability.includes(cmd);
     }).map((row) => row.deviceName) : [],
   );
+  const roomNames = ['主卫', '客卫', ...devices.map((d) => d.room).filter(Boolean)];
   const matched = rows.filter((row) => {
     const known = devices.find((d) => d.deviceName === row.deviceName) || row;
     const located = { room: known.room || '', deviceTagName: row.deviceTagName || known.deviceTagName || '' };
-    if (!inRoom(located, room)) return false;
+    if (!inRoom(located, room, roomNames)) return false;
     if (category && known.categoryCode && known.categoryCode !== category) return false;
     if (cmd && (!Array.isArray(known.capability) || !known.capability.length)) return false;
     if (cmd && capable.size && !known.capability.includes(cmd)) return false;

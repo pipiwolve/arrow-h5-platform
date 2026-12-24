@@ -223,13 +223,15 @@ export function resolveControl(action, userText, commands) {
 
 /**
  * 设备是否属于用户说的位置（主卫/客卫/…）。
- * 显式 room 字段优先；线上 IoT 设备列表不返回 room，退回到平台备注名里找（如「主卫浴霸」「主卫马桶」）。
- * 两处都没有位置信息时不算匹配——用户明确说了位置，不能悄悄忽略这个约束。
+ * 备注名（deviceTagName）就是平台拉下来的设备名：名字里写了这个位置 → 属于；写了别的位置 → 不属于；
+ * 名字里没有位置信息（如「XL智能镜柜」）→ 不因位置排除。显式 room 字段（演示夹具）存在时以它为准。
  */
-export function inRoom(row, room) {
+export function inRoom(row, room, otherRooms = []) {
   if (!room) return true;
   if (row?.room) return row.room === room;
-  return String(row?.deviceTagName || '').includes(room);
+  const tag = String(row?.deviceTagName || '');
+  if (tag.includes(room)) return true;
+  return !otherRooms.some((name) => name && name !== room && tag.includes(name));
 }
 
 export function controlCandidates(action, rows, userText) {
@@ -238,8 +240,10 @@ export function controlCandidates(action, rows, userText) {
   // A model may copy a location from the roster. Only user-mentioned locations
   // may narrow candidates; otherwise a multi-device request must stay a choice.
   const proposedRoom = String(action.room || '').trim();
-  const room = ['主卫', '客卫', ...rows.map((row) => row.room).filter(Boolean)].find((name) => text.includes(name))
+  const roomNames = [...new Set(['主卫', '客卫', ...rows.map((row) => row.room).filter(Boolean)])];
+  const room = roomNames.find((name) => text.includes(name))
     || (proposedRoom && text.includes(proposedRoom) ? proposedRoom : '');
+  const otherRooms = proposedRoom && proposedRoom !== room ? [...new Set([...roomNames, proposedRoom])] : roomNames;
   const proposedAlias = String(action.deviceAlias || '').trim();
   const alias = proposedAlias && text.includes(proposedAlias) ? proposedAlias : '';
   const named = rows.find((row) => text.includes(row.deviceName)
@@ -248,7 +252,7 @@ export function controlCandidates(action, rows, userText) {
     if (!CATEGORIES[row.categoryCode]) return false;
     if (action.categoryCode && row.categoryCode !== action.categoryCode) return false;
     if (!row.capability.includes(target.cmd)) return false;
-    if (!inRoom(row, room)) return false;
+    if (!inRoom(row, room, otherRooms)) return false;
     if (alias && ![row.deviceName, row.deviceTagName, row.room].some((name) => name && name.includes(alias))) return false;
     if (named && row.deviceName !== named.deviceName) return false;
     return true;
