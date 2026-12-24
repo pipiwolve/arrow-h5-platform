@@ -1,13 +1,29 @@
 // 标签消息（[E]:[TAG_MSG] / XCUSTOM）的业务侧解析、兜底与卡片生成。
 //
-// 角色 Prompt 只负责表达“这是建议/这是报修”；能不能弹卡、弹什么卡由这里按白名单、
-// 标签字段一致性和用户原话决定。这样提示词可以保持简短通用，边界与防误触落在代码里。
+// 角色 Prompt 只负责表达“这是建议/这是报修”；能不能弹卡、弹什么卡由这里按
+// H5 指令表（config/scenario.json 的 commands）+ 标签字段一致性 + 用户原话决定。
+// 这样提示词可以保持简短通用，白名单自动跟随控制模板/H5 后端支持的全部功能，不硬编码某几个指令。
 
-// suggestControl 只开放三个可以安全关闭的功能。标签里的 cmd 与 control_device 的 feature 对照。
-export const SUGGEST_FEATURES = {
-  auto_lid: { feature: 'auto_closing', functionName: '自动翻盖', pattern: /翻盖/ },
-  kick_sensor: { feature: 'kicking', functionName: '脚触感应', pattern: /脚触|脚感/ },
-  night_light: { feature: 'night_light', functionName: '夜灯', pattern: /夜灯/ },
+import { featureAliases, featureName } from './device-catalog.mjs';
+
+// 旧版标签动作名（薄网关 action / 首版标签用词）→ control_device 语义 feature 的兼容映射。
+const LEGACY_FEATURE_ALIASES = {
+  auto_lid: 'auto_closing',
+  kick_sensor: 'kicking',
+  auto_glaze: 'auto_oiling_porcelain',
+  power: 'onoff',
+  big_flush: 'watering',
+};
+// 卡片展示名与确认话术（纯 UI 文案；是否允许建议以 scenario.commands 为准）。
+const FEATURE_LABELS = {
+  warm_air: '浴霸暖风',
+  watering: '大冲',
+  night_light: '夜灯',
+  auto_closing: '自动翻盖',
+  kicking: '脚触感应',
+  auto_oiling_porcelain: '自动润瓷',
+  onoff: '电源',
+  water_in: '浴缸进水',
 };
 
 const TAG_PREFIX = /^\[E\]:\[TAG_MSG\]:?/;
@@ -19,10 +35,35 @@ const KNOWLEDGE_TOKEN = /[A-Za-z]+\d+/; // AKB1357、FLM0814、E8 等型号或�
 const KNOWLEDGE_CUE = /故障代码|错误代码|说明书|是什么意思|什么意思|代表什么|什么含义|什么原因|是什么故障|先查|哪里|多少/;
 const MALFUNCTION_CUE = /坏了|坏掉|失灵|失效|不好用|不能用|无法使用|没反应|没有反应|没任何反应|不工作|不出水|不冲水|冲不了水|不加热|不热|漏水|报修|维修|故障|出问题|不正常/;
 const CLAIMED_DONE = /已为您|已帮您|已经关闭|已经打开|已关闭|已打开|已执行|已成功/;
-// 这三个功能之外的对象（自动冲水、座温、暖风、除臭等）不在控制建议白名单里；模型硬套 auto_lid 时在这里拦下。
+// 不属于已支持可控功能的抱怨对象：无法靠关闭/执行某个已支持功能解决，不弹建议卡。
 // 注意不能只写“离座”：模型会用“离座感应太灵敏”描述自动翻盖，真正表外的是“离座冲水/离座智感冲水”。
-const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|座温|座圈加热|暖风|风温|水温|除臭|泡沫|冲水声|噪音/;
-const SUGGEST_MENTION = /翻盖|脚触|脚感|用脚|脚扫|夜灯/;
+const UNSUPPORTED_TARGET = /自动冲水|离座冲水|离座智感|座温|座圈加热|除臭|泡沫|亮度|水温|风温|风速|定时/;
+
+export function canonicalFeature(raw) {
+  const name = featureName(String(raw || '').trim());
+  return LEGACY_FEATURE_ALIASES[name] || name;
+}
+
+/**
+ * 允许建议的功能表：直接由 config/scenario.json 的 commands 生成（feature → { cmd, desc, values, appliesTo }）。
+ * 即白名单 = Function 模板 / H5 后端当前支持的全部可控功能；新增功能只需改指令表，无需改标签白名单。
+ */
+export function suggestCommands(scenario) {
+  const map = new Map();
+  for (const spec of scenario?.commands || []) {
+    const feature = canonicalFeature(spec.feature || String(spec.cmd || '').replace(/^switch_/, ''));
+    const values = (spec.params?.switch || []).map((v) => String(v).toLowerCase());
+    if (!feature || !values.length) continue;
+    map.set(feature, {
+      feature,
+      cmd: spec.cmd || `switch_${feature}`,
+      desc: spec.desc || FEATURE_LABELS[feature] || feature,
+      values,
+      appliesTo: spec.appliesTo || [],
+    });
+  }
+  return map;
+}
 
 function takeJsonObject(src, start) {
   let depth = 0;
@@ -58,20 +99,22 @@ export function normalizeTag(obj) {
   if (type === 'suggest_control') type = 'suggestControl';
   const message = String(root.message ?? root.say ?? '').trim();
   if (type === 'suggestControl') {
-    const cmd = String(rawControl?.cmd ?? rawControl?.action ?? '').trim();
-    const value = String(rawControl?.value ?? 'off').trim().toLowerCase();
+    const rawCmd = String(rawControl?.cmd ?? rawControl?.action ?? '').trim();
+    const cmd = canonicalFeature(rawCmd);
+    const value = String(rawControl?.value ?? rawControl?.operation ?? 'off').trim().toLowerCase();
     return {
       type,
       message,
       reason: String(root.reason ?? rawControl?.reason ?? '').trim(),
       control: {
         cmd,
+        rawCmd,
         value,
         categoryCode: String(rawControl?.categoryCode || ''),
         device: String(rawControl?.device || ''),
         functionName: String(rawControl?.functionName || ''),
         successMsg: String(rawControl?.successMsg || ''),
-        feature: SUGGEST_FEATURES[cmd]?.feature || '',
+        feature: cmd,
       },
     };
   }
@@ -117,32 +160,51 @@ export function parseTagText(text) {
   return { tag, clean: stripTagJson(src) };
 }
 
-/** suggestControl 兜底：cmd 白名单 + value=off + 与功能名/回答一致 + 不是方法问句 + 结尾确实在询问。 */
-export function decideSuggest(tag, { userText = '', answerText = '' } = {}) {
+/**
+ * suggestControl 兜底（面向通用 C 端，不限定三个功能）：
+ * - 功能必须在 H5 指令表支持范围内（scenario.commands），取值必须是该功能允许的开关值（冲水只有 on）；
+ * - 回答正文要提到该功能（用 device-catalog 的功能别名/描述校验，避免张冠李戴）；
+ * - 不是含义含糊的多选建议、不是表外对象的抱怨、不是方法问句、结尾确实在询问、没有声称已完成。
+ */
+export function decideSuggest(tag, { userText = '', answerText = '', scenario } = {}) {
   if (!tag || tag.type !== 'suggestControl') return { accept: false, reason: 'not-suggest' };
-  const spec = SUGGEST_FEATURES[tag.control?.cmd];
+  const commands = suggestCommands(scenario);
+  const feature = canonicalFeature(tag.control?.cmd);
+  const spec = commands.get(feature);
   if (!spec) return { accept: false, reason: 'cmd-not-allowed' };
-  if (tag.control.value !== 'off') return { accept: false, reason: 'value-not-off' };
+  const value = String(tag.control?.value || '').trim().toLowerCase();
+  if (!spec.values.includes(value)) return { accept: false, reason: 'value-not-allowed' };
   const msg = String(tag.message || '');
   const answer = String(answerText || '');
   const body = msg || answer;
-  if (!body || !spec.pattern.test(body)) return { accept: false, reason: 'function-mismatch' };
+  if (!body) return { accept: false, reason: 'empty-message' };
+  const label = FEATURE_LABELS[feature] || spec.desc || feature;
+  const aliases = [...featureAliases(feature), spec.desc, label].filter(Boolean);
+  if (!aliases.some((a) => body.includes(a))) return { accept: false, reason: 'function-mismatch' };
   if (/或者|或是|还是/.test(body)) return { accept: false, reason: 'ambiguous' };
   if (UNSUPPORTED_TARGET.test(body)) return { accept: false, reason: 'unsupported-target' };
-  if (UNSUPPORTED_TARGET.test(String(userText || '')) && !SUGGEST_MENTION.test(String(userText || ''))) {
-    return { accept: false, reason: 'unsupported-target' };
-  }
-  if (METHOD.test(String(userText || ''))) return { accept: false, reason: 'method-question' };
+  if (UNSUPPORTED_TARGET.test(String(userText || ''))) return { accept: false, reason: 'unsupported-target' };
+  // 用户原话里已经明确提到另一个受控功能时，标签不能张冠李戴到别的功能上（例如说暖风却给自动翻盖）。
+  const asked = String(userText || '');
+  const mentioned = [...commands.values()].filter((c) => {
+    const keys = [...featureAliases(c.feature), FEATURE_LABELS[c.feature]].filter(Boolean);
+    return keys.some((k) => asked.includes(k));
+  }).map((c) => c.feature);
+  if (mentioned.length && !mentioned.includes(feature)) return { accept: false, reason: 'feature-user-mismatch' };
+  if (METHOD.test(asked)) return { accept: false, reason: 'method-question' };
   const hasAsk = ASK.test(msg) || ASK.test(answer);
   if (!hasAsk) return { accept: false, reason: 'no-question' };
   if (CLAIMED_DONE.test(msg)) return { accept: false, reason: 'claimed-done' };
   const question = ASK.test(msg) ? msg : answer;
+  const confirmText = feature === 'watering' ? '大冲一下' : `把${label}${value === 'on' ? '打开' : '关掉'}`;
   return {
     accept: true,
-    cmd: tag.control.cmd,
-    feature: spec.feature,
-    functionName: spec.functionName,
-    confirmText: `把${spec.functionName}关掉`,
+    cmd: feature,
+    feature,
+    value,
+    operation: value,
+    functionName: label,
+    confirmText,
     question,
     reason: tag.reason || '',
     successMsg: tag.control.successMsg || '',
@@ -183,14 +245,19 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
   const tag = parseTag(rawTag);
   if (!tag) return { cards: [], audit: { type: '', decision: 'IGNORED', reason: 'invalid-tag' } };
   if (tag.type === 'suggestControl') {
-    const verdict = decideSuggest(tag, { userText, answerText });
+    const verdict = decideSuggest(tag, { userText, answerText, scenario });
     if (!verdict.accept) return { cards: [], audit: { type: tag.type, decision: 'IGNORED', reason: verdict.reason, cmd: tag.control?.cmd || '', tag } };
+    const title = verdict.feature === 'watering'
+      ? '要不要帮你冲一下？'
+      : (verdict.value === 'on' ? '要不要帮你打开？' : '要不要帮你关掉？');
     const card = {
       event: 'demo.suggest',
       data: {
-        title: '要不要帮你关掉？',
+        title,
         cmd: verdict.cmd,
         feature: verdict.feature,
+        value: verdict.value,
+        operation: verdict.operation,
         functionName: verdict.functionName,
         confirmText: verdict.confirmText,
         message: verdict.question,
@@ -198,7 +265,7 @@ export function cardsFromTag(rawTag, { scenario, userText = '', answerText = '' 
         successMsg: verdict.successMsg,
       },
     };
-    return { cards: [card], audit: { type: tag.type, decision: 'ALLOW', cmd: verdict.cmd, feature: verdict.feature, tag } };
+    return { cards: [card], audit: { type: tag.type, decision: 'ALLOW', cmd: verdict.cmd, feature: verdict.feature, value: verdict.value, tag } };
   }
   if (tag.type === 'deviceRepair') {
     const verdict = decideRepair(tag, { userText });

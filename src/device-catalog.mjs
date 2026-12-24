@@ -11,7 +11,7 @@ const FEATURES = {
   night_light: ['夜灯', '灯光', '照明', 'night_light', 'light'],
   watering: ['大冲', '冲水', 'watering', 'flush'],
   auto_closing: ['自动翻盖', '翻盖', 'auto_closing'],
-  kicking: ['脚触感应', '脚触', 'kicking'],
+  kicking: ['脚触感应', '脚触', '脚感', 'kicking'],
   auto_oiling_porcelain: ['自动润瓷', '润瓷', 'auto_oiling_porcelain'],
   water_in: ['进水', '放水', 'water_in'],
   onoff: ['电源', '开关', 'onoff', 'power'],
@@ -26,6 +26,11 @@ export function categoryCode(value) {
 export function featureName(value) {
   const text = String(value || '').trim();
   return Object.entries(FEATURES).find(([, aliases]) => aliases.includes(text))?.[0] || text;
+}
+
+/** 功能别名（用于标签消息的语义一致性校验）；未知功能返回空数组。 */
+export function featureAliases(value) {
+  return FEATURES[featureName(value)] || [];
 }
 
 export function operationValue(value) {
