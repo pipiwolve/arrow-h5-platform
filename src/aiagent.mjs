@@ -48,6 +48,18 @@ export function agentConfig(scenario, { variables, overrides } = {}) {
     }
     if (Object.keys(clean).length) cfg.variables = clean;
   }
+  // RAG 执行器：角色 Prompt 的 {{sys_rag.productKb()}} 需要建连时带 ragCfgs，
+  // id 必须与占位符里的函数名一致（productKb）；控制台没有 ragCfgs 入口，由建连方传。
+  const rag = scenario?.rag;
+  const kbIds = Array.isArray(rag?.kbIds) ? rag.kbIds.map((id) => String(id).trim()).filter(Boolean) : [];
+  if (kbIds.length) {
+    const topK = Number(rag.topK);
+    cfg.ragCfgs = [{
+      id: rag.id || 'productKb',
+      kbIds: [...new Set(kbIds)],
+      recall: { topK: Number.isFinite(topK) && topK > 0 ? Math.floor(topK) : 3 },
+    }];
+  }
   // 上线前验证新模板、新人设用：按官方「实例级覆盖」在建连时下发，不改控制台里的应用绑定。
   // 两项都留空时，完全使用控制台里的应用配置。
   if (overrides?.functionTemplateId) cfg.functionTemplateId = Number(overrides.functionTemplateId);

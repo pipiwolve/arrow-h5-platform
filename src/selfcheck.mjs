@@ -196,6 +196,13 @@ assert.equal(cfg.hotwords.split(',').includes('小冲'), true);
 assert.equal(cfg.hotwords.includes('，'), false);
 assert.equal(cfg.asr, undefined);
 assert.equal(role.includes('你是箭牌'), false);
+// RAG 执行器：默认带 productKb / 4 个知识库 / topK=3；kbIds 为空时不传 ragCfgs
+assert.equal(Array.isArray(cfg.ragCfgs), true);
+assert.equal(cfg.ragCfgs.length, 1);
+assert.equal(cfg.ragCfgs[0].id, 'productKb');
+assert.deepEqual(cfg.ragCfgs[0].kbIds, ['kbsj9qdy2ks855c', 'kbsjskp328x52t1', 'kbsjskp8ssw3nsm', 'kbsjskpekffyrjs']);
+assert.deepEqual(cfg.ragCfgs[0].recall, { topK: 3 });
+assert.equal(agentConfig({ ...SCENARIO, rag: { id: 'productKb', kbIds: [], topK: 3 } }).ragCfgs, undefined);
 
 const f = '[F]:' + JSON.stringify({
   session_id: '1754555833139',

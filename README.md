@@ -81,6 +81,19 @@ public/                 通话、设备、审计三个视图
 
 平台 HTTP 200 且 body 为「设备离线」时，审计记 FAILED。设备没有执行。
 
+## RAG 执行器（知识库问答）
+
+角色 Prompt 里写 `{{sys_rag.productKb()}}` 时，建连 `config` 必须带 `ragCfgs`（控制台没有这个入口）：
+
+```json
+"ragCfgs": [{ "id": "productKb", "kbIds": ["<箭牌库>", "<法恩莎库>", "<安华库>", "<三款对照库>"], "recall": { "topK": 3 } }]
+```
+
+- `agentConfig()` 已自动下发：默认值在 `config/scenario.json` 的 `rag` 段（`id=productKb`、4 个知识库、`topK=3`）。
+- 覆盖：`.env` 或进程环境变量 `RAG_KB_IDS`（逗号分隔 kbId；填 `none` 关闭，不传 `ragCfgs`）、`RAG_TOPK`（默认 3）、`RAG_CFG_ID`（默认 `productKb`，必须与占位符函数名一致）。
+- 不传 `ragCfgs` 时，知识题会退化成「说明书未记载」；需要控制台角色 Prompt 含 `{{sys_rag.productKb()}}` 才生效（此时不需要把知识库意图模板 `ragIntentTemplateId` 绑到应用上，可解绑）。
+- 建连同时自动带 `disableIntents: ["WEB_SEARCH","CONTENT","VISION"]`，避免联网搜索抢答。
+
 ## 跑起来
 
 ```bash
@@ -100,7 +113,8 @@ IoT 默认 `real`，打箭牌 UAT `https://api-uatiot.arrowgroup.com.cn`，凭�
 
 - 真实 BRTC 房间的端到端联调。四件套到位后才能验进房和 LIC PASS。
 - 控制台意图。云端模式要在「大模型实时互动」里建好三个 Function 并绑到这个 AppID，否则模型只能靠回答末尾的 iot 代码块；本地模式不依赖。
-- 产品百科走控制台知识库意图模板。本地不挂知识文件。开场 5 条示例写在页面里，刷新即可看到，不等配置接口。最后一条是知识库问答「AKB1357 有哪些功能」。回答仍由控制台知识库给出。
+- 产品知识问答走 RAG 执行器：角色 Prompt 含 `{{sys_rag.productKb()}}`，建连由 `agentConfig()` 自动带 `ragCfgs`（见「RAG 执行器」一节）；不再依赖控制台知识库意图模板（应用侧 `ragIntentTemplateId` 可解绑）。开场 5 条示例写在页面里，刷新即可看到，不等配置接口。
+- 标签消息 `[E]:[TAG_MSG]`：控制台角色可能输出 `{"XCUSTOM":…}`（如 `suggestControl` / `deviceRepair`），当前 H5 尚未解析，`[A]` 会把 JSON 原样显示；接入与端侧兜底见分支 `feat/pending-intent-tag`。
 - 句子里出现「报修」或「维修」，且不是在问进度时，页面画出新建报修卡片，指向 `arrowhome://repair/create`。句子里出现「进度」「到哪」「派工」或「受理」时，画出进度卡片，指向 `arrowhome://repair/list`。两句都不送进房间，也不创建工单。
 - 本地模式下，打开、关闭、冲水、进水、夜灯这类设备指令走 `POST /api/intent`，由本机按原话补齐指令并选择设备。对上多台时出选择卡，高风险出确认卡，唯一一台且可放行时直接下发。房间随后交来的同一次 `control_device` 在 60 秒内回一个不播报的函数结果，避免模型反复追问设备。
 - 产品问答和闲聊以 `[T]` 送进房间。新的一句先把用户原话画进对话，再发 `[B]` 停掉上一句的 TTS，并向编排层领取新的回合代号。上一句还在领代号或等房间回复时，只保留最后一句继续处理；已经画出的设备选择卡留在页面上。上一句还没回来的字幕和播报按代号丢弃。20 秒内没有最终回复时，这一句的等待自行结束。同名设备在选择卡上按 1、2 区分。

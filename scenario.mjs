@@ -15,6 +15,18 @@ for (const k of ['id', 'brand', 'iot', 'agent', 'policy', 'commands', 'repair'])
 
 const ENV = loadEnv(ROOT);
 if (ENV.IOT_HOME_ID) SCENARIO.iot.homeId = Number(ENV.IOT_HOME_ID);
+// RAG 执行器（{{sys_rag.productKb()}}）建连参数：默认取 config/scenario.json 的 rag 段。
+// RAG_KB_IDS 逗号分隔；none/off 表示关闭（不传 ragCfgs）；RAG_TOPK 默认 3；RAG_CFG_ID 默认 productKb。
+const rag = SCENARIO.rag || (SCENARIO.rag = { id: 'productKb', kbIds: [], topK: 3 });
+if (ENV.RAG_CFG_ID) rag.id = String(ENV.RAG_CFG_ID).trim();
+if (ENV.RAG_TOPK !== undefined && ENV.RAG_TOPK !== '') {
+  const n = Number(ENV.RAG_TOPK);
+  if (Number.isFinite(n) && n > 0) rag.topK = Math.floor(n);
+}
+if (ENV.RAG_KB_IDS !== undefined) {
+  const raw = String(ENV.RAG_KB_IDS).trim();
+  rag.kbIds = /^(none|off|0|false)$/i.test(raw) ? [] : raw.split(',').map((s) => s.trim()).filter(Boolean);
+}
 const fixtureFile = ENV.IOT_FIXTURE_FILE
   ? path.resolve(ROOT, ENV.IOT_FIXTURE_FILE)
   : path.join(ROOT, 'config', 'devices.sample.json');

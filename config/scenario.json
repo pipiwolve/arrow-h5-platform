@@ -15,6 +15,16 @@
     "system": "",
     "sayhi": "你好，我是箭牌智家助手。可以直接说想打开或关闭的设备，也可以问产品怎么用。"
   },
+  "rag": {
+    "id": "productKb",
+    "kbIds": [
+      "kbsj9qdy2ks855c",
+      "kbsjskp328x52t1",
+      "kbsjskp8ssw3nsm",
+      "kbsjskpekffyrjs"
+    ],
+    "topK": 3
+  },
   "starters": [
     "打开马桶冲水",
     "打开浴霸暖风",
