@@ -136,14 +136,15 @@ const deviceController = createDeviceController({
   singleMode: ENV.DEVICE_SINGLE === 'card' ? 'card' : 'auto',
 });
 
-// 同一轮里标签可能以两种形式各来一次：单独的 [E]:[TAG_MSG] 帧 + [A] 正文里内嵌的同一段 JSON。
-// 按会话 + 标签内容在 15 秒内去重，只弹一张卡、只记一条审计。
+// 同一轮里标签可能以两种形式各来一次：单独的 [E]:[TAG_MSG] 帧 + [A] 正文里内嵌的同一段 JSON，
+// 两处的 message 可能有空白/标点差异，所以按 会话 + 类型 + cmd 在 6 秒内去重（一轮只会有一张建议/报修卡）。
+const TAG_DEDUPE_MS = 6_000;
 const recentTags = new Map();
 function tagKey(sessionId, tag) {
-  return `${sessionId}:${tag.type}:${tag.control?.cmd || ''}:${tag.message || ''}`;
+  return `${sessionId}:${tag.type}:${tag.control?.cmd || ''}`;
 }
 function pruneRecentTags(now = Date.now()) {
-  for (const [key, at] of recentTags) if (now - at > 15_000) recentTags.delete(key);
+  for (const [key, at] of recentTags) if (now - at > TAG_DEDUPE_MS) recentTags.delete(key);
   if (recentTags.size > 200) recentTags.delete(recentTags.keys().next().value);
 }
 async function settleTag({ sessionId, raw, userText, answerText, source }) {

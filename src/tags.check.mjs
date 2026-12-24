@@ -157,7 +157,9 @@ try {
   assert.equal(t1.body.accepted, true);
   assert.equal(t1.body.cards[0].event, 'demo.suggest');
   assert.equal(t1.body.cards[0].data.confirmText, '把自动翻盖关掉');
-  const t1dup = await post('/api/tag', { sessionId: 's-suggest', frame: `[E]:[TAG_MSG]:${suggestRaw}`, userText: '马桶总是自动翻盖怎么办' });
+  // 同一轮 [TAG_MSG] 与 [A] 内嵌标签的 message 可能存在空白差异，应按 会话+类型+cmd 去重
+  const suggestVariant = suggestRaw.replace('太灵敏了，要不要', '太灵敏了， 要不要');
+  const t1dup = await post('/api/tag', { sessionId: 's-suggest', frame: `[E]:[TAG_MSG]:${suggestVariant}`, userText: '马桶总是自动翻盖怎么办' });
   assert.equal(t1dup.body.duplicate, true);
   assert.equal(t1dup.body.cards.length, 0);
 
