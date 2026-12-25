@@ -1,0 +1,67 @@
+[
+ {
+  "id": "G01",
+  "group": "1036-phrasing",
+  "say": "1036介绍一下"
+ },
+ {
+  "id": "G02",
+  "group": "1036-phrasing",
+  "say": "介绍一下1036产品"
+ },
+ {
+  "id": "G03",
+  "group": "1036-phrasing",
+  "say": "1036是啥产品"
+ },
+ {
+  "id": "G04",
+  "group": "1036-phrasing",
+  "say": "1036是啥产品"
+ },
+ {
+  "id": "G05",
+  "group": "1036-phrasing",
+  "say": "1036是什么"
+ },
+ {
+  "id": "G06",
+  "group": "1036-phrasing",
+  "say": "AB1036-C是什么产品"
+ },
+ {
+  "id": "G07",
+  "group": "1036-phrasing",
+  "say": "AB1036-C介绍一下"
+ },
+ {
+  "id": "G13",
+  "group": "1036-phrasing",
+  "say": "1036有啥功能"
+ },
+ {
+  "id": "G14",
+  "group": "1036-phrasing",
+  "say": "1036怎么样"
+ },
+ {
+  "id": "G15",
+  "group": "1036-phrasing",
+  "say": "AB1036C是什么"
+ },
+ {
+  "id": "G28",
+  "group": "other-models",
+  "say": "1325介绍一下"
+ },
+ {
+  "id": "G29",
+  "group": "kb-general",
+  "say": "箭牌智能马桶怎么保养"
+ },
+ {
+  "id": "G30",
+  "group": "kb-general",
+  "say": "智能马桶怎么清洁"
+ }
+]

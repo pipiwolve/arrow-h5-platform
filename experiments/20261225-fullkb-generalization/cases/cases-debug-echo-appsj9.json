@@ -1,0 +1,7 @@
+{"cases":[
+ {"id":"D01","group":"debug","ask":"1036介绍一下"},
+ {"id":"D02","group":"debug","ask":"1036是什么"},
+ {"id":"D03","group":"debug","ask":"1036有啥功能"},
+ {"id":"D04","group":"debug","ask":"1325介绍一下"},
+ {"id":"D05","group":"debug","ask":"介绍一下1036产品"}
+]}

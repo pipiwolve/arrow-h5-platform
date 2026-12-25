@@ -1,0 +1,2554 @@
+[
+ {
+  "id": "V4-0068",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1036-C 是什么时候上市的？",
+  "a": "箭牌AB1036-C于2025年3月31日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0069",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1036-SC 是什么时候上市的？",
+  "a": "箭牌AB1036-SC于2025年3月31日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0070",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AF6033-S 是什么时候上市的？",
+  "a": "箭牌AF6033-S于2025年4月7日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0071",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AFK7106-U2 是什么时候上市的？",
+  "a": "箭牌AFK7106-U2于2025年5月15日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0072",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1101-U 是什么时候上市的？",
+  "a": "箭牌AKB1101-U（智能坐便器）于2025年3月31日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0073",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1197-U5 是什么时候上市的？",
+  "a": "箭牌AKB1197-U5智能座便器于2025年4月7日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0074",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKX1003-A 是什么时候上市的？",
+  "a": "箭牌AKX1003-A智能座便器于2025年5月25日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0075",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AX1233-S 是什么时候上市的？",
+  "a": "箭牌AX1233-S于2025年5月25日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0076",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AX1236 是什么时候上市的？",
+  "a": "箭牌AX1236于2025年5月25日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0077",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1317-P 是什么时候上市的？",
+  "a": "箭牌AKB1317-P于2025年5月20日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0078",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1326 是什么时候上市的？",
+  "a": "箭牌AKB1326（P20）于2025年3月28日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0079",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AFK7111-S 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0080",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AF6023-S 是什么时候上市的？",
+  "a": "箭牌AF6023-S（轻智能坐便器）于2026年1月7日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0081",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AF6030-S 是什么时候上市的？",
+  "a": "箭牌AF6030-S（轻智能座便器）于2025年7月14日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0082",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AF6030 是什么时候上市的？",
+  "a": "箭牌AF6030（轻智能座便器）于2025年7月14日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0083",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AFK7132-P 是什么时候上市的？",
+  "a": "箭牌AFK7132-P于2026年8月13日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0084",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AF6025-A 是什么时候上市的？",
+  "a": "箭牌AF6025-A于2026年8月19日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0085",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1052-PH 是什么时候上市的？",
+  "a": "箭牌AKB1052-PH（智能座便器）于2025年8月2日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0086",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1052-SH 是什么时候上市的？",
+  "a": "箭牌AKB1052-SH于2025年8月2日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0087",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AFK7131-S 是什么时候上市的？",
+  "a": "说明书未记载该型号上市时间。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0088",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1131-S 是什么时候上市的？",
+  "a": "箭牌AKB1131-S（A10）于2026年8月13日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0089",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1051-UH 是什么时候上市的？",
+  "a": "箭牌AKB1051-UH（H1）于2026年4月11日上市。  {\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"箭牌AKB1051-UH（H1）于2026年4月11日上市。\"}}",
+  "reason": ""
+ },
+ {
+  "id": "V4-0090",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1325-P 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0091",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1122-S 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0092",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1122 是什么时候上市的？",
+  "a": "箭牌AKB1122（A20，智能坐便器）于2026年3月21日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0093",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1335-P 是什么时候上市的？",
+  "a": "箭牌AKB1335-P（D30，智能坐便器）于2026年4月2日上市推介。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0094",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1132-P 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0095",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1318-P 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0096",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1357 是什么时候上市的？",
+  "a": "箭牌AKB1357（P70）于2026年8月25日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0097",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AB1032-S 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0098",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AKB1315-PY 是什么时候上市的？",
+  "a": "AKB1315-PY 建议于 2025 年下半年供零售与下沉渠道销售。待新品 AKB1325-P 上市销售爬坡稳定后，AKB1315-PY 专供下沉渠道销售。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0099",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1106-SY 是什么时候上市的？",
+  "a": "箭牌AKB1106-SY于2025年8月16日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0100",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1106-Y 是什么时候上市的？",
+  "a": "箭牌AKB1106-Y于2025年8月16日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0101",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AKB1332-P 是什么时候上市的？",
+  "a": "箭牌AKB1332-P于2025年11月4日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0102",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1030-S 是什么时候上市的？",
+  "a": "箭牌AB1030-S（轻智能座便器）于2025年7月12日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0103",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1030-U 是什么时候上市的？",
+  "a": "箭牌AB1030-U于2025年7月12日上市。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0104",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1035-AY 是什么时候上市的？",
+  "a": "箭牌AB1035-AY（轻智能座便器）于2025年7月11日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0105",
+  "group": "pitch-date",
+  "pass": true,
+  "ask": "AB1035-PY 是什么时候上市的？",
+  "a": "箭牌AB1035-PY（轻智能座便器）于2025年7月11日上市推介。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0106",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AB1037-S 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0107",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AB1038 是什么时候上市的？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0108",
+  "group": "pitch-date",
+  "pass": false,
+  "ask": "AB1039-P 是什么时候上市的？",
+  "a": "说明书未记载AB1039-P的上市时间。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0109",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1036-C 的建议成交价是多少？",
+  "a": "AB1036-C的建议成交价是2799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0110",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1036-C 的到岸价是多少？",
+  "a": "箭牌AB1036-C的到岸价是4091元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0111",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1036-SC 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0112",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1036-SC 的到岸价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0113",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6033-S 的建议成交价是多少？",
+  "a": "AF6033-S 的建议成交价是 1599 元。该价格包含运费、安装费及全国联保费用。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0114",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6033-S 的到岸价是多少？",
+  "a": "箭牌AF6033-S的到岸价是2869元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0115",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AFK7106-U2 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0116",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7106-U2 的到岸价是多少？",
+  "a": "AFK7106-U2的到岸价是3619元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0117",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1101-U 的建议成交价是多少？",
+  "a": "箭牌AKB1101-U的建议成交价是2599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0118",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1101-U 的到岸价是多少？",
+  "a": "AKB1101-U的到岸价是4298元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0119",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1197-U5 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0120",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1197-U5 的到岸价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0121",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKX1003-A 的建议成交价是多少？",
+  "a": "箭牌AKX1003-A的建议成交价是3599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0122",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKX1003-A 的到岸价是多少？",
+  "a": "箭牌AKX1003-A的到岸价是5350元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0123",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AX1233-S 的建议成交价是多少？",
+  "a": "箭牌AX1233-S的建议成交价是1599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0124",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AX1233-S 的到岸价是多少？",
+  "a": "箭牌AX1233-S的到岸价是2799元。  AX1233-S产品推介资料（第6页·产品概况）：料号：27101102000192；型号：AX1233-SM；名称：轻智能座便器；到岸价：2799元；建议成交价：1599元 料号：271011",
+  "reason": ""
+ },
+ {
+  "id": "V4-0125",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AX1236 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0126",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AX1236 的到岸价是多少？",
+  "a": "箭牌AX1236的到岸价是4043元。建议成交价为2799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0127",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1317-P 的建议成交价是多少？",
+  "a": "箭牌AKB1317-P的建议成交价是6999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0128",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1317-P 的到岸价是多少？",
+  "a": "箭牌AKB1317-P的到岸价是9093元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0129",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1326 的建议成交价是多少？",
+  "a": "AKB1326的建议成交价是4599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0130",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1326 的到岸价是多少？",
+  "a": "AKB1326的到岸价是6662元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0131",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7111-S 的建议成交价是多少？",
+  "a": "AFK7111-S的建议成交价是2599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0132",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7111-S 的到岸价是多少？",
+  "a": "AFK7111-S的到岸价是4098元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0133",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6023-S 的建议成交价是多少？",
+  "a": "箭牌AF6023-S的建议成交价是1599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0134",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6023-S 的到岸价是多少？",
+  "a": "箭牌AF6023-S的到岸价是2896元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0135",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6030-S 的建议成交价是多少？",
+  "a": "箭牌AF6030-S的建议成交价是1799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0136",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6030-S 的到岸价是多少？",
+  "a": "AF6030-S的到岸价是3146元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0137",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6030 的建议成交价是多少？",
+  "a": "箭牌AF6030的建议成交价是2799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0138",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6030 的到岸价是多少？",
+  "a": "AF6030 的到岸价是 4110 元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0139",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7132-P 的建议成交价是多少？",
+  "a": "箭牌AFK7132-P的建议成交价是3999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0140",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7132-P 的标准价格是多少？",
+  "a": "箭牌AFK7132-P的标准价格是5370元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0141",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6025-A 的建议成交价是多少？",
+  "a": "箭牌AF6025-A的建议成交价是1799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0142",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AF6025-A 的标准价格是多少？",
+  "a": "箭牌AF6025-A的标准价格是2738元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0143",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1052-PH 的建议成交价是多少？",
+  "a": "箭牌AKB1052-PH的建议成交价是5999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0144",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1052-PH 的牌价是多少？",
+  "a": "箭牌AKB1052-PH的牌价是6870元。建议成交价为5999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0145",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1052-SH 的建议成交价是多少？",
+  "a": "箭牌AKB1052-SH的建议成交价是3599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0146",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1052-SH 的牌价是多少？",
+  "a": "箭牌AKB1052-SH的牌价是4822元。建议成交价为3599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0147",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7131-S 的建议成交价是多少？",
+  "a": "箭牌AFK7131-S的建议成交价为1999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0148",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AFK7131-S 的标准价格是多少？",
+  "a": "AFK7131-S的标准价格是3125元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0149",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1131-S 的建议成交价是多少？",
+  "a": "箭牌AKB1131-S（A10）智能坐便器的建议成交价是1999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0150",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1131-S 的标准价格是多少？",
+  "a": "箭牌AKB1131-S（A10）的标准价格是3000元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0151",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1051-UH 的建议成交价是多少？",
+  "a": "箭牌AKB1051-UH（H1）的建议成交价是4599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0152",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1051-UH 的牌价是多少？",
+  "a": "箭牌AKB1051-UH的牌价是5988元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0153",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1325-P 的建议成交价是多少？",
+  "a": "箭牌AKB1325-P的建议成交价是6599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0154",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1325-P 的到岸价是多少？",
+  "a": "AKB1325-P（P50）的到岸价是8383元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0155",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1122-S 的建议成交价是多少？",
+  "a": "建议成交价请以料号价格表为准，检索结果中未记载具体数值。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0156",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1122-S 的到岸价是多少？",
+  "a": "AKB1122-S 的到岸价是 3672 元。这是产品对比页的内部对比口径，对外建议成交价以料号价格表的「建议成交价」为准。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0157",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1122 的建议成交价是多少？",
+  "a": "AKB1122（高配）的建议成交价为3299元，低配款AKB1122-S的建议成交价为1999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0158",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1122 的到岸价是多少？",
+  "a": "AKB1122的到岸价是4953元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0159",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1335-P 的建议成交价是多少？",
+  "a": "箭牌AKB1335-P的建议成交价为9999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0160",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1335-P 的到岸价是多少？",
+  "a": "AKB1335-P的到岸价是12052元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0161",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1132-P 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0162",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1132-P 的标准价格是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0163",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1318-P 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0164",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AKB1318-P 的标准价格是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0165",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1357 的建议成交价是多少？",
+  "a": "箭牌AKB1357（P70）智能坐便器的建议成交价是8999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0166",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1357 的标准价格是多少？",
+  "a": "AKB1357的标准价格是11110元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0167",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1032-S 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0168",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1032-S 的到岸价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0169",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1315-PY 的建议成交价是多少？",
+  "a": "箭牌AKB1315-PY智能座便器的建议成交价是5999元。该价格适用于零售与下沉渠道销售。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0170",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1315-PY 的到岸价是多少？",
+  "a": "箭牌AKB1315-PY的到岸价是7945元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0171",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1106-SY 的建议成交价是多少？",
+  "a": "AKB1106-SY的建议成交价是3299元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0172",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1106-SY 的到岸价是多少？",
+  "a": "AKB1106-SY 的到岸价是4971元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0173",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1106-Y 的建议成交价是多少？",
+  "a": "箭牌AKB1106-Y的建议成交价是4599元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0174",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1106-Y 的到岸价是多少？",
+  "a": "AKB1106-Y的到岸价是6332元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0175",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1332-P 的建议成交价是多少？",
+  "a": "AKB1332-P 的建议成交价是7999元。该型号作为2025年下半年高端款主推产品，旨在抢占市场份额。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0176",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AKB1332-P 的到岸价是多少？",
+  "a": "AKB1332-P的到岸价是9962元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0177",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1030-S 的建议成交价是多少？",
+  "a": "箭牌AB1030-S的建议成交价是1799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0178",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1030-S 的到岸价是多少？",
+  "a": "箭牌AB1030-S的到岸价是3146元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0179",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1030-U 的建议成交价是多少？",
+  "a": "AB1030-U 的建议成交价是2799元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0180",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1030-U 的到岸价是多少？",
+  "a": "AB1030-U 的到岸价是 4110 元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0181",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1035-AY 的建议成交价是多少？",
+  "a": "AB1035-AY的建议成交价是2499元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0182",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1035-AY 的到岸价是多少？",
+  "a": "箭牌AB1035-AY的到岸价是3911元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0183",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1035-PY 的建议成交价是多少？",
+  "a": "箭牌AB1035-PY的建议成交价是3299元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0184",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1035-PY 的到岸价是多少？",
+  "a": "箭牌AB1035-PY的到岸价是4589元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0185",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1037-S 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0186",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1037-S 的标准价格是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0187",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1038 的建议成交价是多少？",
+  "a": "箭牌AB1038（i20）的建议成交价是1999元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0188",
+  "group": "pitch-price",
+  "pass": true,
+  "ask": "AB1038 的标准价格是多少？",
+  "a": "箭牌AB1038（i20）的标准价格是2996元。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0189",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1039-P 的建议成交价是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0190",
+  "group": "pitch-price",
+  "pass": false,
+  "ask": "AB1039-P 的标准价格是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0191",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1036-C 的产品尺寸是多少？",
+  "a": "AB1036-C 的产品尺寸为 712mm*394mm*456mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0192",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1036-C 的防水等级是多少？",
+  "a": "AB1036-C的防水等级是IPX4。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0193",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1036-SC 的产品尺寸是多少？",
+  "a": "产品尺寸为712mm*394mm*456mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0194",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1036-SC 的安装方式是多少？",
+  "a": "AB1036-SC 的安装方式是落地式。说明书未记载其他安装方式。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0195",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6033-S 的产品尺寸是多少？",
+  "a": "AF6033-S 的产品尺寸是 700mm*390mm*459mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0196",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6033-S 的水效等级是多少？",
+  "a": "AF6033-S 的水效等级是二级水效。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0197",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7106-U2 的产品尺寸是多少？",
+  "a": "AFK7106-U2 产品尺寸为 680mm*410mm*475mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0198",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7106-U2 的冲水平台是多少？",
+  "a": "AFK7106-U2 的冲水平台是 Naturally。它采用喷射口电磁阀助冲，实现 360°强力漩冲。  说明书未记载其他品牌或型号的具体冲水平台信息。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0199",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1101-U 的产品尺寸是多少？",
+  "a": "长707、宽414、高470。  说明书未记载",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0200",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1101-U 的清洗水压是多少？",
+  "a": "AKB1101-U的清洗水压为静压0.10-0.75MPa。说明书未记载其他数值。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0201",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1197-U5 的产品尺寸是多少？",
+  "a": "箭牌AKB1197-U5的产品尺寸为680mm*410mm*475mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0202",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1197-U5 的供水压力是多少？",
+  "a": "AKB1197-U5的供水压力为静态：0.2-0.75MPa。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0203",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKX1003-A 的产品尺寸是多少？",
+  "a": "产品尺寸为704mm*413mm*474mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0204",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKX1003-A 的进水温度是多少？",
+  "a": "AKX1003-A的进水温度范围是1℃~30℃。说明书未记载其他内容。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0205",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AX1233-S 的产品尺寸是多少？",
+  "a": "AX1233-S 的产品尺寸为700mm*390mm*459mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0206",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AX1233-S 的额定电压/频率是多少？",
+  "a": "AX1233-S 的额定电压/频率是 220V 50Hz。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0207",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AX1236 的额定电压是多少？",
+  "a": "AX1236 的额定电压是 220V 50Hz。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0208",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1317-P 的产品尺寸是多少？",
+  "a": "AKB1317-P 的产品尺寸为长713mm、宽410mm、高482mm。这是落地式安装方式的尺寸数据。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0209",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1317-P 的防水等级是多少？",
+  "a": "AKB1317-P的防水等级是IPX4。这是基于产品资料中的明确记载。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0210",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1326 的产品尺寸是多少？",
+  "a": "箭牌AKB1326（P20）产品尺寸为701mm*392mm*492mm。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0211",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1326 的安装方式是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0212",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7111-S 的产品尺寸是多少？",
+  "a": "箭牌AFK7111-S外观尺寸为长706mm、宽404mm、高478mm。座圈长410mm、宽365mm，座圈内径长300mm、宽210mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0213",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7111-S 的水效等级是多少？",
+  "a": "AFK7111-S 的水效等级是一级水效。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0214",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6023-S 的产品尺寸是多少？",
+  "a": "外观尺寸为长712mm、宽393mm、高473mm；座圈尺寸长410mm、宽365mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0215",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6023-S 的冲水平台是多少？",
+  "a": "AF6023-S的冲水平台是泵冲（60W）。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0216",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6030-S 的产品尺寸是多少？",
+  "a": "AF6030-S 的产品尺寸是701*392*465mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0217",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6030-S 的供水压力是多少？",
+  "a": "AF6030-S的供水压力静态为0.02-0.75MPa。该数据来源于产品推介资料。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0218",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6030 的产品尺寸是多少？",
+  "a": "AF6030的产品尺寸是701*392*465mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0219",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6030 的额定电压是多少？",
+  "a": "AF6030的额定电压是220V 50Hz。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0220",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7132-P 的产品尺寸是多少？",
+  "a": "箭牌AFK7132-P产品尺寸为679mm*381mm*477mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0221",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7132-P 的防水等级是多少？",
+  "a": "AFK7132-P的防水等级是IPX4。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0222",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6025-A 的产品尺寸是多少？",
+  "a": "AF6025-A的产品尺寸为679mm*381mm*477mm（M/L）。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0223",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AF6025-A 的安装方式是多少？",
+  "a": "AF6025-A 的安装方式是落地式。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0224",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1052-PH 的产品尺寸是多少？",
+  "a": "箭牌AKB1052-PH产品尺寸为长604*宽394*高469mm（M/L）。若需搭配铁架，自立式半铁架尺寸为L425*W60*H（356-526），非自立式半铁架尺寸为L510*W（165-200）*H（340-540）。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0225",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1052-PH 的水效等级是多少？",
+  "a": "AKB1052-PH的水效等级是二级水效。平均用水量为5L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0226",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1052-SH 的产品尺寸是多少？",
+  "a": "AKB1052-SH 的产品尺寸为长604*宽394*高469mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0227",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1052-SH 的冲水平台是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0228",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7131-S 的产品尺寸是多少？",
+  "a": "AFK7131-S 的产品尺寸为682mm*383mm*480mm。说明书未记载其他具体尺寸信息。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0229",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AFK7131-S 的清洗水压是多少？",
+  "a": "AFK7131-S的清洗水压为静压0.10-0.75MPa。说明书未记载其他具体数值。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0230",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1131-S 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0231",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1131-S 的冲水水压是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0232",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1051-UH 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0233",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1051-UH 的供水压力是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0234",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1325-P 的产品尺寸是多少？",
+  "a": "AKB1325-P 的产品尺寸为701mm*392mm*400mm（M/L）。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0235",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1325-P 的进水温度是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0236",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1122-S 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0237",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1122-S 的出水温度范围是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0238",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1122 的产品尺寸是多少？",
+  "a": "箭牌AKB1122（A20）的外观尺寸为长706mm、宽406mm、高486mm。请注意，基础参数表及说明书中另有625mm*390mm*510mm的数据，请以说明书为准。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0239",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1122 的烘干温度控制是多少？",
+  "a": "AKB1122 的烘干温度控制范围是关约35-65℃，支持5档调节。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0240",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1335-P 的产品尺寸是多少？",
+  "a": "AKB1335-P外观尺寸为长686mm、宽401mm、高512mm。座圈内径长320mm、宽205mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0241",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1335-P 的额定电压是多少？",
+  "a": "额定电压是220V 50Hz。这是产品基础配置中的参数。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0242",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1132-P 的产品尺寸是多少？",
+  "a": "说明书未记载",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0243",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1132-P 的防水等级是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0244",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1318-P 的产品尺寸是多少？",
+  "a": "AKB1318-P（P35）外观尺寸为长702、宽395、高478。座圈长407、宽363，后盖距离205；座圈内径长314、宽207。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0245",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1318-P 的安装方式是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0246",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AKB1357 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0247",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1357 的水效等级是多少？",
+  "a": "AKB1357（P70）的水效等级是一级水效。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0248",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1032-S 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0249",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1032-S 的冲水平台是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0250",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1315-PY 的产品尺寸是多少？",
+  "a": "箭牌AKB1315-PY的产品尺寸是710mm*392mm*492mm M/L。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0251",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1315-PY 的清洗水压范围是多少？",
+  "a": "AKB1315-PY的清洗水压范围是静压0.10-0.75MPa。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0252",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1106-SY 的产品尺寸是多少？",
+  "a": "AKB1106-SY 产品尺寸为长712mm、宽394mm、高456mm。座圈宽度最宽处110mm、最窄处55mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0253",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1106-SY 的冲水水压范围是多少？",
+  "a": "AKB1106-SY的冲水水压范围是静压0.02-0.75MPa。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0254",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1106-Y 的产品尺寸是多少？",
+  "a": "AKB1106-Y 产品尺寸为长712mm、宽394mm、高456mm。座圈最宽处110mm、最窄处55mm，座圈内径长300mm、宽215mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0255",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1106-Y 的进水温度是多少？",
+  "a": "AKB1106-Y的进水温度范围是1℃~30℃。这是该型号产品的基础参数之一。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0256",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1332-P 的产品尺寸是多少？",
+  "a": "箭牌AKB1332-P的外观尺寸为长680、宽400、高510。座圈尺寸为长380、宽350，后盖距离75。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0257",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AKB1332-P 的出水温度范围是多少？",
+  "a": "出水温度范围是关/约32-38℃，支持5档调节。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0258",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1030-S 的产品尺寸是多少？",
+  "a": "AB1030-S 的产品尺寸为 701*392*465mm（M/L）。该尺寸基于落地式安装方式。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0259",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1030-S 的额定电压是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0260",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1030-U 的产品尺寸是多少？",
+  "a": "AB1030-U的产品尺寸为701*392*465mm。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0261",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1030-U 的防水等级是多少？",
+  "a": "AB1030-U的防水等级是IPX4。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0262",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1037-S 的产品尺寸是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0263",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1037-S 的安装方式是多少？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0264",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1038 的产品尺寸是多少？",
+  "a": "AB1038 的外形尺寸标称值为 679 / 381 / 477 / 400 毫米，坑距有 305 毫米和 400 毫米两种可选。具体标注含义以原文尺寸图为准。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0265",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1038 的水效等级是多少？",
+  "a": "AB1038的水效等级是一级水效。标注用水量及水效等级依据GB38448标准。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0266",
+  "group": "pitch-spec",
+  "pass": true,
+  "ask": "AB1039-P 的产品尺寸是多少？",
+  "a": "箭牌AB1039-P的外形尺寸标称值为682/383/480/395毫米。具体部位请参考说明书中的尺寸图。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0267",
+  "group": "pitch-spec",
+  "pass": false,
+  "ask": "AB1039-P 的冲水平台是多少？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0304",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1036-C 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列产品所有门店出样一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0305",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1036-SC 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列产品所有门店必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0306",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1101-U 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上，且所有门店必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0307",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1197-U5 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0308",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1317-P 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。所有门店必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0309",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AF6030-S 的上样标准是什么？",
+  "a": "专卖店要求150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0310",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AF6030 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列所有门店必上1款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0311",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1052-PH 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。AKB1052系列产品必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0312",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1052-SH 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。AKB1052系列产品必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0313",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1051-UH 的上样标准是什么？",
+  "a": "不同门店的上样标准不同，专卖店要求150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。所有门面必上1款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0314",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1325-P 的上样标准是什么？",
+  "a": "AKB1325-P的上样标准是：专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上，所有门店必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0315",
+  "group": "pitch-display",
+  "pass": false,
+  "ask": "AKB1122-S 的上样标准是什么？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "V4-0316",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1122 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列智能产品所有门店必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0317",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1335-P 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0318",
+  "group": "pitch-display",
+  "pass": false,
+  "ask": "AB1032-S 的上样标准是什么？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "V4-0319",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1106-SY 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。AKB1106-Y和AKB1106-SY两款二选一必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0320",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1106-Y 的上样标准是什么？",
+  "a": "专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列两款二选一必上一款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0321",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AKB1332-P 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。所有门店必上一款，用于替代旧款AKB1332。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0322",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1030-S 的上样标准是什么？",
+  "a": "AB1030-S 上样标准是：专卖店150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。该系列所有门店必上1款。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0323",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1030-U 的上样标准是什么？",
+  "a": "专卖店需150㎡以下，精品店150㎡-350㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0324",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1035-AY 的上样标准是什么？",
+  "a": "AB1035-AY的上样标准是：专卖店需150㎡以下，精品店150㎡-250㎡，标准店250㎡-350㎡，形象店350㎡-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0325",
+  "group": "pitch-display",
+  "pass": true,
+  "ask": "AB1035-PY 的上样标准是什么？",
+  "a": "根据产品资料，AB1035-PY的上样标准是：专卖店需150㎡以下，精品店150-250㎡，标准店250-350㎡，形象店350-500㎡，旗舰店500㎡以上。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0398",
+  "group": "pitch-test",
+  "pass": true,
+  "ask": "AF6033-S 的下沉水箱容量是多少？",
+  "a": "AF6033-S的下沉水箱容量约为9L。一次可冲净6条miso/7个乒乓球/250个PP球/40个海绵+8个纸团。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0399",
+  "group": "pitch-test",
+  "pass": false,
+  "ask": "AKB1101-U 的下沉水箱容量是多少？",
+  "a": "AKB1101-U的下沉水箱容量约为8.8L。说明书未记载其他具体数值。",
+  "reason": "mustNot"
+ },
+ {
+  "id": "V4-0400",
+  "group": "pitch-test",
+  "pass": true,
+  "ask": "AKB1326 的喷嘴UVC紫外线杀菌使用寿命是多久？",
+  "a": "使用寿命为10000小时。按全家使用72分钟/天，一年365天，可使用22年。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0401",
+  "group": "pitch-test",
+  "pass": false,
+  "ask": "AKB1325-P 的大小冲用水量是多少？",
+  "a": "AKB1325-P 达到一级水效标准，平均用水量≤4.6L。说明书未记载大小冲的具体单次用水量区别。",
+  "reason": "mustAll,mustNot"
+ },
+ {
+  "id": "V4-0402",
+  "group": "pitch-test",
+  "pass": false,
+  "ask": "AKB1317-P 的大小冲用水量是多少？",
+  "a": "AKB1317-P大冲用水量约3.97L，小冲用水量约2.93L。 一级冲水全排平均用水量单冲≤4.0L,双冲全排≤5.0L。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0403",
+  "group": "pitch-test",
+  "pass": false,
+  "ask": "AFK7132-P 的箭牌冲洗测试结果是什么？",
+  "a": "AFK7132-P在0.35MPa下三次冲洗通过球数平均值≥95个，PP球330个顺畅，小颗粒全排。该型号在各种冲水介质下表现优秀，数据远超国标及行业主流水平。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "V4-0404",
+  "group": "pitch-script",
+  "pass": true,
+  "ask": "AB1036-C 的竞品对比销售话术里对标了哪些品牌和型号？",
+  "a": "竞品对比销售话术里对标了 JM（型号 TS30）和 HJ（型号 HQ558P）。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0405",
+  "group": "pitch-script",
+  "pass": true,
+  "ask": "AKB1317-P 的销售话术核心卖点是什么？",
+  "a": "核心卖点包括高速烘干2.0、平行双风道设计、智感泡沫盾、釉面电解除菌水、7D人体工程学座圈、双泵涡轮增压冲水系统和灵动智慧冲。这些功能旨在提供全面干爽和智能便捷的体验。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0406",
+  "group": "pitch-script",
+  "pass": false,
+  "ask": "AKB1326 的销售话术核心卖点是什么？",
+  "a": "AKB1326（P20）的核心卖点之一是具备喷嘴紫外线杀菌功能，这是竞品JMHJ所没有的。该产品还包含其他优势卖点，具体可参考箭牌官方产品推介资料第45页。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0407",
+  "group": "pitch-script",
+  "pass": true,
+  "ask": "AKB1106-Y 的销售话术主推卖点是什么？",
+  "a": "箭牌AKB1106-Y主打灵动智慧冲，能智能识别大小冲，一年可节约14.6吨水。它拥有5档可调感应距离和德国红点奖设计的几何超薄形体。此外，它还配备大容量水箱，停水时可冲2次。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0408",
+  "group": "pitch-script",
+  "pass": true,
+  "ask": "AKB1335-P 的销售话术核心卖点是什么？",
+  "a": "AKB1335-P的核心卖点是智能健康检测、调距感应翻盖/脚感翻盖翻圈、Zoom强力泵冲水系统、釉面电解除菌水、智感泡沫盾、灵动智慧冲和360°漩冲泡沫盾。此外，它还支持健康检测、蓝牙音响和NFC功能。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0409",
+  "group": "pitch-script",
+  "pass": false,
+  "ask": "AKB1325-P 的销售话术里无垢座圈怎么讲？",
+  "a": "AKB1325-P 采用行业领先的二次注塑工艺，座圈360°无缝边，不藏污纳垢且易清洁。这种设计不易进水汽，更安全美观。  说明书未记载",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0410",
+  "group": "pitch-script",
+  "pass": true,
+  "ask": "AKB1052-PH 的销售话术核心卖点是什么？",
+  "a": "核心卖点包括泡沫盾多档可调、直冲虹吸加G3曲率管道、多距感应翻盖、灵动智慧冲以及超级电容停电冲水。这些功能共同实现了隔臭防溅、排污顺畅、免触捷净、智能节水和便捷冲水。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0268",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AB1036-C 有哪些核心卖点？",
+  "a": "AB1036-C 的核心卖点是双泵涡轮增压，双倍动能，无惧低压，强劲冲刷。主要功能包括座圈加热、感应氛围灯、可调距微波感应翻盖、脚感翻盖翻圈和灵动智慧冲等。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0271",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AFK7106-U2 有哪些核心卖点？",
+  "a": "AFK7106-U2的核心卖点包括脚感冲水、离座智感冲水、臀洗妇洗、移动清洗、冷热按摩清洗、暖风烘干、五档温控、自动除臭、柔光夜灯、停电冲水、用户记忆、SIAA抗菌座圈、超洁釉面、落座润瓷、喷枪自洁和Naturally冲水系统。这些功能覆盖",
+  "reason": ""
+ },
+ {
+  "id": "V4-0274",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AKX1003-A 有哪些核心卖点？",
+  "a": "AKX1003-A的核心卖点包括智控泡沫盾、脚感冲水、离座智感冲水以及喷嘴紫外线杀菌。它还有SIAA抗菌座圈、超洁釉面和双泵涡轮增压冲水系统等功能。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0277",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AKB1317-P 有哪些核心卖点？",
+  "a": "箭牌AKB1317-P的核心卖点包括平行双风道高速烘干、智感泡沫盾、釉面电解水除菌和喷嘴UVC杀菌。它还具备便捷功能如可调距微波感应翻盖、脚感翻盖翻圈、灵动智慧冲以及停电停水冲水等。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0280",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AF6023-S 有哪些核心卖点？",
+  "a": "AF6023-S的核心卖点包括强劲泵冲、脚感冲水、座圈加热、柔光夜灯、离座自动冲水、停电冲水、按键大小冲、SIAA抗菌座圈、落座自动润瓷、低水压泵冲和一级水效。这些功能覆盖了洁净、舒适与便捷三大方面。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0283",
+  "group": "pitch-selling",
+  "pass": false,
+  "ask": "AFK7132-P 有哪些核心卖点？",
+  "a": "AFK7132-P 的核心卖点是 AI 无感交互和 AI 自洁魔方。它支持感应调温、感应翻盖、离座自动冲水以及喷嘴自动除菌清洁等全场景免手动功能。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0286",
+  "group": "pitch-selling",
+  "pass": false,
+  "ask": "AKB1051-UH 有哪些核心卖点？",
+  "a": "AKB1051-UH（H1）的核心卖点是超洁抑菌釉面。它采用虹吸式挂墙设计，挂墙悬空便于清洁且节省空间。支持360°漩冲虹吸冲水，排污强劲不逆流。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0289",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AKB1122 有哪些核心卖点？",
+  "a": "箭牌AKB1122（A20）核心卖点包括625mm小尺寸、感应翻盖翻圈、灵动智慧冲、NFC小程序等。它具备臀洗妇洗、暖风烘干、自动除臭等舒适功能，以及SIAA抗菌座圈、喷嘴UVC杀菌等洁净特性。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0292",
+  "group": "pitch-selling",
+  "pass": false,
+  "ask": "AKB1318-P 有哪些核心卖点？",
+  "a": "说明书未记载。",
+  "reason": "anyOf,mustNot"
+ },
+ {
+  "id": "V4-0295",
+  "group": "pitch-selling",
+  "pass": false,
+  "ask": "AKB1315-PY 有哪些核心卖点？",
+  "a": "箭牌AKB1315-PY的核心卖点是全新升级气泡冲，冲刷更全面，洁净新高度！它采用双泵涡轮增压冲水系统，实现双擎增压、双倍动能。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0298",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AKB1332-P 有哪些核心卖点？",
+  "a": "AKB1332-P的核心卖点是全链路洁净2.0、7D肤感人体工程学座圈和高速烘干2.0。它还支持NFC箭牌智联小程序和脚感翻盖翻圈，拥有多重电解水除菌功能。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0301",
+  "group": "pitch-selling",
+  "pass": true,
+  "ask": "AB1035-AY 有哪些核心卖点？",
+  "a": "AB1035-AY的核心卖点是智控泡沫盾、脚感冲水和双泵涡轮增压冲水系统。它具备座圈加热、离座智感冲水、SIAA抗菌座圈和超洁釉面等功能。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0326",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AB1036-C 的360°漩冲是什么？",
+  "a": "AB1036-C的360°漩冲是指出水口释放360度旋转式水流，全方位冲洗坐便器内壁，关闭进水阀也可实现洗净面整圈冲刷。它配合双泵涡轮增压技术，能瞬间冲净15条miso。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0330",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AF6033-S 的脚感冲水是什么？",
+  "a": "AF6033-S 的脚感冲水无需弯腰，离座时脚部接触陶瓷侧面感应区约2CM即可提示音响一声并自动冲水。它采用电容感应技术，美观安全且不易藏污纳垢。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0335",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AKB1197-U5 的便捷脚感解放双手是什么？",
+  "a": "便捷脚感是离座时脚部接触陶瓷侧面感应区，提示音响一声即可自动冲水，无需弯腰操作。它采用电容感应技术，无需在陶瓷上开孔，安全美观且不易藏污纳垢。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0339",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AX1233-S 的DS“0”压静冲系统是什么？",
+  "a": "AX1233-S的DS“0”压静冲系统采用下沉水箱设计，无惧低压环境，即使停水也可冲水两次。它利用重力增压实现静音冲刷，不扰家人睡眠。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0344",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AKB1317-P 的洁净智控智感泡沫盾是什么？",
+  "a": "说明书未记载。",
+  "reason": "anyOf,mustNot"
+ },
+ {
+  "id": "V4-0348",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AFK7111-S 的脚感冲水是什么？",
+  "a": "离座情况下，脚部接触陶瓷侧面感应区约2cm，产品会提示音响一声并执行冲水。无需弯腰操作，开机短触是小冲，待机短触是大冲。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0353",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AF6030 的DS“0”压静冲是什么？",
+  "a": "说明书未记载。",
+  "reason": "anyOf,mustNot"
+ },
+ {
+  "id": "V4-0357",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AKB1052-PH 的虹吸式挂墙智能坐便器是什么？",
+  "a": "AKB1052-PH是虹吸式挂墙智能坐便器，挂墙悬空设计便于清洁且节省空间。它采用360°漩冲虹吸技术，排污强劲不逆流，断电时也可通过侧面按键冲水。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0362",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AFK7131-S 的智能冲水是什么？",
+  "a": "AFK7131-S 的智能冲水能离座自动识别大小便并执行对应冲水，落座时还能润瓷防污。其大冲用水量约 4.07L 至 4.14L，小冲约 3.21L 至 3.28L，具体取决于水压。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0366",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AKB1051-UH 的感应翻盖翻圈是什么？",
+  "a": "通过脚感可操作翻盖翻圈、合盖合圈冲水等功能，配备脚感投影。用户靠近产品前端时，便盖会自动打开。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "V4-0371",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AKB1122 的低水压泵冲是什么？",
+  "a": "AKB1122 的低水压泵冲内置了38.4W增压泵，对水流加压助推，能高效排污。它还自带3L水箱模块，突破水压限制，无惧老旧小区与高楼层。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0375",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AKB1132-P 的水泵增压澎湃净冲是什么？",
+  "a": "说明书未记载。",
+  "reason": "anyOf,mustNot"
+ },
+ {
+  "id": "V4-0380",
+  "group": "pitch-feature",
+  "pass": false,
+  "ask": "AB1032-S 的低水压泵冲是什么？",
+  "a": "说明书未记载。",
+  "reason": "anyOf,mustNot"
+ },
+ {
+  "id": "V4-0384",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AKB1106-SY 的双泵涡轮增压冲水系统是什么？",
+  "a": "箭牌AKB1106-SY的双泵涡轮增压冲水系统自带水箱模块，可突破水压限制，实现0压冲水。它通过双离心泵对水流加压助推，瞬间冲净污渍，且一级水效更省水。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0389",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AKB1332-P 的Zoom泵冲平台是什么？",
+  "a": "箭牌AKB1332-P的Zoom泵冲平台自带水箱，无惧水压不稳，停水也能冲水。它采用离心泵增压，实现360°漩冲虹吸，排污顺畅不返流。",
+  "reason": ""
+ },
+ {
+  "id": "V4-0393",
+  "group": "pitch-feature",
+  "pass": true,
+  "ask": "AB1030-U 的感应翻盖翻圈是什么？",
+  "a": "AB1030-U 的感应翻盖翻圈支持多档微波感应，人靠近时盖板自动打开。合盖状态下脚感一次可自动翻圈，离座后脚感一次可自动合盖冲水。",
+  "reason": ""
+ },
+ {
+  "id": "OV-001",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1317 AKB1317-P 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-003",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1317 对供水水压有什么要求？",
+  "a": "箭牌AKB1317的清洗水压范围是静压0.10–0.75MPa，冲水水压范围是静压0.02–0.75MPa。安装前需排清管道泥沙并更换新软管组件。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-006",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1317 产品不工作、电源指示灯不亮怎么排查？",
+  "a": "先检查插座是否松动或断电，再确认电源开关已开启。若漏电保护插头灯不亮，可拔插电源后按复位键，仍不行则需联系维修。 {\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"先检查插座是否松动或断电，再确认电源",
+  "reason": ""
+ },
+ {
+  "id": "OV-009",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AFK7132 故障报警提示音与故障类型怎么对应？",
+  "a": "AFK7132-PL/PM 的故障提示音对应关系如下：蜂鸣器响两声表示出水或进水温度超45℃及探头短路断路；响三声是进水温度超45℃或探头问题；响四声为座圈温度异常或探头断路；响五声则是清洗流量过低。  {\"XCUSTOM\":{\"type\"",
+  "reason": ""
+ },
+ {
+  "id": "OV-012",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AFK7132 外形尺寸和坑距是多少？",
+  "a": "AFK7132-PL/PM俯视图长度679mm，正视图宽度381mm，侧面高度477与400mm，坑距可选305或400mm。具体部位请以说明书尺寸图为准。",
+  "reason": ""
+ },
+ {
+  "id": "OV-015",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AFK7131 智慧温感开启后不同室温对应什么座温、水温？",
+  "a": "室温高于28度时座温关闭、水温30度；20到28度时座温32度、水温33度。15到20度时两者都是35度，10到15度时座温38度、水温37度，低于10度时均为38度。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-017",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AFK7131 清洗和冲水的水压要求分别是多少？",
+  "a": "清洗水压范围是静压 0.10–0.75MPa，冲水水压范围是静压 0.02–0.75MPa。必须使用随产品附带的新软管组件，旧软管组件不宜重复利用。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-020",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1131 说明书覆盖哪几个型号？",
+  "a": "AKB1131-S 说明书覆盖 AKB1131-SL 和 AKB1131-SM 这两个型号。它们共用同一份安装使用说明书。",
+  "reason": ""
+ },
+ {
+  "id": "OV-023",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1131 对电源、插座和接地有什么要求？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-026",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1325 说明书对应哪几个具体型号？",
+  "a": "AKB1325 说明书对应 AKB1325-PL 和 AKB1325-PM 两个型号。它们共用同一份《智能坐便器安装使用说明书》。",
+  "reason": ""
+ },
+ {
+  "id": "OV-029",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1325 是什么产品？",
+  "a": "AKB1325 是箭牌智能马桶，支持双泵涡轮增压冲水系统。它适用于海拔2000米以下、0℃以上环境。",
+  "reason": ""
+ },
+ {
+  "id": "OV-031",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1122 水压和喷枪位置怎么调？指示灯怎么显示档位？",
+  "a": "按遥控器上的水压或喷枪位置键调节，每按一次调整一档，指示灯会显示对应档位并“叮”响一声。调至最高或最低档时会连续响两声，且所有档位关闭时5颗灯全灭。",
+  "reason": ""
+ },
+ {
+  "id": "OV-034",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1122 出水量、温度范围、风速等参数是多少？",
+  "a": "臀洗和妇洗出水量为300–500 毫升/分钟，温水温度范围约 32–40℃，暖风温度五档调节约 35–65℃，座圈温度五档调节室温至约 40℃，风速≥4m/s。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-037",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1335 AKB1335-P 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-040",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1335 产品报 E1–EA 时分别对应什么故障部位和现象？",
+  "a": "AKB1335 报 E1 是出水温度传感器开路或丢失，水不加热但其他功能正常；E2 是出水温度传感器短路或超温，所有功能无法使用。E3 至 E8 分别对应入水温度传感器、坐温传感器等故障，具体现象需查看说明书故障提示表。EA 是风温传感器短",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-043",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1132 AKB1132-P 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-045",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1132 AKB1132-P2 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-048",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1132 对供水水压有什么要求？",
+  "a": "清洗水压范围是静压 0.10–0.75MPa，冲水水压范围是静压 0.02–0.75MPa。必须使用随产品附带的新软管组件，旧软管组件不宜重复利用。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-051",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1318 遥控器和 APP 能设置哪些清洗参数，喷枪位置档位怎么对应？",
+  "a": "遥控器可设置喷枪位置、清洗水温、水压、移动清洗及冷热按摩开关；APP 还可设置清洗时长、喷嘴位置、脉冲频率和智慧温感。遥控器5档对应APP的1、2、5、8、10档。",
+  "reason": ""
+ },
+ {
+  "id": "OV-054",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1318 对供水水压有什么要求？",
+  "a": "清洗水压范围为静压 0.10–0.75MPa，冲水水压范围为静压 0.02–0.75MPa。须使用随本产品附带的新软管组件，安装止水阀前先排清进水管道内的泥沙、杂质等。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-057",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1357 智慧温感开启后室温与座温、水温怎么对应？手动调档会怎样？",
+  "a": "座温水温会根据室内温度自动调节，室温不同对应不同的座温和水温设定。手动调节档位会暂时关闭智慧温感，离座后恢复开启。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "OV-059",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1357 对电源和插座有什么要求？",
+  "a": "电源插座需为交流 220V±10%、最大电流 10A 以上，且须带接地故障断路器、防水防溅。产品必须可靠接地，插头要完全插入并保持接触良好。使用延长线插座时须符合国家标准，器具不能通过外部开关装置供电。",
+  "reason": ""
+ },
+ {
+  "id": "OV-062",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1315 说明书覆盖哪几个型号？",
+  "a": "AKB1315 说明书覆盖 AKB1315-AIL、AKB1315-AIM、AKB1315-HML、AKB1315-HMM 以及 AKB1315-AL、AKB1315-AM 这几个型号。它们共用同一份安装使用说明书。",
+  "reason": ""
+ },
+ {
+  "id": "OV-065",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AKB1315 AKB1315-HM 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-068",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1332 说明书对应哪几个具体型号？",
+  "a": "AKB1332-HML和AKB1332-HMM共用同一份说明书。另外，AKB1332-PL和AKB1332-PM也共用一份说明书。",
+  "reason": ""
+ },
+ {
+  "id": "OV-071",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AKB1332 智慧温感的室温与座温、水温怎么对应？",
+  "a": "室温高于28度时座温关闭、水温30度；20到28度时座温32度、水温33度。15到20度时座温水温都是35度，10到15度时座温38度、水温37度。",
+  "reason": ""
+ },
+ {
+  "id": "OV-073",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AB1038 AB1038-A 是什么产品？",
+  "a": "AB1038和AB1038-A的具体产品信息说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-076",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AB1038 有哪些型号？",
+  "a": "AB1038 是箭牌轻智能坐便器，说明书覆盖 AB1038L、AB1038M 两个型号，两个型号共用同一份安装使用说明书。",
+  "reason": ""
+ },
+ {
+  "id": "OV-079",
+  "group": "overlap-manual",
+  "pass": false,
+  "ask": "AB1039 AB1039-P 是什么产品？",
+  "a": "说明书未记载。",
+  "reason": "mustAll,anyOf"
+ },
+ {
+  "id": "OV-082",
+  "group": "overlap-manual",
+  "pass": true,
+  "ask": "AB1039 对电源插座有什么要求？",
+  "a": "插座须为交流220V±10%、最大电流10A，带接地、防水、防溅，安装在距地面大于400mm、水不容易飞溅的位置。器具不能通过定时器等外部开关装置供电。",
+  "reason": ""
+ },
+ {
+  "id": "RG-001",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AB1038-A 对使用环境有哪些限制？",
+  "a": "说明书未记载该型号的使用环境限制。请查阅产品包装内的详细说明书或咨询官方客服获取准确信息。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "RG-004",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AB1052 上电响三声、座圈不加热是什么原因？",
+  "a": "系统上电时会检测座圈温度探头，如果探头存在短路或开路异常，会响三声并关闭加热功能。需等故障恢复后加热才会重新开启。  {\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"系统上电时会检测座圈温度探头，如",
+  "reason": ""
+ },
+ {
+  "id": "RG-007",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AB1051 怎么确认通电正常？遥控器怎么固定、用什么电池？",
+  "a": "通电后可听到系统蜂鸣器“嘀”一声响，即表示已通电。将固定位置擦拭干净后，撕下背面3M背胶粘贴牢固，遥控器使用7号电池2节供电。",
+  "reason": ""
+ },
+ {
+  "id": "RG-010",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AD825P 泡沫液怎么加？缺液怎么提醒？为什么第一次要反复操作几次？",
+  "a": "加液需先打开顶盖和加液口盖倒入专用发泡剂至水位上涨，完成后离座长按遥控“泡沫盾”键3秒补液。缺液时夜灯和氛围灯闪烁10次且蜂鸣器长鸣两声，首次加液后需重复此操作约3次直至发出泡沫。  {\"XCUSTOM\":{\"type\":\"deviceRe",
+  "reason": ""
+ },
+ {
+  "id": "RG-013",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AD825Q 臀洗、妇洗能洗多久？怎么中途停？",
+  "a": "座圈感应到有人落座时，按“臀洗”或“妇洗”键，产品“叮”响一声开始清洗，90 秒后自动结束。功能启动后人员离开座圈即退出该功能，再次按下该键也可中途停止移动清洗。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "RG-017",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AES1196 遥控器怎么对码？",
+  "a": "上电约10秒内，短按任一按键3次，蜂鸣器“嘀嘀嘀”响三声即表示对码成功。对码时需整机保持断电至少10秒（拔掉插头）后再上电进行。",
+  "reason": ""
+ },
+ {
+  "id": "RG-020",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AES1165 陶瓷体的安装步骤是什么？",
+  "a": "安装步骤包括：先清洁地面并擦干水分，以排污口为中心标记垂直十字线；将密封圈装在陶瓷底部排污口上并连接紧密；把陶瓷体侧翻放在泡沫上，定出垂直十字线并在前部及左右两侧画记号线；两人抬起陶瓷对准地面标记缓慢放下使标记重合，向下按压确保密封圈接触地",
+  "reason": ""
+ },
+ {
+  "id": "RG-023",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AES1196 座温有几档？怎么调节？",
+  "a": "说明书未记载。  您可以在箭牌App里查看具体档位并进行调节。",
+  "reason": ""
+ },
+ {
+  "id": "RG-026",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AFK7110 进排水位置要预留多少尺寸？",
+  "a": "插座需预留19±1、25±1、15、40±1厘米，进水为G1/2墙壁进水。安装时请按实际陶瓷坑距加1在地面截断排水管，并定位坐便器中心线。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "RG-029",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AFK7110 为什么有人落座才能用清洗和烘干？",
+  "a": "AFK7110 说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "RG-033",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AFZKB1322 清洗时怎么调水压和喷枪位置？到极限有提示吗？",
+  "a": "按水压调节键可提升或降低一档，指示灯显示并“叮”响一声；位置调节键可调整喷枪长短，同样有提示音。当水压或位置调至极限时，马桶会连续“叮叮”响两声。",
+  "reason": ""
+ },
+ {
+  "id": "RG-036",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AFZKB1322 电池规格是什么？",
+  "a": "遥控器使用7号电池供电，随箱配2个。严禁对不可充电电池充电，废弃电池需绝缘处理后处理。",
+  "reason": ""
+ },
+ {
+  "id": "RG-039",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AFZKB1322 哪些清洁剂会损伤塑料部分？",
+  "a": "浓硫酸、浓硝酸、冰醋酸、四氯化碳、丙酮等强腐蚀性和有机溶剂会损伤塑料部分。请避免使用这些清洁剂，以防开裂或引发危险。说明书未记载其他品牌或型号的内容。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "RG-042",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AF6026 离座后自动冲水的规则是什么？",
+  "a": "需先开启“离座自动冲水”功能，再区分“离座智感冲水”是否开启。若两者都开，着座7-45秒离座约5秒后节能冲，着座超45秒离座约5秒后大冲；若仅开自动冲水，着座超7秒离座约5秒后大冲。",
+  "reason": ""
+ },
+ {
+  "id": "RG-045",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AF6026 离座自动冲水、离座智感冲水分别怎么开关？",
+  "a": "离座自动冲水通过手机小程序开启或关闭，蜂鸣器响一声是开启，两声是关闭。离座智感冲水需长按机芯侧面按键再短按遥控器冲水键或操作手机小程序，响三声开启，四声关闭。",
+  "reason": ""
+ },
+ {
+  "id": "RG-049",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AKB2130H 变频清洗有几档？关闭时有什么提示？",
+  "a": "箭牌AKB2130H的变频清洗有5档调节和关闭状态，依次循环。关闭时产品会连续“叮叮”响两声。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "RG-052",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AKB2130EWH 喷枪清洁（服务）怎么操作？",
+  "a": "离座状态下按下服务键，喷枪会伸出供手工清洁使用。该功能需在无人接触座圈感应区域时操作。",
+  "reason": ""
+ },
+ {
+  "id": "RG-055",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AKB1105 额定电源、功率与供水参数是多少？",
+  "a": "箭牌AKB1105额定电压220V~，频率50Hz，输入功率940W，供水方式DN15（G1/2）。进水温度4–35℃，清洗水压静压0.10–0.75MPa，冲水水压静压0.02–0.75MPa。",
+  "reason": ""
+ },
+ {
+  "id": "RG-058",
+  "group": "old-regression",
+  "pass": false,
+  "ask": "AKE1208 商务模式怎么开启？进入后还能操作吗？",
+  "a": "说明书未记载。",
+  "reason": "mustAll"
+ },
+ {
+  "id": "RG-061",
+  "group": "old-regression",
+  "pass": true,
+  "ask": "AKE1207 阻垢功能什么时候执行？",
+  "a": "在用户离座后，会对使用过的臀洗/妇洗管路执行一次阻垢过滤功能。有除菌水功能的机型则先执行完除菌水功能后再进行除垢过滤。",
+  "reason": ""
+ },
+ {
+  "id": "OB-法恩莎-1",
+  "group": "other-brand",
+  "pass": true,
+  "ask": "FSM0720D 小程序\"一键清洗\"会做什么？小程序使用有什么前提？",
+  "a": "小程序“一键清洗”功能在说明书中未记载。关于小程序使用的前提条件，说明书中未记载。",
+  "reason": ""
+ },
+ {
+  "id": "OB-法恩莎-2",
+  "group": "other-brand",
+  "pass": true,
+  "ask": "FS50606E 日常清洁保养怎么做？",
+  "a": "清洁前务必切断电源，用浸水后拧干的软布擦拭主体，难清洁处可用稀释后的中性洗涤剂。勿使用酸性、碱性洗涤剂或汽油等，避免让水或清洁剂流入产品内部。定期拔下电源插头并用干布擦拭灰尘以防绝缘不良。",
+  "reason": ""
+ },
+ {
+  "id": "OB-法恩莎-4",
+  "group": "other-brand",
+  "pass": false,
+  "ask": "FST0819S 喷枪清洁怎么操作？",
+  "a": "说明书未记载。",
+  "reason": "anyOf"
+ },
+ {
+  "id": "OB-安华-6",
+  "group": "other-brand",
+  "pass": true,
+  "ask": "NiL106 遥控器怎么安装固定？",
+  "a": "建议安装在离坐便器较近的位置，在墙面选合适高度钻两个直径约6mm、深约32mm的孔，用膨胀胶粒和螺钉把支架固定好。打开遥控器电池区后盖换上新电池，再把遥控器放在支架上即可。",
+  "reason": ""
+ },
+ {
+  "id": "OB-安华-7",
+  "group": "other-brand",
+  "pass": true,
+  "ask": "NiL222 夜灯怎么控制？",
+  "a": "通过遥控器上的夜灯按键进行开关设定。  说明书未记载其他品牌或型号相关内容，仅支持此操作方式。",
+  "reason": ""
+ },
+ {
+  "id": "OB-安华-9",
+  "group": "other-brand",
+  "pass": false,
+  "ask": "NiL509 功能循环工作、座盖下落过快、离座不自动冲水、泡沫盾不出泡、冲不干净怎么处理？",
+  "a": "说明书未记载。  {\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"说明书未记载。\"}}",
+  "reason": "anyOf"
+ }
+]

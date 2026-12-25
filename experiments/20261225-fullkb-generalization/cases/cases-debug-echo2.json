@@ -1,0 +1,54 @@
+{
+ "cases": [
+  {
+   "id": "E01",
+   "group": "debug",
+   "ask": "AB1036-C介绍一下"
+  },
+  {
+   "id": "E02",
+   "group": "debug",
+   "ask": "1036-C介绍一下"
+  },
+  {
+   "id": "E03",
+   "group": "debug",
+   "ask": "介绍一下AB1036-C产品"
+  },
+  {
+   "id": "E04",
+   "group": "debug",
+   "ask": "AB1036-C怎么样"
+  },
+  {
+   "id": "E05",
+   "group": "debug",
+   "ask": "AB1036-C有什么功能"
+  },
+  {
+   "id": "E06",
+   "group": "debug",
+   "ask": "1036"
+  },
+  {
+   "id": "E07",
+   "group": "debug",
+   "ask": "AB1036-C 的产品介绍"
+  },
+  {
+   "id": "E08",
+   "group": "debug",
+   "ask": "箭牌1036的介绍"
+  },
+  {
+   "id": "E09",
+   "group": "debug",
+   "ask": "1036介绍"
+  },
+  {
+   "id": "E10",
+   "group": "debug",
+   "ask": "AB1036-C是什么"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+200
+{
+ "totalCount": 8,
+ "pageNum": 1,
+ "pageSize": 100,
+ "totalPages": 1,
+ "list": [
+  {
+   "kbId": "kbsmpx80ub5ibva",
+   "name": "安华知识库_全量20261224",
+   "description": "安华全量知识库 v4.6（2026-12-26 凌晨重建）：3 份系列说明书 QA；NiL125 增补坑距+保修复合问答",
+   "status": "READY",
+   "docCount": 3,
+   "readyDocCount": 3,
+   "createTime": "2026-12-24 22:02:56",
+   "updateTime": "2026-12-25 02:17:48"
+  },
+  {
+   "kbId": "kbsmpwt0h6ujmzc",
+   "name": "法恩莎知识库_全量20261224",
+   "description": "法恩莎全量知识库 v4.6（2026-12-26 凌晨重建）：6 份系列说明书 QA；FLM0814S 题干补简称别名 FLM0814",
+   "status": "READY",
+   "docCount": 6,
+   "readyDocCount": 6,
+   "createTime": "2026-12-24 21:44:14",
+   "updateTime": "2026-12-25 02:19:22"
+  },
+  {
+   "kbId": "kbsmpwszbbrb2rp",
+   "name": "箭牌知识库_全量20261224",
+   "description": "箭牌全量知识库 v4.6（2026-12-26 凌晨重建）：说明书 QA 8 份 + 产品推介 1 份（1,814 张 QA 卡；竞品对比页 compare 化、竞品矩阵上市时间整行删除、AKB1317 NFC 独立问答、AKB1357 便捷卖点补小程序问法、产品档案卡补上市时间）",
+   "status": "READY",
+   "docCount": 9,
+   "readyDocCount": 9,
+   "createTime": "2026-12-24 21:44:11",
+   "updateTime": "2026-12-25 02:18:43"
+  },
+  {
+   "kbId": "kbsmprb3w408mka",
+   "name": "QA清洗测试6_箭牌推介v41_20261224",
+   "description": "泛化实验 v47 原型（2026-12-25）：箭牌说明书 QA 8 份 + 产品推介清洗（档案卡/卖点卡补口语问法、去掉「介绍是什么」字样）；实验库，可还原 clean-v41",
+   "status": "READY",
+   "docCount": 9,
+   "readyDocCount": 9,
+   "createTime": "2026-12-24 17:52:40",
+   "updateTime": "2026-12-25 15:36:04"
+  },
+  {
+   "kbId": "kbsjskpekffyrjs",
+   "name": "三款对照知识库",
+   "description": "三款对照知识库 v4.6（2026-12-26 凌晨重建）：去除过期“孔距未记载/不要补305”声明，按三份说明书更新三款尺寸/坑距/座温/保修/全域除菌等对照",
+   "status": "READY",
+   "docCount": 1,
+   "readyDocCount": 1,
+   "createTime": "2026-10-27 14:36:14",
+   "updateTime": "2026-12-25 02:16:58"
+  },
+  {
+   "kbId": "kbsjskp8ssw3nsm",
+   "name": "安华NiL125知识库",
+   "description": "",
+   "status": "READY",
+   "docCount": 1,
+   "readyDocCount": 1,
+   "createTime": "2026-10-27 14:36:01",
+   "updateTime": "2026-10-29 17:32:13"
+  },
+  {
+   "kbId": "kbsjskp328x52t1",
+   "name": "法恩莎FLM0814知识库",
+   "description": "",
+   "status": "READY",
+   "docCount": 1,
+   "readyDocCount": 1,
+   "createTime": "2026-10-27 14:35:49",
+   "updateTime": "2026-10-29 15:45:35"
+  },
+  {
+   "kbId": "kbsj9qdy2ks855c",
+   "name": "箭牌AKB1357知识库",
+   "description": "为箭牌产品提供官方介绍",
+   "status": "READY",
+   "docCount": 1,
+   "readyDocCount": 1,
+   "createTime": "2026-10-10 17:13:50",
+   "updateTime": "2026-10-29 17:32:31"
+  }
+ ]
+}

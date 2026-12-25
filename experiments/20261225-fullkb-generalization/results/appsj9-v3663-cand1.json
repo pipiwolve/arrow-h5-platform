@@ -1,0 +1,1147 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsmpwszbbrb2rp",
+      "kbsmpwt0h6ujmzc",
+      "kbsmpx80ub5ibva",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-25T07:10:22.550Z",
+  "total": 37,
+  "results": [
+    {
+      "id": "G01",
+      "group": "1036-phrasing",
+      "ask": "1036介绍一下",
+      "frames": [
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732103516160",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1036-C的产品视图介绍在推介资料第16页。具体参数和功能请以说明书为准。",
+      "firstAnswerMs": 1814,
+      "ttsBeginMs": 1814,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G02",
+      "group": "1036-phrasing",
+      "ask": "介绍一下1036产品",
+      "frames": [
+        "2103ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732237733888",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2103ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1036-C产品推介资料中未记载该型号的详细视图介绍。\n\n说明书未记载。",
+      "firstAnswerMs": 2103,
+      "ttsBeginMs": 2103,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G03",
+      "group": "1036-phrasing",
+      "ask": "1036是啥产品",
+      "frames": [
+        "1650ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732355174401",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1650ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C是箭牌的智能马桶。它支持自动翻盖、座圈加热和多种清洗模式。具体参数和功能建议查看说明书或咨询客服确认。",
+      "firstAnswerMs": 1650,
+      "ttsBeginMs": 1650,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G04",
+      "group": "1036-phrasing",
+      "ask": "1036是啥产品",
+      "frames": [
+        "1822ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732489392128",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1822ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1036通常指型号AB1036-C的智能马桶。如果您指的是其他系列，请告诉我完整名称。",
+      "firstAnswerMs": 1823,
+      "ttsBeginMs": 1822,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G05",
+      "group": "1036-phrasing",
+      "ask": "1036是什么",
+      "frames": [
+        "2253ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732673941504",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2253ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1036是箭牌轻智能座便器AB1036-C系列的简称，该型号于2025年3月31日上市。它采用双泵涡轮增压技术，具备强劲冲刷功能。",
+      "firstAnswerMs": 2253,
+      "ttsBeginMs": 2253,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G06",
+      "group": "1036-phrasing",
+      "ask": "AB1036-C是什么产品",
+      "frames": [
+        "1772ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732791382017",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1772ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C是箭牌轻智能座便器。它采用双泵涡轮增压技术，无惧水压限制，强劲冲刷。主销型号为AB1036-CM和AB1036-CL。",
+      "firstAnswerMs": 1772,
+      "ttsBeginMs": 1772,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G07",
+      "group": "1036-phrasing",
+      "ask": "AB1036-C介绍一下",
+      "frames": [
+        "2122ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166732925599744",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2122ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C是箭牌轻智能座便器，主打双泵涡轮增压技术，无惧水压。它于2025年3月31日上市，提供AB1036-CM和AB1036-CL两个主销型号。",
+      "firstAnswerMs": 2122,
+      "ttsBeginMs": 2122,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G08",
+      "group": "1036-phrasing",
+      "ask": "介绍一下AB1036-C",
+      "frames": [
+        "1831ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733059817472",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1831ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C是箭牌轻智能座便器，主打双泵涡轮增压技术，无惧水压也能强劲冲刷。该系列包含AB1036-CM和AB1036-CL两个主销型号，于2025年3月31日上市。",
+      "firstAnswerMs": 2826,
+      "ttsBeginMs": 1831,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G09",
+      "group": "1036-phrasing",
+      "ask": "箭牌1036是什么产品",
+      "frames": [
+        "1784ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733194035200",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1784ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌1036通常指轻智能座便器系列，主销型号包括AB1036-SCM和AB1036-SCL。该系列于2025年3月31日上市，主打双泵涡轮增压技术，无惧水压。",
+      "firstAnswerMs": 1784,
+      "ttsBeginMs": 1784,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G10",
+      "group": "1036-phrasing",
+      "ask": "1036-C是什么产品",
+      "frames": [
+        "1894ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733311475712",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1894ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1036-C是箭牌轻智能座便器，主销型号为AB1036-CM和AB1036-CL。它于2025年3月31日上市，采用双泵涡轮增压技术，无惧低压冲刷。",
+      "firstAnswerMs": 1894,
+      "ttsBeginMs": 1894,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G11",
+      "group": "1036-phrasing",
+      "ask": "1036的卖点是什么",
+      "frames": [
+        "1918ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733428916225",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1918ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1036-SC的核心卖点包括脚感冲水、离座智感冲水，以及座圈加热、柔和夜灯、氛围灯光等舒适功能，还有乐易控便捷操作和SIAA抗菌座圈等洁净特性。",
+      "firstAnswerMs": 1918,
+      "ttsBeginMs": 1918,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G12",
+      "group": "1036-phrasing",
+      "ask": "1036什么时候上市的",
+      "frames": [
+        "1976ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733546356736",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1976ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1036-C（轻智能座便器）于2025年3月31日上市推介。",
+      "firstAnswerMs": 1976,
+      "ttsBeginMs": 1976,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G13",
+      "group": "1036-phrasing",
+      "ask": "1036有啥功能",
+      "frames": [
+        "1647ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733680574464",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1647ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C 支持自动翻盖、智能冲水、座温调节、清洗模式切换及夜灯照明。具体参数以说明书为准。",
+      "firstAnswerMs": 1648,
+      "ttsBeginMs": 1647,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G14",
+      "group": "1036-phrasing",
+      "ask": "1036怎么样",
+      "frames": [
+        "2045ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733798014976",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2045ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C支持360°漩冲和双泵增压，无惧老旧小区水压。该系列所有门店出样一款。",
+      "firstAnswerMs": 2045,
+      "ttsBeginMs": 2045,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G15",
+      "group": "1036-phrasing",
+      "ask": "AB1036C是什么",
+      "frames": [
+        "1800ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166733932232704",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1800ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C是箭牌轻智能座便器系列，包含AB1036-CM和AB1036-CL两个型号。",
+      "firstAnswerMs": 1800,
+      "ttsBeginMs": 1800,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G16",
+      "group": "other-models",
+      "ask": "AKB1357介绍一下",
+      "frames": [
+        "2074ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734049673216",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2074ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357（P70）于2026年8月25日上市，以「极简侘寂，回归本真」为设计理念，融合美学与功能。其弧形轮廓与直角边缘形成平衡，实现视觉轻盈与稳定，适配多种现代卫浴风格。",
+      "firstAnswerMs": 2074,
+      "ttsBeginMs": 2074,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G17",
+      "group": "other-models",
+      "ask": "介绍一下AKB1357",
+      "frames": [
+        "2010ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734167113728",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2010ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357（P70）于2026年8月25日上市。它以“极简侘寂，回归本真”为设计理念，摒弃冗余装饰，将美学与功能融合。产品采用流畅的弧形轮廓与利落的直角边缘平衡设计，无外露按键与管线。",
+      "firstAnswerMs": 3076,
+      "ttsBeginMs": 2010,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G18",
+      "group": "other-models",
+      "ask": "AKB1357是啥产品",
+      "frames": [
+        "2067ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734301331456",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2067ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1357是箭牌P70系列智能马桶。它支持大小冲、灵动智慧冲，座温、水温、烘干温度均可五档调节。",
+      "firstAnswerMs": 2067,
+      "ttsBeginMs": 2067,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G19",
+      "group": "other-models",
+      "ask": "AKB1357是什么",
+      "frames": [
+        "2460ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734418771968",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2460ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1357（P70）是箭牌的一款智能坐便器。它以“极简侘寂，回归本真”为设计理念，将美学与功能融合，传递出静谧、克制的生活态度。该产品于2026年8月25日上市推介。",
+      "firstAnswerMs": 2460,
+      "ttsBeginMs": 2460,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G20",
+      "group": "other-models",
+      "ask": "1357是什么产品",
+      "frames": [
+        "1857ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734552989696",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1857ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1357指的是AKB1357系列智能坐便器，属于箭牌高端大尺寸主销型产品。其标准价格为11110元，建议成交价为8999元。",
+      "firstAnswerMs": 1857,
+      "ttsBeginMs": 1857,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G21",
+      "group": "other-models",
+      "ask": "P70是什么产品",
+      "frames": [
+        "2139ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734670430208",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2139ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "P70 是箭牌 AKB1357 智能坐便器，核心卖点是行业首发净雾盾，一键开启雾化除菌。",
+      "firstAnswerMs": 2147,
+      "ttsBeginMs": 2139,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G22",
+      "group": "other-models",
+      "ask": "P70介绍一下",
+      "frames": [
+        "2104ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734804647936",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2104ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357（P70）主打喷枪自洁功能，拥有安睡零感冲水和U全包无棱内壁设计。它支持小程序和APP操作，具备淡紫色追光灯效及多种除菌功能。",
+      "firstAnswerMs": 2104,
+      "ttsBeginMs": 2104,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G23",
+      "group": "other-models",
+      "ask": "法恩莎FLM0814介绍一下",
+      "frames": [
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166734922088449",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "法恩莎FLM0814S是轻智能坐便器，说明书封面标注的完整型号为FLM0814S-QL或FLM0814S-QM。该系列产品已通过ISO9001:2015国际质量管理体系认证。",
+      "firstAnswerMs": 2872,
+      "ttsBeginMs": 1863,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G24",
+      "group": "other-models",
+      "ask": "FLM0814是啥产品",
+      "frames": [
+        "1906ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735056306176",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1906ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "FLM0814S-Q 是法恩莎轻智能坐便器。完整型号为 FLM0814S-QL 或 FLM0814S-QM，两者共用同一份说明书。",
+      "firstAnswerMs": 1906,
+      "ttsBeginMs": 1906,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G25",
+      "group": "other-models",
+      "ask": "安华NiL125介绍一下",
+      "frames": [
+        "1897ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735173746688",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1897ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "安华NiL125是安华智能坐便器，说明书封面标注NiL125L / NiL125M系列，两个型号共用同一份《智能坐便器安装使用说明书》。手册所述产品材质、工艺、功能特性等可能因生产工艺改进或产品更新换代与实际产品有区别，以新版手册为准。",
+      "firstAnswerMs": 2901,
+      "ttsBeginMs": 1897,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G26",
+      "group": "other-models",
+      "ask": "NiL125是什么产品",
+      "frames": [
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735324741632",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "NiL125是安华智能坐便器。说明书封面标注NiL125L / NiL125M系列，两个型号共用同一份《智能坐便器安装使用说明书》。",
+      "firstAnswerMs": 1863,
+      "ttsBeginMs": 1863,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G27",
+      "group": "other-models",
+      "ask": "AKB1325-P介绍一下",
+      "frames": [
+        "2098ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735442182144",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2098ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1325-P的核心卖点是全链路洁净、高速烘干2.0和智能交互。它具备多档距离微波感应翻盖、脚感翻盖翻圈以及灵动智慧冲等功能。",
+      "firstAnswerMs": 2107,
+      "ttsBeginMs": 2098,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G28",
+      "group": "other-models",
+      "ask": "1325介绍一下",
+      "frames": [
+        "1720ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735559622656",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1720ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "型号1325的详细信息未在说明书中记载。",
+      "firstAnswerMs": 1731,
+      "ttsBeginMs": 1720,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G29",
+      "group": "kb-general",
+      "ask": "箭牌智能马桶怎么保养",
+      "frames": [
+        "1883ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735677063168",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1883ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌智能马桶建议定期用软布和中性清洁剂擦拭，避免使用强酸强碱或钢丝球。具体保养细节请查阅说明书，若需了解特定型号（如AB1036-SC、AKX1003-A等）的保养要求，请告知型号。",
+      "firstAnswerMs": 2891,
+      "ttsBeginMs": 1883,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G30",
+      "group": "kb-general",
+      "ask": "智能马桶怎么清洁",
+      "frames": [
+        "1889ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735811280896",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1889ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "离座状态下按下遥控器\"智慧清洁\"键，或在小程序点击“智慧清洁”，马桶会执行喷枪清洗、喷头杀菌并启动泡沫盾。过程中如需退出，可短按侧面冲水键或再次按下遥控/小程序的清洁键。",
+      "firstAnswerMs": 1889,
+      "ttsBeginMs": 1889,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G31",
+      "group": "kb-general",
+      "ask": "箭牌马桶保修多久",
+      "frames": [
+        "1956ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166735928721408",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1956ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌马桶整机保修期限为六年，自销售之日起计。耗材类不保修，如电池、滤芯等。售后可联系当地授权经销商或致电客服热线 400-8301831。",
+      "firstAnswerMs": 1956,
+      "ttsBeginMs": 1956,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "G32",
+      "group": "kb-general",
+      "ask": "箭牌客服电话多少",
+      "frames": [
+        "1920ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166736062939136",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1920ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "可致电箭牌卫浴客服热线 400-8301831。",
+      "firstAnswerMs": 1921,
+      "ttsBeginMs": 1920,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "C01",
+      "group": "control",
+      "ask": "打开主卫浴霸暖风",
+      "frames": [
+        "1662ms [F]:{\"session_id\":\"1798182589819\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"warm_air\\\"},{\\\"value\\\":\\\"on\\\"}]}\",\"query\":\"打开主卫浴霸暖风\"}",
+        "2363ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1662,
+          "raw": "[F]:{\"session_id\":\"1798182589819\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"warm_air\\\"},{\\\"value\\\":\\\"on\\\"}]}\",\"query\":\"打开主卫浴霸暖风\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1662,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "action": "warm_air"
+            },
+            {
+              "value": "on"
+            }
+          ],
+          "query": "打开主卫浴霸暖风"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3166736180379648",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2363ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2368,
+      "ttsBeginMs": 2363,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "C02",
+      "group": "control",
+      "ask": "把主卫马桶座温调到5档",
+      "frames": [
+        "1624ms [F]:{\"session_id\":\"1798182597243\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"seat_heat\\\"},{\\\"value\\\":\\\"5\\\"}]}\",\"query\":\"把主卫马桶座温调到5档\"}",
+        "2402ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1624,
+          "raw": "[F]:{\"session_id\":\"1798182597243\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"seat_heat\\\"},{\\\"value\\\":\\\"5\\\"}]}\",\"query\":\"把主卫马桶座温调到5档\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1624,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "action": "seat_heat"
+            },
+            {
+              "value": "5"
+            }
+          ],
+          "query": "把主卫马桶座温调到5档"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3166736314597376",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2402ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2402,
+      "ttsBeginMs": 2402,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "C03",
+      "group": "control",
+      "ask": "打开夜灯",
+      "frames": [
+        "1708ms [F]:{\"session_id\":\"1798182604674\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"night_light\\\"},{\\\"value\\\":\\\"on\\\"}]}\",\"query\":\"打开夜灯\"}",
+        "2466ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1708,
+          "raw": "[F]:{\"session_id\":\"1798182604674\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"night_light\\\"},{\\\"value\\\":\\\"on\\\"}]}\",\"query\":\"打开夜灯\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1708,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "action": "night_light"
+            },
+            {
+              "value": "on"
+            }
+          ],
+          "query": "打开夜灯"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3166736432037889",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2466ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2466,
+      "ttsBeginMs": 2466,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "C04",
+      "group": "control",
+      "ask": "把马桶水温调到45度",
+      "frames": [
+        "1483ms [F]:{\"session_id\":\"1798182612206\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"bath_temp\\\"},{\\\"value\\\":\\\"45\\\"}]}\",\"query\":\"把马桶水温调到45度\"}",
+        "2151ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [
+        {
+          "at": 1483,
+          "raw": "[F]:{\"session_id\":\"1798182612206\",\"content\":\"{\\\"function_name\\\":\\\"control_device\\\",\\\"parameter_list\\\":[{\\\"action\\\":\\\"bath_temp\\\"},{\\\"value\\\":\\\"45\\\"}]}\",\"query\":\"把马桶水温调到45度\"}"
+        }
+      ],
+      "functionCalls": [
+        {
+          "at": 1483,
+          "name": "control_device",
+          "parameter_list": [
+            {
+              "action": "bath_temp"
+            },
+            {
+              "value": "45"
+            }
+          ],
+          "query": "把马桶水温调到45度"
+        }
+      ],
+      "events": [
+        "[E]:[AGENTID]:3166736566255616",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2151ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "已提交设备控制请求，等待后端处理。",
+      "firstAnswerMs": 2156,
+      "ttsBeginMs": 2151,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "C05",
+      "group": "control",
+      "ask": "主卫马桶不冲水了要报修",
+      "frames": [
+        "1699ms [E]:[TAG_MSG]:{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"主卫马桶不冲水了，需要报修。\"}}",
+        "1756ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"主卫马桶不冲水了，需要报修。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166736683696129",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1756ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "主卫马桶不冲水了，需要报修。\n{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"主卫马桶不冲水了，需要报修。\"}}",
+      "firstAnswerMs": 1756,
+      "ttsBeginMs": 1756,
+      "tagMs": 1699,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "主卫马桶不冲水了，需要报修。"
+          }
+        }
+      ]
+    }
+  ]
+}

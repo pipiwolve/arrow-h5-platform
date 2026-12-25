@@ -1,0 +1,160 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsmpwszbbrb2rp",
+      "kbsmpwt0h6ujmzc",
+      "kbsmpx80ub5ibva",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-25T07:04:07.967Z",
+  "total": 5,
+  "results": [
+    {
+      "id": "D01",
+      "group": "debug",
+      "ask": "1036介绍一下",
+      "frames": [
+        "1785ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166729855369217",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1785ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1039-P（i30） 的「产品视图」介绍是什么？\nA：箭牌AB1039-P（i30）产品推介资料（第16页）：i30产品视图。",
+      "firstAnswerMs": 2765,
+      "ttsBeginMs": 1785,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D02",
+      "group": "debug",
+      "ask": "1036是什么",
+      "frames": [
+        "1669ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166729989586944",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1669ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1036-C 是什么产品？\nA：箭牌轻智能座便器。主销型号：AB1036-CM / AB1036-CL。上市通知：双泵涡轮增压，双倍动能，无惧低压，强劲冲刷。上市时间：2025年3月31日。\n\nQ：AB1036-C 是什么时候上市的？上市时间是多少？\nA：箭牌AB1036-C（轻智能座便器）于2025年3月31日上市推介（上市时间：2025年3月31日）。",
+      "firstAnswerMs": 2652,
+      "ttsBeginMs": 1669,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D03",
+      "group": "debug",
+      "ask": "1036有啥功能",
+      "frames": [
+        "1706ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166730123804674",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1706ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "#家里已接入的设备\n主卫马桶（坐便器，在线，卫生间）、主卫浴霸（浴霸，在线，卫生间）、XL智能镜柜（镜柜，离线，卫生间）\n###'系统设定'\n{\n    \"日期时间\": \"2026年12月25日 15时03分 星期五\",\n    \"地点\": \"\"\n}",
+      "firstAnswerMs": 2713,
+      "ttsBeginMs": 1706,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D04",
+      "group": "debug",
+      "ask": "1325介绍一下",
+      "frames": [
+        "1743ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166730258022400",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1743ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "家里已接入的设备\n主卫马桶（坐便器，在线，卫生间）、主卫浴霸（浴霸，在线，卫生间）、XL智能镜柜（镜柜，离线，卫生间）\n###'系统设定'\n{\n    \"日期时间\": \"2026年12月25日 15时03分 星期五\",\n    \"地点\": \"\"\n}",
+      "firstAnswerMs": 2713,
+      "ttsBeginMs": 1743,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D05",
+      "group": "debug",
+      "ask": "介绍一下1036产品",
+      "frames": [
+        "1569ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166730392240128",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1569ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1039-P（i30） 的「产品视图」介绍是什么？\nA：箭牌AB1039-P（i30）产品推介资料（第16页）：i30产品视图。",
+      "firstAnswerMs": 2569,
+      "ttsBeginMs": 1569,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

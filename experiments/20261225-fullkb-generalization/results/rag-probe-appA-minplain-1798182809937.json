@@ -1,0 +1,183 @@
+{
+  "tag": "appA-minplain",
+  "appid": "appsk93a6bsmq4u",
+  "mode": "temp",
+  "rag": true,
+  "ragCfg": [
+    {
+      "id": "productKb",
+      "kbIds": [
+        "kbsmpwszbbrb2rp",
+        "kbsmpwt0h6ujmzc",
+        "kbsmpx80ub5ibva",
+        "kbsjskpekffyrjs"
+      ],
+      "recall": {
+        "topK": 3
+      }
+    }
+  ],
+  "cfgRawBytes": 2158,
+  "urlLen": 4932,
+  "at": "2026-12-25T07:14:54.532Z",
+  "count": 13,
+  "firstMsP50": 1715,
+  "results": [
+    {
+      "id": "G01",
+      "group": "1036-phrasing",
+      "say": "1036介绍一下",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1926,
+      "doneMs": 6626,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G02",
+      "group": "1036-phrasing",
+      "say": "介绍一下1036产品",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1954,
+      "doneMs": 6744,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G03",
+      "group": "1036-phrasing",
+      "say": "1036是啥产品",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1715,
+      "doneMs": 6635,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G04",
+      "group": "1036-phrasing",
+      "say": "1036是啥产品",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1842,
+      "doneMs": 6540,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G05",
+      "group": "1036-phrasing",
+      "say": "1036是什么",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1707,
+      "doneMs": 6588,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G06",
+      "group": "1036-phrasing",
+      "say": "AB1036-C是什么产品",
+      "a": "AB1036-C是箭牌轻智能座便器，主打双泵涡轮增压技术，无惧低压强劲冲刷。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1844,
+      "doneMs": 6527,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G07",
+      "group": "1036-phrasing",
+      "say": "AB1036-C介绍一下",
+      "a": "AB1036-C是箭牌轻智能座便器，主打双泵涡轮增压技术，无惧低压强劲冲刷。它采用360°漩冲设计，能全方位冲洗内壁，细物冲得更干净。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1831,
+      "doneMs": 6635,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G13",
+      "group": "1036-phrasing",
+      "say": "1036有啥功能",
+      "a": "1036 主打双泵涡轮增压技术，无惧低压强劲冲刷；采用 360°漩冲设计，全方位冲洗内壁。说明书未记载更多具体功能细节。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1598,
+      "doneMs": 6259,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G14",
+      "group": "1036-phrasing",
+      "say": "1036怎么样",
+      "a": "AB1036-C 采用双泵涡轮增压，无惧老旧或高楼层水压不足；拥有 360°漩冲和 G3 管道，排污顺畅不返流。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1660,
+      "doneMs": 6412,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G15",
+      "group": "1036-phrasing",
+      "say": "AB1036C是什么",
+      "a": "AB1036-C 是箭牌主推的轻智能座便器，有 CM 和 CL 两种型号供选择。它具备双泵增压、无水箱冲水以及 360°漩冲等强劲功能。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1729,
+      "doneMs": 6427,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G28",
+      "group": "other-models",
+      "say": "1325介绍一下",
+      "a": "说明书未记载。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1616,
+      "doneMs": 6398,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G29",
+      "group": "kb-general",
+      "say": "箭牌智能马桶怎么保养",
+      "a": "建议定期用软布擦拭陶瓷表面，避免使用强酸强碱清洁剂；具体保养细节请参考说明书或咨询客服。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1571,
+      "doneMs": 6371,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G30",
+      "group": "kb-general",
+      "say": "智能马桶怎么清洁",
+      "a": "您可以离座后按下遥控器“智慧清洁”键，马桶会自动清洗喷枪、杀菌并启动泡沫盾；过程中如需退出，短按侧面冲水键或再次按下该键即可。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1658,
+      "doneMs": 6375,
+      "timedOut": false,
+      "note": "silence"
+    }
+  ]
+}

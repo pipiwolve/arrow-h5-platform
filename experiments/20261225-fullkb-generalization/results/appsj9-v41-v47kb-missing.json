@@ -1,0 +1,5525 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsmprb3w408mka",
+      "kbsmpwt0h6ujmzc",
+      "kbsmpx80ub5ibva",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 3,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-25T08:31:58.047Z",
+  "total": 196,
+  "results": [
+    {
+      "id": "V4-0072",
+      "group": "pitch-date",
+      "ask": "AKB1101-U 是什么时候上市的？",
+      "frames": [
+        "1904ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166795899535360",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1904ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1101-U（智能坐便器）于2025年3月31日上市推介。",
+      "firstAnswerMs": 1906,
+      "ttsBeginMs": 1904,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0073",
+      "group": "pitch-date",
+      "ask": "AKB1197-U5 是什么时候上市的？",
+      "frames": [
+        "1918ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796016975872",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1918ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1197-U5智能座便器于2025年4月7日上市。",
+      "firstAnswerMs": 1918,
+      "ttsBeginMs": 1918,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0074",
+      "group": "pitch-date",
+      "ask": "AKX1003-A 是什么时候上市的？",
+      "frames": [
+        "1971ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796134416384",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1971ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKX1003-A智能座便器于2025年5月25日上市。",
+      "firstAnswerMs": 1975,
+      "ttsBeginMs": 1971,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0075",
+      "group": "pitch-date",
+      "ask": "AX1233-S 是什么时候上市的？",
+      "frames": [
+        "1933ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796242812928",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1933ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AX1233-S于2025年5月25日上市推介。",
+      "firstAnswerMs": 1933,
+      "ttsBeginMs": 1933,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0076",
+      "group": "pitch-date",
+      "ask": "AX1236 是什么时候上市的？",
+      "frames": [
+        "1828ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796369297408",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1828ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AX1236于2025年5月25日上市。",
+      "firstAnswerMs": 1828,
+      "ttsBeginMs": 1828,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0077",
+      "group": "pitch-date",
+      "ask": "AKB1317-P 是什么时候上市的？",
+      "frames": [
+        "1970ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796460916736",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1970ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1317-P于2025年5月20日上市推介。",
+      "firstAnswerMs": 1973,
+      "ttsBeginMs": 1970,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0078",
+      "group": "pitch-date",
+      "ask": "AKB1326 是什么时候上市的？",
+      "frames": [
+        "2197ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796587401217",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2197ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1326（P20）于2025年3月28日上市推介。",
+      "firstAnswerMs": 2197,
+      "ttsBeginMs": 2197,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0079",
+      "group": "pitch-date",
+      "ask": "AFK7111-S 是什么时候上市的？",
+      "frames": [
+        "2751ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796712574976",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2751ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2751,
+      "ttsBeginMs": 2751,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0080",
+      "group": "pitch-date",
+      "ask": "AF6023-S 是什么时候上市的？",
+      "frames": [
+        "2299ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166796855836673",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2299ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6023-S（轻智能坐便器）于2026年1月7日上市推介。",
+      "firstAnswerMs": 2299,
+      "ttsBeginMs": 2299,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0081",
+      "group": "pitch-date",
+      "ask": "AF6030-S 是什么时候上市的？",
+      "frames": [
+        "2052ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797040386048",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2052ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6030-S（轻智能座便器）于2025年7月14日上市推介。",
+      "firstAnswerMs": 2059,
+      "ttsBeginMs": 2052,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0082",
+      "group": "pitch-date",
+      "ask": "AF6030 是什么时候上市的？",
+      "frames": [
+        "1908ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797147471872",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1908ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6030（轻智能座便器）于2025年7月14日上市推介。",
+      "firstAnswerMs": 1913,
+      "ttsBeginMs": 1908,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0083",
+      "group": "pitch-date",
+      "ask": "AFK7132-P 是什么时候上市的？",
+      "frames": [
+        "1908ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797281689600",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1908ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7132-P于2026年8月13日上市。",
+      "firstAnswerMs": 1910,
+      "ttsBeginMs": 1908,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0084",
+      "group": "pitch-date",
+      "ask": "AF6025-A 是什么时候上市的？",
+      "frames": [
+        "1810ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797399130113",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1810ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6025-A于2026年8月19日上市推介。",
+      "firstAnswerMs": 1814,
+      "ttsBeginMs": 1810,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0085",
+      "group": "pitch-date",
+      "ask": "AKB1052-PH 是什么时候上市的？",
+      "frames": [
+        "2018ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797526925312",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2018ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-PH（智能座便器）于2025年8月2日上市推介。",
+      "firstAnswerMs": 2018,
+      "ttsBeginMs": 2018,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0086",
+      "group": "pitch-date",
+      "ask": "AKB1052-SH 是什么时候上市的？",
+      "frames": [
+        "2306ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797644365824",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2306ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-SH于2025年8月2日上市。",
+      "firstAnswerMs": 2308,
+      "ttsBeginMs": 2306,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0087",
+      "group": "pitch-date",
+      "ask": "AFK7131-S 是什么时候上市的？",
+      "frames": [
+        "1605ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797752762371",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1605ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载该型号上市时间。",
+      "firstAnswerMs": 1610,
+      "ttsBeginMs": 1605,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0088",
+      "group": "pitch-date",
+      "ask": "AKB1131-S 是什么时候上市的？",
+      "frames": [
+        "1952ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166797879246849",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1952ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1131-S（A10）于2026年8月13日上市。",
+      "firstAnswerMs": 1956,
+      "ttsBeginMs": 1952,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0089",
+      "group": "pitch-date",
+      "ask": "AKB1051-UH 是什么时候上市的？",
+      "frames": [
+        "2072ms [E]:[TTS_BEGIN_SPEAKING]",
+        "2098ms [E]:[TAG_MSG]:{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"箭牌AKB1051-UH（H1）于2026年4月11日上市。\"}}"
+      ],
+      "tags": [
+        "[E]:[TAG_MSG]:{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"箭牌AKB1051-UH（H1）于2026年4月11日上市。\"}}"
+      ],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798004420609",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2072ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1051-UH（H1）于2026年4月11日上市。\n\n{\"XCUSTOM\":{\"type\":\"deviceRepair\",\"message\":\"箭牌AKB1051-UH（H1）于2026年4月11日上市。\"}}",
+      "firstAnswerMs": 2072,
+      "ttsBeginMs": 2072,
+      "tagMs": 2098,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA",
+      "tagParsed": [
+        {
+          "XCUSTOM": {
+            "type": "deviceRepair",
+            "message": "箭牌AKB1051-UH（H1）于2026年4月11日上市。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V4-0090",
+      "group": "pitch-date",
+      "ask": "AKB1325-P 是什么时候上市的？",
+      "frames": [
+        "1765ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798121861121",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1765ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1765,
+      "ttsBeginMs": 1765,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0091",
+      "group": "pitch-date",
+      "ask": "AKB1122-S 是什么时候上市的？",
+      "frames": [
+        "1678ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798239301632",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1678ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1680,
+      "ttsBeginMs": 1678,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0092",
+      "group": "pitch-date",
+      "ask": "AKB1122 是什么时候上市的？",
+      "frames": [
+        "1683ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798356742144",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1683ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1122（A20，智能坐便器）于2026年3月21日上市推介。",
+      "firstAnswerMs": 1683,
+      "ttsBeginMs": 1683,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0093",
+      "group": "pitch-date",
+      "ask": "AKB1335-P 是什么时候上市的？",
+      "frames": [
+        "1895ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798457405442",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1895ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1335-P（D30，智能坐便器）于2026年4月2日上市推介。",
+      "firstAnswerMs": 1897,
+      "ttsBeginMs": 1895,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0094",
+      "group": "pitch-date",
+      "ask": "AKB1132-P 是什么时候上市的？",
+      "frames": [
+        "1873ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798591623169",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1873ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1873,
+      "ttsBeginMs": 1873,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0095",
+      "group": "pitch-date",
+      "ask": "AKB1318-P 是什么时候上市的？",
+      "frames": [
+        "1735ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798707752960",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1735ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1735,
+      "ttsBeginMs": 1735,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0096",
+      "group": "pitch-date",
+      "ask": "AKB1357 是什么时候上市的？",
+      "frames": [
+        "2169ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798852325376",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2169ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357（P70）于2026年8月25日上市。",
+      "firstAnswerMs": 2169,
+      "ttsBeginMs": 2169,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0097",
+      "group": "pitch-date",
+      "ask": "AB1032-S 是什么时候上市的？",
+      "frames": [
+        "1586ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166798960721923",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1586ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1586,
+      "ttsBeginMs": 1586,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0098",
+      "group": "pitch-date",
+      "ask": "AKB1315-PY 是什么时候上市的？",
+      "frames": [
+        "1947ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799087206401",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1947ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1315-PY 建议于 2025 年下半年供零售与下沉渠道销售。待新品 AKB1325-P 上市销售爬坡稳定后，AKB1315-PY 专供下沉渠道销售。",
+      "firstAnswerMs": 1947,
+      "ttsBeginMs": 1947,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0099",
+      "group": "pitch-date",
+      "ask": "AKB1106-SY 是什么时候上市的？",
+      "frames": [
+        "1663ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799195602946",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1663ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1106-SY于2025年8月16日上市。",
+      "firstAnswerMs": 1666,
+      "ttsBeginMs": 1663,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0100",
+      "group": "pitch-date",
+      "ask": "AKB1106-Y 是什么时候上市的？",
+      "frames": [
+        "1758ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799322087424",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1758ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1106-Y于2025年8月16日上市推介。",
+      "firstAnswerMs": 1758,
+      "ttsBeginMs": 1758,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0101",
+      "group": "pitch-date",
+      "ask": "AKB1332-P 是什么时候上市的？",
+      "frames": [
+        "1880ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799413706753",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1880ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1332-P于2025年11月4日上市。",
+      "firstAnswerMs": 1880,
+      "ttsBeginMs": 1880,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0102",
+      "group": "pitch-date",
+      "ask": "AB1030-S 是什么时候上市的？",
+      "frames": [
+        "2118ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799529836544",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2118ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1030-S（轻智能座便器）于2025年7月12日上市推介。",
+      "firstAnswerMs": 2121,
+      "ttsBeginMs": 2118,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0103",
+      "group": "pitch-date",
+      "ask": "AB1030-U 是什么时候上市的？",
+      "frames": [
+        "1746ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799657631746",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1746ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1030-U于2025年7月12日上市。",
+      "firstAnswerMs": 1746,
+      "ttsBeginMs": 1746,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0104",
+      "group": "pitch-date",
+      "ask": "AB1035-AY 是什么时候上市的？",
+      "frames": [
+        "1995ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799766028288",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1995ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1035-AY（轻智能座便器）于2025年7月11日上市推介。",
+      "firstAnswerMs": 1995,
+      "ttsBeginMs": 1995,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0105",
+      "group": "pitch-date",
+      "ask": "AB1035-PY 是什么时候上市的？",
+      "frames": [
+        "1886ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799882158082",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1886ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1035-PY（轻智能座便器）于2025年7月11日上市推介。",
+      "firstAnswerMs": 1886,
+      "ttsBeginMs": 1886,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0106",
+      "group": "pitch-date",
+      "ask": "AB1037-S 是什么时候上市的？",
+      "frames": [
+        "1444ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166799999598594",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1444ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1444,
+      "ttsBeginMs": 1444,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0107",
+      "group": "pitch-date",
+      "ask": "AB1038 是什么时候上市的？",
+      "frames": [
+        "2465ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800100261890",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2465ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2465,
+      "ttsBeginMs": 2465,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0108",
+      "group": "pitch-date",
+      "ask": "AB1039-P 是什么时候上市的？",
+      "frames": [
+        "1584ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800234479616",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1584ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载AB1039-P的上市时间。",
+      "firstAnswerMs": 1586,
+      "ttsBeginMs": 1584,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0109",
+      "group": "pitch-price",
+      "ask": "AB1036-C 的建议成交价是多少？",
+      "frames": [
+        "1780ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800345497601",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1780ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C的建议成交价是2799元。",
+      "firstAnswerMs": 1780,
+      "ttsBeginMs": 1780,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0110",
+      "group": "pitch-price",
+      "ask": "AB1036-C 的到岸价是多少？",
+      "frames": [
+        "2063ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800453894145",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2063ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1036-C的到岸价是4091元。",
+      "firstAnswerMs": 2063,
+      "ttsBeginMs": 2063,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0111",
+      "group": "pitch-price",
+      "ask": "AB1036-SC 的建议成交价是多少？",
+      "frames": [
+        "2450ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800580378624",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2450ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2452,
+      "ttsBeginMs": 2450,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0112",
+      "group": "pitch-price",
+      "ask": "AB1036-SC 的到岸价是多少？",
+      "frames": [
+        "2509ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800705552384",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2509ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2509,
+      "ttsBeginMs": 2509,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0113",
+      "group": "pitch-price",
+      "ask": "AF6033-S 的建议成交价是多少？",
+      "frames": [
+        "1799ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800821682177",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1799ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6033-S 的建议成交价是 1599 元。该价格包含运费、安装费及全国联保费用。",
+      "firstAnswerMs": 1799,
+      "ttsBeginMs": 1799,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0114",
+      "group": "pitch-price",
+      "ask": "AF6033-S 的到岸价是多少？",
+      "frames": [
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166800949477377",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6033-S的到岸价是2869元。",
+      "firstAnswerMs": 1958,
+      "ttsBeginMs": 1958,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0115",
+      "group": "pitch-price",
+      "ask": "AFK7106-U2 的建议成交价是多少？",
+      "frames": [
+        "1573ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801056563202",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1573ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1573,
+      "ttsBeginMs": 1573,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0116",
+      "group": "pitch-price",
+      "ask": "AFK7106-U2 的到岸价是多少？",
+      "frames": [
+        "2242ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801157226496",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2242ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7106-U2的到岸价是3619元。",
+      "firstAnswerMs": 2247,
+      "ttsBeginMs": 2242,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0117",
+      "group": "pitch-price",
+      "ask": "AKB1101-U 的建议成交价是多少？",
+      "frames": [
+        "1559ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801274667008",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1559ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1101-U的建议成交价是2599元。",
+      "firstAnswerMs": 1559,
+      "ttsBeginMs": 1559,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0118",
+      "group": "pitch-price",
+      "ask": "AKB1101-U 的到岸价是多少？",
+      "frames": [
+        "1968ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801392107520",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1968ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1101-U的到岸价是4298元。",
+      "firstAnswerMs": 1968,
+      "ttsBeginMs": 1968,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0119",
+      "group": "pitch-price",
+      "ask": "AKB1197-U5 的建议成交价是多少？",
+      "frames": [
+        "2655ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801519902720",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2655ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2657,
+      "ttsBeginMs": 2655,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0120",
+      "group": "pitch-price",
+      "ask": "AKB1197-U5 的到岸价是多少？",
+      "frames": [
+        "2521ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801626988547",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2521ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2521,
+      "ttsBeginMs": 2521,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0121",
+      "group": "pitch-price",
+      "ask": "AKX1003-A 的建议成交价是多少？",
+      "frames": [
+        "1702ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801761206272",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1702ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKX1003-A的建议成交价是3599元。",
+      "firstAnswerMs": 1704,
+      "ttsBeginMs": 1702,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0122",
+      "group": "pitch-price",
+      "ask": "AKX1003-A 的到岸价是多少？",
+      "frames": [
+        "2116ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801878646784",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2116ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKX1003-A的到岸价是5350元。",
+      "firstAnswerMs": 2116,
+      "ttsBeginMs": 2116,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0123",
+      "group": "pitch-price",
+      "ask": "AX1233-S 的建议成交价是多少？",
+      "frames": [
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166801996087296",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AX1233-S的建议成交价是1599元。",
+      "firstAnswerMs": 1751,
+      "ttsBeginMs": 1748,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0124",
+      "group": "pitch-price",
+      "ask": "AX1233-S 的到岸价是多少？",
+      "frames": [
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802113527809",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AX1233-S的到岸价是2799元。\n\nAX1233-S产品推介资料（第6页·产品概况）：料号：27101102000192；型号：AX1233-SM；名称：轻智能座便器；到岸价：2799元；建议成交价：1599元\n料号：27101102000191；型号：AX1233-SL；名称：轻智能座便器；到岸价：2799元；建议成交价：1599元",
+      "firstAnswerMs": 3755,
+      "ttsBeginMs": 1748,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0125",
+      "group": "pitch-price",
+      "ask": "AX1236 的建议成交价是多少？",
+      "frames": [
+        "1325ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802247745536",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1325ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1325,
+      "ttsBeginMs": 1325,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0126",
+      "group": "pitch-price",
+      "ask": "AX1236 的到岸价是多少？",
+      "frames": [
+        "1638ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802365186049",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1638ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AX1236的到岸价是4043元。建议成交价为2799元。",
+      "firstAnswerMs": 1638,
+      "ttsBeginMs": 1638,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0127",
+      "group": "pitch-price",
+      "ask": "AKB1317-P 的建议成交价是多少？",
+      "frames": [
+        "1927ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802476204032",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1927ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1317-P的建议成交价是6999元。",
+      "firstAnswerMs": 1927,
+      "ttsBeginMs": 1927,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0128",
+      "group": "pitch-price",
+      "ask": "AKB1317-P 的到岸价是多少？",
+      "frames": [
+        "1804ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802583289856",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1804ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1317-P的到岸价是9093元。",
+      "firstAnswerMs": 1804,
+      "ttsBeginMs": 1804,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0129",
+      "group": "pitch-price",
+      "ask": "AKB1326 的建议成交价是多少？",
+      "frames": [
+        "1709ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802700730368",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1709ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1326的建议成交价是4599元。",
+      "firstAnswerMs": 1709,
+      "ttsBeginMs": 1709,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0130",
+      "group": "pitch-price",
+      "ask": "AKB1326 的到岸价是多少？",
+      "frames": [
+        "1620ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802818170880",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1620ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1326的到岸价是6662元。",
+      "firstAnswerMs": 1620,
+      "ttsBeginMs": 1620,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0131",
+      "group": "pitch-price",
+      "ask": "AFK7111-S 的建议成交价是多少？",
+      "frames": [
+        "1198ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166802918834176",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "[E]:[VOICE_COMING]",
+        "[Q]:我要你",
+        "1198ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7111-S的建议成交价是2599元。",
+      "firstAnswerMs": 1198,
+      "ttsBeginMs": 1198,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0132",
+      "group": "pitch-price",
+      "ask": "AFK7111-S 的到岸价是多少？",
+      "frames": [
+        "1766ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803063406592",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1766ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7111-S的到岸价是4098元。",
+      "firstAnswerMs": 1766,
+      "ttsBeginMs": 1766,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0133",
+      "group": "pitch-price",
+      "ask": "AF6023-S 的建议成交价是多少？",
+      "frames": [
+        "1606ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803153715202",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1606ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6023-S的建议成交价是1599元。",
+      "firstAnswerMs": 1606,
+      "ttsBeginMs": 1606,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0134",
+      "group": "pitch-price",
+      "ask": "AF6023-S 的到岸价是多少？",
+      "frames": [
+        "1852ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803271155714",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1852ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6023-S的到岸价是2896元。",
+      "firstAnswerMs": 1854,
+      "ttsBeginMs": 1852,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0135",
+      "group": "pitch-price",
+      "ask": "AF6030-S 的建议成交价是多少？",
+      "frames": [
+        "1825ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803389906947",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1825ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6030-S的建议成交价是1799元。",
+      "firstAnswerMs": 1830,
+      "ttsBeginMs": 1825,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0136",
+      "group": "pitch-price",
+      "ask": "AF6030-S 的到岸价是多少？",
+      "frames": [
+        "2111ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803506036736",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2111ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030-S的到岸价是3146元。",
+      "firstAnswerMs": 2111,
+      "ttsBeginMs": 2111,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0137",
+      "group": "pitch-price",
+      "ask": "AF6030 的建议成交价是多少？",
+      "frames": [
+        "1976ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803641565186",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1976ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6030的建议成交价是2799元。",
+      "firstAnswerMs": 1976,
+      "ttsBeginMs": 1976,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0138",
+      "group": "pitch-price",
+      "ask": "AF6030 的到岸价是多少？",
+      "frames": [
+        "1833ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803757694976",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1833ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030 的到岸价是 4110 元。",
+      "firstAnswerMs": 1833,
+      "ttsBeginMs": 1833,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0139",
+      "group": "pitch-price",
+      "ask": "AFK7132-P 的建议成交价是多少？",
+      "frames": [
+        "1885ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803876446208",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1885ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7132-P的建议成交价是3999元。",
+      "firstAnswerMs": 1889,
+      "ttsBeginMs": 1885,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0140",
+      "group": "pitch-price",
+      "ask": "AFK7132-P 的标准价格是多少？",
+      "frames": [
+        "2039ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166803977109504",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2039ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7132-P的标准价格是5370元。",
+      "firstAnswerMs": 2042,
+      "ttsBeginMs": 2039,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0141",
+      "group": "pitch-price",
+      "ask": "AF6025-A 的建议成交价是多少？",
+      "frames": [
+        "1686ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804111327233",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1686ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6025-A的建议成交价是1799元。",
+      "firstAnswerMs": 1688,
+      "ttsBeginMs": 1686,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0142",
+      "group": "pitch-price",
+      "ask": "AF6025-A 的标准价格是多少？",
+      "frames": [
+        "1759ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804228767744",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1759ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AF6025-A的标准价格是2738元。",
+      "firstAnswerMs": 1762,
+      "ttsBeginMs": 1759,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0143",
+      "group": "pitch-price",
+      "ask": "AKB1052-PH 的建议成交价是多少？",
+      "frames": [
+        "1894ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804346208256",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1894ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-PH的建议成交价是5999元。",
+      "firstAnswerMs": 1894,
+      "ttsBeginMs": 1894,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0144",
+      "group": "pitch-price",
+      "ask": "AKB1052-PH 的牌价是多少？",
+      "frames": [
+        "2029ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804446871554",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2029ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-PH的牌价是6870元。建议成交价为5999元。",
+      "firstAnswerMs": 2029,
+      "ttsBeginMs": 2029,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0145",
+      "group": "pitch-price",
+      "ask": "AKB1052-SH 的建议成交价是多少？",
+      "frames": [
+        "1791ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804563001344",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1791ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-SH的建议成交价是3599元。",
+      "firstAnswerMs": 1791,
+      "ttsBeginMs": 1791,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0146",
+      "group": "pitch-price",
+      "ask": "AKB1052-SH 的牌价是多少？",
+      "frames": [
+        "1855ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804680441857",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1855ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-SH的牌价是4822元。建议成交价为3599元。",
+      "firstAnswerMs": 1856,
+      "ttsBeginMs": 1855,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0147",
+      "group": "pitch-price",
+      "ask": "AFK7131-S 的建议成交价是多少？",
+      "frames": [
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804797882368",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7131-S的建议成交价为1999元。",
+      "firstAnswerMs": 1779,
+      "ttsBeginMs": 1779,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0148",
+      "group": "pitch-price",
+      "ask": "AFK7131-S 的标准价格是多少？",
+      "frames": [
+        "1835ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166804916633600",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1835ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7131-S的标准价格是3125元。",
+      "firstAnswerMs": 1835,
+      "ttsBeginMs": 1835,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0149",
+      "group": "pitch-price",
+      "ask": "AKB1131-S 的建议成交价是多少？",
+      "frames": [
+        "2422ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805032763392",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2422ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1131-S（A10）智能坐便器的建议成交价是1999元。",
+      "firstAnswerMs": 2427,
+      "ttsBeginMs": 2422,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0150",
+      "group": "pitch-price",
+      "ask": "AKB1131-S 的标准价格是多少？",
+      "frames": [
+        "2264ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805151514625",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2264ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1131-S（A10）的标准价格是3000元。",
+      "firstAnswerMs": 2264,
+      "ttsBeginMs": 2264,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0151",
+      "group": "pitch-price",
+      "ask": "AKB1051-UH 的建议成交价是多少？",
+      "frames": [
+        "1757ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805268955138",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1757ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1051-UH（H1）的建议成交价是4599元。",
+      "firstAnswerMs": 1758,
+      "ttsBeginMs": 1757,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0152",
+      "group": "pitch-price",
+      "ask": "AKB1051-UH 的牌价是多少？",
+      "frames": [
+        "2006ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805386395648",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2006ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1051-UH的牌价是5988元。",
+      "firstAnswerMs": 2006,
+      "ttsBeginMs": 2006,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0153",
+      "group": "pitch-price",
+      "ask": "AKB1325-P 的建议成交价是多少？",
+      "frames": [
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805503836160",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1325-P的建议成交价是6599元。",
+      "firstAnswerMs": 1958,
+      "ttsBeginMs": 1958,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0154",
+      "group": "pitch-price",
+      "ask": "AKB1325-P 的到岸价是多少？",
+      "frames": [
+        "1838ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805621276672",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1838ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1325-P（P50）的到岸价是8383元。",
+      "firstAnswerMs": 1838,
+      "ttsBeginMs": 1838,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0155",
+      "group": "pitch-price",
+      "ask": "AKB1122-S 的建议成交价是多少？",
+      "frames": [
+        "1660ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805738717186",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1660ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "建议成交价请以料号价格表为准，检索结果中未记载具体数值。",
+      "firstAnswerMs": 1660,
+      "ttsBeginMs": 1660,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0156",
+      "group": "pitch-price",
+      "ask": "AKB1122-S 的到岸价是多少？",
+      "frames": [
+        "1817ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805865201664",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1817ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1122-S 的到岸价是 3672 元。这是产品对比页的内部对比口径，对外建议成交价以料号价格表的「建议成交价」为准。",
+      "firstAnswerMs": 1818,
+      "ttsBeginMs": 1817,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0157",
+      "group": "pitch-price",
+      "ask": "AKB1122 的建议成交价是多少？",
+      "frames": [
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166805982642176",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1122（高配）的建议成交价为3299元，低配款AKB1122-S的建议成交价为1999元。",
+      "firstAnswerMs": 1814,
+      "ttsBeginMs": 1814,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0158",
+      "group": "pitch-price",
+      "ask": "AKB1122 的到岸价是多少？",
+      "frames": [
+        "1704ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806083305474",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1704ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1122的到岸价是4953元。",
+      "firstAnswerMs": 1704,
+      "ttsBeginMs": 1704,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0159",
+      "group": "pitch-price",
+      "ask": "AKB1335-P 的建议成交价是多少？",
+      "frames": [
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806190391296",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1779ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1335-P的建议成交价为9999元。",
+      "firstAnswerMs": 1780,
+      "ttsBeginMs": 1779,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0160",
+      "group": "pitch-price",
+      "ask": "AKB1335-P 的到岸价是多少？",
+      "frames": [
+        "1610ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806309142528",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1610ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1335-P的到岸价是12052元。",
+      "firstAnswerMs": 1614,
+      "ttsBeginMs": 1610,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0161",
+      "group": "pitch-price",
+      "ask": "AKB1132-P 的建议成交价是多少？",
+      "frames": [
+        "1463ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806435627009",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1463ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1463,
+      "ttsBeginMs": 1463,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0162",
+      "group": "pitch-price",
+      "ask": "AKB1132-P 的标准价格是多少？",
+      "frames": [
+        "1733ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806527246336",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1733ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1741,
+      "ttsBeginMs": 1733,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0163",
+      "group": "pitch-price",
+      "ask": "AKB1318-P 的建议成交价是多少？",
+      "frames": [
+        "1413ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806644686851",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1413ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1413,
+      "ttsBeginMs": 1413,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0164",
+      "group": "pitch-price",
+      "ask": "AKB1318-P 的标准价格是多少？",
+      "frames": [
+        "1578ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806762127360",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1578ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1578,
+      "ttsBeginMs": 1578,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0165",
+      "group": "pitch-price",
+      "ask": "AKB1357 的建议成交价是多少？",
+      "frames": [
+        "1738ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806862790656",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1738ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1357（P70）智能坐便器的建议成交价是8999元。",
+      "firstAnswerMs": 1738,
+      "ttsBeginMs": 1738,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0166",
+      "group": "pitch-price",
+      "ask": "AKB1357 的标准价格是多少？",
+      "frames": [
+        "1933ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166806980231168",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1933ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1357的标准价格是11110元。",
+      "firstAnswerMs": 1933,
+      "ttsBeginMs": 1933,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0167",
+      "group": "pitch-price",
+      "ask": "AB1032-S 的建议成交价是多少？",
+      "frames": [
+        "1522ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807096360960",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1522ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1522,
+      "ttsBeginMs": 1522,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0168",
+      "group": "pitch-price",
+      "ask": "AB1032-S 的到岸价是多少？",
+      "frames": [
+        "748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807213801472",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "[E]:[VOICE_COMING]",
+        "[Q]:周杰伦",
+        "748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 748,
+      "ttsBeginMs": 748,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0169",
+      "group": "pitch-price",
+      "ask": "AKB1315-PY 的建议成交价是多少？",
+      "frames": [
+        "1992ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807298998274",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1992ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1315-PY智能座便器的建议成交价是5999元。该价格适用于零售与下沉渠道销售。",
+      "firstAnswerMs": 1995,
+      "ttsBeginMs": 1992,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0170",
+      "group": "pitch-price",
+      "ask": "AKB1315-PY 的到岸价是多少？",
+      "frames": [
+        "1722ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807425482752",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1722ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1315-PY的到岸价是7945元。",
+      "firstAnswerMs": 1723,
+      "ttsBeginMs": 1722,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0171",
+      "group": "pitch-price",
+      "ask": "AKB1106-SY 的建议成交价是多少？",
+      "frames": [
+        "1872ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807542923265",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1872ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-SY的建议成交价是3299元。",
+      "firstAnswerMs": 1872,
+      "ttsBeginMs": 1872,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0172",
+      "group": "pitch-price",
+      "ask": "AKB1106-SY 的到岸价是多少？",
+      "frames": [
+        "1882ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807650009090",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1882ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-SY 的到岸价是4971元。",
+      "firstAnswerMs": 1884,
+      "ttsBeginMs": 1882,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0173",
+      "group": "pitch-price",
+      "ask": "AKB1106-Y 的建议成交价是多少？",
+      "frames": [
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807777804289",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1106-Y的建议成交价是4599元。",
+      "firstAnswerMs": 1781,
+      "ttsBeginMs": 1781,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0174",
+      "group": "pitch-price",
+      "ask": "AKB1106-Y 的到岸价是多少？",
+      "frames": [
+        "1741ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807884890112",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1741ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-Y的到岸价是6332元。",
+      "firstAnswerMs": 1741,
+      "ttsBeginMs": 1741,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0175",
+      "group": "pitch-price",
+      "ask": "AKB1332-P 的建议成交价是多少？",
+      "frames": [
+        "2505ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166807995908097",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2505ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1332-P 的建议成交价是7999元。该型号作为2025年下半年高端款主推产品，旨在抢占市场份额。",
+      "firstAnswerMs": 2510,
+      "ttsBeginMs": 2505,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0176",
+      "group": "pitch-price",
+      "ask": "AKB1332-P 的到岸价是多少？",
+      "frames": [
+        "2156ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808119771136",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2156ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1332-P的到岸价是9962元。",
+      "firstAnswerMs": 2157,
+      "ttsBeginMs": 2156,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0177",
+      "group": "pitch-price",
+      "ask": "AB1030-S 的建议成交价是多少？",
+      "frames": [
+        "1808ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808238522368",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1808ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1030-S的建议成交价是1799元。",
+      "firstAnswerMs": 1808,
+      "ttsBeginMs": 1808,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0178",
+      "group": "pitch-price",
+      "ask": "AB1030-S 的到岸价是多少？",
+      "frames": [
+        "2006ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808355962881",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2006ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1030-S的到岸价是3146元。",
+      "firstAnswerMs": 2008,
+      "ttsBeginMs": 2006,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0179",
+      "group": "pitch-price",
+      "ask": "AB1030-U 的建议成交价是多少？",
+      "frames": [
+        "1745ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808482447360",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1745ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1030-U 的建议成交价是2799元。",
+      "firstAnswerMs": 1748,
+      "ttsBeginMs": 1745,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0180",
+      "group": "pitch-price",
+      "ask": "AB1030-U 的到岸价是多少？",
+      "frames": [
+        "1714ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808599887872",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1714ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1030-U 的到岸价是 4110 元。",
+      "firstAnswerMs": 1719,
+      "ttsBeginMs": 1714,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0181",
+      "group": "pitch-price",
+      "ask": "AB1035-AY 的建议成交价是多少？",
+      "frames": [
+        "2053ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808700551168",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2053ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1035-AY的建议成交价是2499元。",
+      "firstAnswerMs": 2053,
+      "ttsBeginMs": 2053,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0182",
+      "group": "pitch-price",
+      "ask": "AB1035-AY 的到岸价是多少？",
+      "frames": [
+        "1780ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808834768896",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1780ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1035-AY的到岸价是3911元。",
+      "firstAnswerMs": 1780,
+      "ttsBeginMs": 1780,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0183",
+      "group": "pitch-price",
+      "ask": "AB1035-PY 的建议成交价是多少？",
+      "frames": [
+        "1859ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166808935432197",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1859ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1035-PY的建议成交价是3299元。",
+      "firstAnswerMs": 1859,
+      "ttsBeginMs": 1859,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0184",
+      "group": "pitch-price",
+      "ask": "AB1035-PY 的到岸价是多少？",
+      "frames": [
+        "1841ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809052872705",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1841ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1035-PY的到岸价是4589元。",
+      "firstAnswerMs": 1841,
+      "ttsBeginMs": 1841,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0185",
+      "group": "pitch-price",
+      "ask": "AB1037-S 的建议成交价是多少？",
+      "frames": [
+        "1615ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809159958528",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1615ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1615,
+      "ttsBeginMs": 1615,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0186",
+      "group": "pitch-price",
+      "ask": "AB1037-S 的标准价格是多少？",
+      "frames": [
+        "1593ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809287753728",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1593ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1593,
+      "ttsBeginMs": 1593,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0187",
+      "group": "pitch-price",
+      "ask": "AB1038 的建议成交价是多少？",
+      "frames": [
+        "1719ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809388417027",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1719ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1038（i20）的建议成交价是1999元。",
+      "firstAnswerMs": 1719,
+      "ttsBeginMs": 1719,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0188",
+      "group": "pitch-price",
+      "ask": "AB1038 的标准价格是多少？",
+      "frames": [
+        "1960ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809496813568",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1960ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1038（i20）的标准价格是2996元。",
+      "firstAnswerMs": 1960,
+      "ttsBeginMs": 1960,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0189",
+      "group": "pitch-price",
+      "ask": "AB1039-P 的建议成交价是多少？",
+      "frames": [
+        "1776ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809623298048",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1776ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1778,
+      "ttsBeginMs": 1776,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0190",
+      "group": "pitch-price",
+      "ask": "AB1039-P 的标准价格是多少？",
+      "frames": [
+        "1691ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809740738560",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1691ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1691,
+      "ttsBeginMs": 1691,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0191",
+      "group": "pitch-spec",
+      "ask": "AB1036-C 的产品尺寸是多少？",
+      "frames": [
+        "2175ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809858179073",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2175ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C 的产品尺寸为 712mm*394mm*456mm M/L。",
+      "firstAnswerMs": 2175,
+      "ttsBeginMs": 2175,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0192",
+      "group": "pitch-spec",
+      "ask": "AB1036-C 的防水等级是多少？",
+      "frames": [
+        "1785ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166809975619584",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1785ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-C的防水等级是IPX4。",
+      "firstAnswerMs": 1786,
+      "ttsBeginMs": 1785,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0193",
+      "group": "pitch-spec",
+      "ask": "AB1036-SC 的产品尺寸是多少？",
+      "frames": [
+        "1960ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810082705408",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1960ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "产品尺寸为712mm*394mm*456mm M/L。",
+      "firstAnswerMs": 1960,
+      "ttsBeginMs": 1960,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0194",
+      "group": "pitch-spec",
+      "ask": "AB1036-SC 的安装方式是多少？",
+      "frames": [
+        "1768ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810210500608",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1768ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1036-SC 的安装方式是落地式。说明书未记载其他安装方式。",
+      "firstAnswerMs": 1768,
+      "ttsBeginMs": 1768,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0195",
+      "group": "pitch-spec",
+      "ask": "AF6033-S 的产品尺寸是多少？",
+      "frames": [
+        "2020ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810311163905",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2020ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6033-S 的产品尺寸是 700mm*390mm*459mm。",
+      "firstAnswerMs": 2020,
+      "ttsBeginMs": 2020,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0196",
+      "group": "pitch-spec",
+      "ask": "AF6033-S 的水效等级是多少？",
+      "frames": [
+        "1765ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810428604417",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1765ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6033-S 的水效等级是二级水效。",
+      "firstAnswerMs": 1765,
+      "ttsBeginMs": 1765,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0197",
+      "group": "pitch-spec",
+      "ask": "AFK7106-U2 的产品尺寸是多少？",
+      "frames": [
+        "2515ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810535690240",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2515ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7106-U2 产品尺寸为 680mm*410mm*475mm M/L。",
+      "firstAnswerMs": 2517,
+      "ttsBeginMs": 2515,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0198",
+      "group": "pitch-spec",
+      "ask": "AFK7106-U2 的冲水平台是多少？",
+      "frames": [
+        "1851ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810680262656",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1851ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7106-U2 的冲水平台是 Naturally。它采用喷射口电磁阀助冲，实现 360°强力漩冲。\n\n说明书未记载其他品牌或型号的具体冲水平台信息。",
+      "firstAnswerMs": 1851,
+      "ttsBeginMs": 1851,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0199",
+      "group": "pitch-spec",
+      "ask": "AKB1101-U 的产品尺寸是多少？",
+      "frames": [
+        "1743ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810797703168",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1743ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "长707、宽414、高470。\n\n说明书未记载",
+      "firstAnswerMs": 1743,
+      "ttsBeginMs": 1743,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0200",
+      "group": "pitch-spec",
+      "ask": "AKB1101-U 的清洗水压是多少？",
+      "frames": [
+        "1923ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166810906099712",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1923ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1101-U的清洗水压为静压0.10-0.75MPa。说明书未记载其他数值。",
+      "firstAnswerMs": 1923,
+      "ttsBeginMs": 1923,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0201",
+      "group": "pitch-spec",
+      "ask": "AKB1197-U5 的产品尺寸是多少？",
+      "frames": [
+        "1929ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811032584193",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1929ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1197-U5的产品尺寸为680mm*410mm*475mm。",
+      "firstAnswerMs": 1929,
+      "ttsBeginMs": 1929,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0202",
+      "group": "pitch-spec",
+      "ask": "AKB1197-U5 的供水压力是多少？",
+      "frames": [
+        "1629ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811150024706",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1629ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1197-U5的供水压力为静态：0.2-0.75MPa。",
+      "firstAnswerMs": 1629,
+      "ttsBeginMs": 1629,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0203",
+      "group": "pitch-spec",
+      "ask": "AKX1003-A 的产品尺寸是多少？",
+      "frames": [
+        "1990ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811241644034",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1990ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "产品尺寸为704mm*413mm*474mm M/L。",
+      "firstAnswerMs": 1991,
+      "ttsBeginMs": 1990,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0204",
+      "group": "pitch-spec",
+      "ask": "AKX1003-A 的进水温度是多少？",
+      "frames": [
+        "1723ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811368128516",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1723ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKX1003-A的进水温度范围是1℃~30℃。说明书未记载其他内容。",
+      "firstAnswerMs": 1732,
+      "ttsBeginMs": 1723,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0205",
+      "group": "pitch-spec",
+      "ask": "AX1233-S 的产品尺寸是多少？",
+      "frames": [
+        "1886ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811476525056",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1886ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AX1233-S 的产品尺寸为700mm*390mm*459mm M/L。",
+      "firstAnswerMs": 1886,
+      "ttsBeginMs": 1886,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0206",
+      "group": "pitch-spec",
+      "ask": "AX1233-S 的额定电压/频率是多少？",
+      "frames": [
+        "1884ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811593965568",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1884ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AX1233-S 的额定电压/频率是 220V 50Hz。",
+      "firstAnswerMs": 1887,
+      "ttsBeginMs": 1884,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0207",
+      "group": "pitch-spec",
+      "ask": "AX1236 的额定电压是多少？",
+      "frames": [
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811710095361",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1958ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AX1236 的额定电压是 220V 50Hz。",
+      "firstAnswerMs": 1958,
+      "ttsBeginMs": 1958,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0208",
+      "group": "pitch-spec",
+      "ask": "AKB1317-P 的产品尺寸是多少？",
+      "frames": [
+        "1763ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811837890560",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1763ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1317-P 的产品尺寸为长713mm、宽410mm、高482mm。这是落地式安装方式的尺寸数据。",
+      "firstAnswerMs": 1764,
+      "ttsBeginMs": 1763,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0209",
+      "group": "pitch-spec",
+      "ask": "AKB1317-P 的防水等级是多少？",
+      "frames": [
+        "1694ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166811955331072",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1694ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1317-P的防水等级是IPX4。这是基于产品资料中的明确记载。",
+      "firstAnswerMs": 1698,
+      "ttsBeginMs": 1694,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0210",
+      "group": "pitch-spec",
+      "ask": "AKB1326 的产品尺寸是多少？",
+      "frames": [
+        "1700ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812045639683",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1700ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1326（P20）产品尺寸为701mm*392mm*492mm。",
+      "firstAnswerMs": 1700,
+      "ttsBeginMs": 1700,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0211",
+      "group": "pitch-spec",
+      "ask": "AKB1326 的安装方式是多少？",
+      "frames": [
+        "1571ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812173434880",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1571ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1572,
+      "ttsBeginMs": 1571,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0212",
+      "group": "pitch-spec",
+      "ask": "AFK7111-S 的产品尺寸是多少？",
+      "frames": [
+        "1654ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812280520704",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1654ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7111-S外观尺寸为长706mm、宽404mm、高478mm。座圈长410mm、宽365mm，座圈内径长300mm、宽210mm。",
+      "firstAnswerMs": 2673,
+      "ttsBeginMs": 1654,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0213",
+      "group": "pitch-spec",
+      "ask": "AFK7111-S 的水效等级是多少？",
+      "frames": [
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812414738433",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1863ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7111-S 的水效等级是一级水效。",
+      "firstAnswerMs": 1863,
+      "ttsBeginMs": 1863,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0214",
+      "group": "pitch-spec",
+      "ask": "AF6023-S 的产品尺寸是多少？",
+      "frames": [
+        "1725ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812532178945",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1725ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "外观尺寸为长712mm、宽393mm、高473mm；座圈尺寸长410mm、宽365mm。",
+      "firstAnswerMs": 1726,
+      "ttsBeginMs": 1725,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0215",
+      "group": "pitch-spec",
+      "ask": "AF6023-S 的冲水平台是多少？",
+      "frames": [
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812632842243",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6023-S的冲水平台是泵冲（60W）。",
+      "firstAnswerMs": 1789,
+      "ttsBeginMs": 1789,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0216",
+      "group": "pitch-spec",
+      "ask": "AF6030-S 的产品尺寸是多少？",
+      "frames": [
+        "1830ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812750282752",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1830ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030-S 的产品尺寸是701*392*465mm。",
+      "firstAnswerMs": 1830,
+      "ttsBeginMs": 1830,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0217",
+      "group": "pitch-spec",
+      "ask": "AF6030-S 的供水压力是多少？",
+      "frames": [
+        "3101ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166812867723264",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "3101ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030-S的供水压力静态为0.02-0.75MPa。该数据来源于产品推介资料。",
+      "firstAnswerMs": 3107,
+      "ttsBeginMs": 3101,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0218",
+      "group": "pitch-spec",
+      "ask": "AF6030 的产品尺寸是多少？",
+      "frames": [
+        "1840ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813001940992",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1840ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030的产品尺寸是701*392*465mm M/L。",
+      "firstAnswerMs": 1845,
+      "ttsBeginMs": 1840,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0219",
+      "group": "pitch-spec",
+      "ask": "AF6030 的额定电压是多少？",
+      "frames": [
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813129736192",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1781ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6030的额定电压是220V 50Hz。",
+      "firstAnswerMs": 1782,
+      "ttsBeginMs": 1781,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0220",
+      "group": "pitch-spec",
+      "ask": "AFK7132-P 的产品尺寸是多少？",
+      "frames": [
+        "2031ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813247176704",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2031ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AFK7132-P产品尺寸为679mm*381mm*477mm。",
+      "firstAnswerMs": 2031,
+      "ttsBeginMs": 2031,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0221",
+      "group": "pitch-spec",
+      "ask": "AFK7132-P 的防水等级是多少？",
+      "frames": [
+        "1777ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813364617216",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1777ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7132-P的防水等级是IPX4。",
+      "firstAnswerMs": 1777,
+      "ttsBeginMs": 1777,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0222",
+      "group": "pitch-spec",
+      "ask": "AF6025-A 的产品尺寸是多少？",
+      "frames": [
+        "2471ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813465280513",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2471ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6025-A的产品尺寸为679mm*381mm*477mm（M/L）。",
+      "firstAnswerMs": 2471,
+      "ttsBeginMs": 2471,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0223",
+      "group": "pitch-spec",
+      "ask": "AF6025-A 的安装方式是多少？",
+      "frames": [
+        "1776ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813590454273",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1776ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AF6025-A 的安装方式是落地式。",
+      "firstAnswerMs": 1777,
+      "ttsBeginMs": 1776,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0224",
+      "group": "pitch-spec",
+      "ask": "AKB1052-PH 的产品尺寸是多少？",
+      "frames": [
+        "1942ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813707894784",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1942ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1052-PH产品尺寸为长604*宽394*高469mm（M/L）。若需搭配铁架，自立式半铁架尺寸为L425*W60*H（356-526），非自立式半铁架尺寸为L510*W（165-200）*H（340-540）。",
+      "firstAnswerMs": 3013,
+      "ttsBeginMs": 1942,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0225",
+      "group": "pitch-spec",
+      "ask": "AKB1052-PH 的水效等级是多少？",
+      "frames": [
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813842112513",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1668ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1052-PH的水效等级是二级水效。平均用水量为5L。",
+      "firstAnswerMs": 1669,
+      "ttsBeginMs": 1668,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0226",
+      "group": "pitch-spec",
+      "ask": "AKB1052-SH 的产品尺寸是多少？",
+      "frames": [
+        "1792ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166813942775810",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1792ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1052-SH 的产品尺寸为长604*宽394*高469mm。",
+      "firstAnswerMs": 1792,
+      "ttsBeginMs": 1792,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0227",
+      "group": "pitch-spec",
+      "ask": "AKB1052-SH 的冲水平台是多少？",
+      "frames": [
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814069260289",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1814ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1814,
+      "ttsBeginMs": 1814,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0228",
+      "group": "pitch-spec",
+      "ask": "AFK7131-S 的产品尺寸是多少？",
+      "frames": [
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814186700800",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7131-S 的产品尺寸为682mm*383mm*480mm。说明书未记载其他具体尺寸信息。",
+      "firstAnswerMs": 1789,
+      "ttsBeginMs": 1789,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0229",
+      "group": "pitch-spec",
+      "ask": "AFK7131-S 的清洗水压是多少？",
+      "frames": [
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814287364096",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1789ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AFK7131-S的清洗水压为静压0.10-0.75MPa。说明书未记载其他具体数值。",
+      "firstAnswerMs": 1789,
+      "ttsBeginMs": 1789,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0230",
+      "group": "pitch-spec",
+      "ask": "AKB1131-S 的产品尺寸是多少？",
+      "frames": [
+        "1673ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814394449921",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1673ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1677,
+      "ttsBeginMs": 1673,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0231",
+      "group": "pitch-spec",
+      "ask": "AKB1131-S 的冲水水压是多少？",
+      "frames": [
+        "1718ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814522245120",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1718ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1718,
+      "ttsBeginMs": 1718,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0232",
+      "group": "pitch-spec",
+      "ask": "AKB1051-UH 的产品尺寸是多少？",
+      "frames": [
+        "1582ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814639685633",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1582ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1582,
+      "ttsBeginMs": 1582,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0233",
+      "group": "pitch-spec",
+      "ask": "AKB1051-UH 的供水压力是多少？",
+      "frames": [
+        "1854ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814731304961",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1854ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1856,
+      "ttsBeginMs": 1854,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0234",
+      "group": "pitch-spec",
+      "ask": "AKB1325-P 的产品尺寸是多少？",
+      "frames": [
+        "2146ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814848745475",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2146ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1325-P 的产品尺寸为701mm*392mm*400mm（M/L）。",
+      "firstAnswerMs": 2148,
+      "ttsBeginMs": 2146,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0235",
+      "group": "pitch-spec",
+      "ask": "AKB1325-P 的进水温度是多少？",
+      "frames": [
+        "1687ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166814992007170",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1687ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1687,
+      "ttsBeginMs": 1687,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0236",
+      "group": "pitch-spec",
+      "ask": "AKB1122-S 的产品尺寸是多少？",
+      "frames": [
+        "1762ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815109447680",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1762ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1762,
+      "ttsBeginMs": 1762,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0237",
+      "group": "pitch-spec",
+      "ask": "AKB1122-S 的出水温度范围是多少？",
+      "frames": [
+        "925ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815217844225",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "[E]:[VOICE_COMING]",
+        "[Q]:小美满",
+        "925ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 925,
+      "ttsBeginMs": 925,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0238",
+      "group": "pitch-spec",
+      "ask": "AKB1122 的产品尺寸是多少？",
+      "frames": [
+        "1967ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815327551488",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1967ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1122（A20）的外观尺寸为长706mm、宽406mm、高486mm。请注意，基础参数表及说明书中另有625mm*390mm*510mm的数据，请以说明书为准。",
+      "firstAnswerMs": 1968,
+      "ttsBeginMs": 1967,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0239",
+      "group": "pitch-spec",
+      "ask": "AKB1122 的烘干温度控制是多少？",
+      "frames": [
+        "2048ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815444992001",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2048ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1122 的烘干温度控制范围是关约35-65℃，支持5档调节。",
+      "firstAnswerMs": 2053,
+      "ttsBeginMs": 2048,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0240",
+      "group": "pitch-spec",
+      "ask": "AKB1335-P 的产品尺寸是多少？",
+      "frames": [
+        "1891ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815579209728",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1891ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1335-P外观尺寸为长686mm、宽401mm、高512mm。座圈内径长320mm、宽205mm。",
+      "firstAnswerMs": 2899,
+      "ttsBeginMs": 1891,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0241",
+      "group": "pitch-spec",
+      "ask": "AKB1335-P 的额定电压是多少？",
+      "frames": [
+        "1837ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815696650240",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1837ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "额定电压是220V 50Hz。这是产品基础配置中的参数。",
+      "firstAnswerMs": 1838,
+      "ttsBeginMs": 1837,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0242",
+      "group": "pitch-spec",
+      "ask": "AKB1132-P 的产品尺寸是多少？",
+      "frames": [
+        "2064ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815805046784",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2064ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载",
+      "firstAnswerMs": 2064,
+      "ttsBeginMs": 2064,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0243",
+      "group": "pitch-spec",
+      "ask": "AKB1132-P 的防水等级是多少？",
+      "frames": [
+        "1529ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166815939264512",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1529ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1533,
+      "ttsBeginMs": 1529,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0244",
+      "group": "pitch-spec",
+      "ask": "AKB1318-P 的产品尺寸是多少？",
+      "frames": [
+        "1825ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816048971776",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1825ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1318-P（P35）外观尺寸为长702、宽395、高478。座圈长407、宽363，后盖距离205；座圈内径长314、宽207。",
+      "firstAnswerMs": 2822,
+      "ttsBeginMs": 1825,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0245",
+      "group": "pitch-spec",
+      "ask": "AKB1318-P 的安装方式是多少？",
+      "frames": [
+        "1942ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816174145538",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1942ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1942,
+      "ttsBeginMs": 1942,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0246",
+      "group": "pitch-spec",
+      "ask": "AKB1357 的产品尺寸是多少？",
+      "frames": [
+        "1505ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816291586048",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1505ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1505,
+      "ttsBeginMs": 1505,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0247",
+      "group": "pitch-spec",
+      "ask": "AKB1357 的水效等级是多少？",
+      "frames": [
+        "1745ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816409026562",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1745ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1357（P70）的水效等级是一级水效。",
+      "firstAnswerMs": 1745,
+      "ttsBeginMs": 1745,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0248",
+      "group": "pitch-spec",
+      "ask": "AB1032-S 的产品尺寸是多少？",
+      "frames": [
+        "1518ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816526467072",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1518ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1518,
+      "ttsBeginMs": 1518,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0249",
+      "group": "pitch-spec",
+      "ask": "AB1032-S 的冲水平台是多少？",
+      "frames": [
+        "1448ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816642596865",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1448ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1448,
+      "ttsBeginMs": 1448,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0250",
+      "group": "pitch-spec",
+      "ask": "AKB1315-PY 的产品尺寸是多少？",
+      "frames": [
+        "2099ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816743260160",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2099ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1315-PY的产品尺寸是710mm*392mm*492mm M/L。",
+      "firstAnswerMs": 2099,
+      "ttsBeginMs": 2099,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0251",
+      "group": "pitch-spec",
+      "ask": "AKB1315-PY 的清洗水压范围是多少？",
+      "frames": [
+        "2441ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816871055363",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2441ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1315-PY的清洗水压范围是静压0.10-0.75MPa。",
+      "firstAnswerMs": 2441,
+      "ttsBeginMs": 2441,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0252",
+      "group": "pitch-spec",
+      "ask": "AKB1106-SY 的产品尺寸是多少？",
+      "frames": [
+        "1739ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166816994918400",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1739ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-SY 产品尺寸为长712mm、宽394mm、高456mm。座圈宽度最宽处110mm、最窄处55mm。",
+      "firstAnswerMs": 1741,
+      "ttsBeginMs": 1739,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0253",
+      "group": "pitch-spec",
+      "ask": "AKB1106-SY 的冲水水压范围是多少？",
+      "frames": [
+        "1764ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817113669633",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1764ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-SY的冲水水压范围是静压0.02-0.75MPa。",
+      "firstAnswerMs": 1764,
+      "ttsBeginMs": 1764,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0254",
+      "group": "pitch-spec",
+      "ask": "AKB1106-Y 的产品尺寸是多少？",
+      "frames": [
+        "3881ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817229799424",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "3881ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-Y 产品尺寸为长712mm、宽394mm、高456mm。座圈最宽处110mm、最窄处55mm，座圈内径长300mm、宽215mm。",
+      "firstAnswerMs": 3881,
+      "ttsBeginMs": 3881,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0255",
+      "group": "pitch-spec",
+      "ask": "AKB1106-Y 的进水温度是多少？",
+      "frames": [
+        "1968ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817382105088",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1968ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AKB1106-Y的进水温度范围是1℃~30℃。这是该型号产品的基础参数之一。",
+      "firstAnswerMs": 1971,
+      "ttsBeginMs": 1968,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0256",
+      "group": "pitch-spec",
+      "ask": "AKB1332-P 的产品尺寸是多少？",
+      "frames": [
+        "2095ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817498234880",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2095ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1332-P的外观尺寸为长680、宽400、高510。座圈尺寸为长380、宽350，后盖距离75。",
+      "firstAnswerMs": 2095,
+      "ttsBeginMs": 2095,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0257",
+      "group": "pitch-spec",
+      "ask": "AKB1332-P 的出水温度范围是多少？",
+      "frames": [
+        "1961ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817616986112",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1961ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "出水温度范围是关/约32-38℃，支持5档调节。",
+      "firstAnswerMs": 1961,
+      "ttsBeginMs": 1961,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0258",
+      "group": "pitch-spec",
+      "ask": "AB1030-S 的产品尺寸是多少？",
+      "frames": [
+        "1871ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817751203840",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1871ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1030-S 的产品尺寸为 701*392*465mm（M/L）。该尺寸基于落地式安装方式。",
+      "firstAnswerMs": 1871,
+      "ttsBeginMs": 1871,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0259",
+      "group": "pitch-spec",
+      "ask": "AB1030-S 的额定电压是多少？",
+      "frames": [
+        "1829ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817867333633",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1829ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1832,
+      "ttsBeginMs": 1829,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0260",
+      "group": "pitch-spec",
+      "ask": "AB1030-U 的产品尺寸是多少？",
+      "frames": [
+        "1871ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166817984774146",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1871ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1030-U的产品尺寸为701*392*465mm。",
+      "firstAnswerMs": 1871,
+      "ttsBeginMs": 1871,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0261",
+      "group": "pitch-spec",
+      "ask": "AB1030-U 的防水等级是多少？",
+      "frames": [
+        "2021ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818102214656",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2021ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1030-U的防水等级是IPX4。",
+      "firstAnswerMs": 2027,
+      "ttsBeginMs": 2021,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0262",
+      "group": "pitch-spec",
+      "ask": "AB1037-S 的产品尺寸是多少？",
+      "frames": [
+        "1801ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818219655168",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1801ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1804,
+      "ttsBeginMs": 1801,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0263",
+      "group": "pitch-spec",
+      "ask": "AB1037-S 的安装方式是多少？",
+      "frames": [
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818337095681",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1748ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 1748,
+      "ttsBeginMs": 1748,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0264",
+      "group": "pitch-spec",
+      "ask": "AB1038 的产品尺寸是多少？",
+      "frames": [
+        "2140ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818454536192",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2140ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1038 的外形尺寸标称值为 679 / 381 / 477 / 400 毫米，坑距有 305 毫米和 400 毫米两种可选。具体标注含义以原文尺寸图为准。",
+      "firstAnswerMs": 2140,
+      "ttsBeginMs": 2140,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0265",
+      "group": "pitch-spec",
+      "ask": "AB1038 的水效等级是多少？",
+      "frames": [
+        "1915ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818571976704",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1915ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "AB1038的水效等级是一级水效。标注用水量及水效等级依据GB38448标准。",
+      "firstAnswerMs": 1915,
+      "ttsBeginMs": 1915,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0266",
+      "group": "pitch-spec",
+      "ask": "AB1039-P 的产品尺寸是多少？",
+      "frames": [
+        "1905ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818690727936",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1905ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AB1039-P的外形尺寸标称值为682/383/480/395毫米。具体部位请参考说明书中的尺寸图。",
+      "firstAnswerMs": 1905,
+      "ttsBeginMs": 1905,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "V4-0267",
+      "group": "pitch-spec",
+      "ask": "AB1039-P 的冲水平台是多少？",
+      "frames": [
+        "2527ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166818806857728",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "2527ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "说明书未记载。",
+      "firstAnswerMs": 2527,
+      "ttsBeginMs": 2527,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

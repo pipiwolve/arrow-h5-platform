@@ -1,0 +1,183 @@
+{
+  "tag": "appA-v49-kbv47",
+  "appid": "appsk93a6bsmq4u",
+  "mode": "live",
+  "rag": true,
+  "ragCfg": [
+    {
+      "id": "productKb",
+      "kbIds": [
+        "kbsmprb3w408mka",
+        "kbsmpwt0h6ujmzc",
+        "kbsmpx80ub5ibva",
+        "kbsjskpekffyrjs"
+      ],
+      "recall": {
+        "topK": 3
+      }
+    }
+  ],
+  "cfgRawBytes": 1205,
+  "urlLen": 2351,
+  "at": "2026-12-25T07:49:51.448Z",
+  "count": 13,
+  "firstMsP50": 2388,
+  "results": [
+    {
+      "id": "G01",
+      "group": "1036-phrasing",
+      "say": "1036介绍一下",
+      "a": "AB1036-C是箭牌轻智能座便器，于2025年3月31日上市。它采用双泵涡轮增压技术，无惧低压，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1798,
+      "doneMs": 6482,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G02",
+      "group": "1036-phrasing",
+      "say": "介绍一下1036产品",
+      "a": "AB1036-C是箭牌轻智能座便器，于2025年3月31日上市。它采用双泵涡轮增压技术，无惧低压，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1599,
+      "doneMs": 6368,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G03",
+      "group": "1036-phrasing",
+      "say": "1036是啥产品",
+      "a": "1036指的是箭牌AB1036-C轻智能座便器，于2025年3月31日上市。它主打双泵涡轮增压技术，无惧低压，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1821,
+      "doneMs": 7025,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G04",
+      "group": "1036-phrasing",
+      "say": "1036是啥产品",
+      "a": "1036指的是箭牌AB1036-C轻智能座便器，于2025年3月31日上市。它主打双泵涡轮增压技术，无惧低压，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 3103,
+      "doneMs": 7919,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G05",
+      "group": "1036-phrasing",
+      "say": "1036是什么",
+      "a": "1036指的是箭牌AB1036-C轻智能座便器，于2025年3月31日上市。它主打双泵涡轮增压技术，无惧低压，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1811,
+      "doneMs": 6746,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G06",
+      "group": "1036-phrasing",
+      "say": "AB1036-C是什么产品",
+      "a": "AB1036-C是箭牌轻智能座便器，主销型号为AB1036-CM和AB1036-CL。它于2025年3月31日上市，具备双泵涡轮增压功能，无惧水压低，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2548,
+      "doneMs": 7341,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G07",
+      "group": "1036-phrasing",
+      "say": "AB1036-C介绍一下",
+      "a": "AB1036-C是箭牌轻智能座便器，主销型号为AB1036-CM和AB1036-CL。它于2025年3月31日上市，具备双泵涡轮增压功能，无惧水压低，冲刷强劲。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2622,
+      "doneMs": 7803,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G13",
+      "group": "1036-phrasing",
+      "say": "1036有啥功能",
+      "a": "说明书未记载。请先告诉我具体型号，比如箭牌AKB1357、法恩莎FLM0814S或安华NiL125。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2440,
+      "doneMs": 7205,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G14",
+      "group": "1036-phrasing",
+      "say": "1036怎么样",
+      "a": "说明书未记载。请先告诉我具体型号，比如箭牌AKB1357、法恩莎FLM0814S或安华NiL125。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2849,
+      "doneMs": 7527,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G15",
+      "group": "1036-phrasing",
+      "say": "AB1036C是什么",
+      "a": "AB1036-C是箭牌轻智能座便器，主打双泵涡轮增压和无惧水压的强劲冲刷功能。它提供舒适的多档可调座温，适合全家四季使用。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2760,
+      "doneMs": 7476,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G28",
+      "group": "other-models",
+      "say": "1325介绍一下",
+      "a": "说明书未记载。请先告诉我具体型号，比如箭牌AKB1357、法恩莎FLM0814S或安华NiL125。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2388,
+      "doneMs": 8223,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G29",
+      "group": "kb-general",
+      "say": "箭牌智能马桶怎么保养",
+      "a": "说明书未记载具体保养方法，建议您查看产品说明书或联系官方客服获取指导。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1544,
+      "doneMs": 6241,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "G30",
+      "group": "kb-general",
+      "say": "智能马桶怎么清洁",
+      "a": "说明书未记载具体清洁方法，建议您查看产品说明书或联系官方客服获取指导。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1473,
+      "doneMs": 6178,
+      "timedOut": false,
+      "note": "silence"
+    }
+  ]
+}

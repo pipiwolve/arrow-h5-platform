@@ -1,0 +1,160 @@
+{
+  "appid": "appsj9ix04c8f57",
+  "devid": "DEVID-ARROW-H5-0001",
+  "cfg": {
+    "rag": true,
+    "kb": [
+      "kbsmpwszbbrb2rp",
+      "kbsmpwt0h6ujmzc",
+      "kbsmpx80ub5ibva",
+      "kbsjskpekffyrjs"
+    ],
+    "topk": 10,
+    "vars": true,
+    "disable": true
+  },
+  "ranAt": "2026-12-25T07:05:15.716Z",
+  "total": 5,
+  "results": [
+    {
+      "id": "D01",
+      "group": "debug",
+      "ask": "1036介绍一下",
+      "frames": [
+        "1716ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166730895556608",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1716ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1039-P（i30） 的「产品视图」介绍是什么？\nA：箭牌AB1039-P（i30）产品推介资料（第16页）：i30产品视图。",
+      "firstAnswerMs": 2717,
+      "ttsBeginMs": 1716,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D02",
+      "group": "debug",
+      "ask": "1036是什么",
+      "frames": [
+        "1602ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166731029774336",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1602ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1036-C 是什么产品？\nA：箭牌轻智能座便器。主销型号：AB1036-CM / AB1036-CL。上市通知：双泵涡轮增压，双倍动能，无惧低压，强劲冲刷。上市时间：2025年3月31日。\n\nQ：AB1036-C 是什么时候上市的？上市时间是多少？\nA：箭牌AB1036-C（轻智能座便器）于2025年3月31日上市推介（上市时间：2025年3月31日）。",
+      "firstAnswerMs": 3604,
+      "ttsBeginMs": 1602,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D03",
+      "group": "debug",
+      "ask": "1036有啥功能",
+      "frames": [
+        "1593ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166731163992064",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1593ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AKB1326（P20） 的「一键快捷操作」是什么？\nA：箭牌AKB1326（P20）产品推介资料（第38页·功能技术详解）：09；一键快捷操作；一键洗冲烘：落座状态下，单击臀洗/妇洗按键，产品依次启动臀洗/妇洗--冲水--烘干功能；臀洗/妇洗时，单击臀洗/妇洗按键为移动清洗开/关，化繁为简，方便快捷。多功能按键：无落座时：单击/双击--冲水；落座时：无清洗无烘干时单击为烘干，正在清洗或者烘干时单击为停止，双击为冲水；长按多功能键3秒开/关自动冲水功能；AKB1326 功能技术。\n\nQ：AKB1326（P20） 的「落座润瓷」是什么？\nA：箭牌AKB1326（P20）产品推介资料（第39页·功能技术详解）：10；落座润瓷；系统检测到有人落座时，坐便器内壁自动出水洗刷润湿陶瓷，污物浮在釉面上难以粘附，更易冲洗干净。长按遥控器“喷枪清洁”按键进行开关自动润瓷功能，功能开响一声，功能关响两声；AKB1326 功能技术。\n\n[2] Q：AKB1106-Y 的「按键操作」是什么？\nA：箭牌AKB1106-Y产品推介资料（第39页·功能技术详解）：AKB1106-Y 其他卖点；01；按键操作；1、座温按键：按下“座温”键可切换座圈温度档位，座温共分为5档调节和关闭档；设置关闭档：提示音响两声，其它档位：提示音响一声。2、冲水按键：短按此按键执行一次冲水功能(大冲)；离座状态下，长按此按键约3秒开启/关闭灵动智慧冲功能（即大小冲识别功能）；落座状态下，长按此按键约3秒开启/关闭离座自动冲水功能；PS：灵动智慧冲功能执行以离座自动冲水功能开启为前提。",
+      "firstAnswerMs": 7600,
+      "ttsBeginMs": 1593,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D04",
+      "group": "debug",
+      "ask": "1325介绍一下",
+      "frames": [
+        "1951ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166731382095872",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1951ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "箭牌AKB1325-P（P50）产品推介资料（第5页·产品概况）：红点设计奖；秉承极简主义设计理念，巧妙融合“新包豪斯”几何美学与前沿智能科技，通过简约的几何线条和优雅的造型，打造宁静舒适的卫浴环境。独特的\"Dynamic Intelligent Flush\"交互设计，将灯光、声音、触觉等感官元素融为一体，提供直觉式的交互体验，创造全新感官享受，斩获2025年德国红点设计大奖。",
+      "firstAnswerMs": 2955,
+      "ttsBeginMs": 1951,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    },
+    {
+      "id": "D05",
+      "group": "debug",
+      "ask": "介绍一下1036产品",
+      "frames": [
+        "1681ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "tags": [],
+      "functions": [],
+      "functionCalls": [],
+      "events": [
+        "[E]:[AGENTID]:3166731516313600",
+        "[S]:[AGW]:[Version]:1.0.10-3e22ca0",
+        "[S]:[COMING]:ChatAgent-1.5.39-0e3dda4",
+        "[E]:[MEDIA]:[READY]:1",
+        "1681ms [E]:[TTS_BEGIN_SPEAKING]"
+      ],
+      "answer": "1] Q：AB1039-P（i30） 的「产品视图」介绍是什么？\nA：箭牌AB1039-P（i30）产品推介资料（第16页）：i30产品视图。",
+      "firstAnswerMs": 2704,
+      "ttsBeginMs": 1681,
+      "tagMs": null,
+      "done": true,
+      "lic": [
+        "[E]:[LIC]:[MUST]:Must license this device!",
+        "[E]:[LIC]:[RES]:[PASS]:"
+      ],
+      "reason": "finalA"
+    }
+  ]
+}

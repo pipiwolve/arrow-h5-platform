@@ -1,0 +1,19 @@
+{
+ "cases": [
+  {
+   "id": "F04b",
+   "group": "debug",
+   "ask": "1036有什么功能"
+  },
+  {
+   "id": "F07b",
+   "group": "debug",
+   "ask": "1325介绍一下"
+  },
+  {
+   "id": "F09",
+   "group": "debug",
+   "ask": "AKB1325-P介绍一下"
+  }
+ ]
+}

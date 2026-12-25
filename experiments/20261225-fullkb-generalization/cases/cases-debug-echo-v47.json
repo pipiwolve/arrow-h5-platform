@@ -1,0 +1,44 @@
+{
+ "cases": [
+  {
+   "id": "F01",
+   "group": "debug",
+   "ask": "1036介绍一下"
+  },
+  {
+   "id": "F02",
+   "group": "debug",
+   "ask": "介绍一下1036产品"
+  },
+  {
+   "id": "F03",
+   "group": "debug",
+   "ask": "1036是啥产品"
+  },
+  {
+   "id": "F04",
+   "group": "debug",
+   "ask": "1036有什么功能"
+  },
+  {
+   "id": "F05",
+   "group": "debug",
+   "ask": "1036有啥功能"
+  },
+  {
+   "id": "F06",
+   "group": "debug",
+   "ask": "1036怎么样"
+  },
+  {
+   "id": "F07",
+   "group": "debug",
+   "ask": "1325介绍一下"
+  },
+  {
+   "id": "F08",
+   "group": "debug",
+   "ask": "1036是什么"
+  }
+ ]
+}
