@@ -1,0 +1,63 @@
+{
+  "tag": "appA-v50f-temp-sub3",
+  "appid": "appsk93a6bsmq4u",
+  "mode": "temp",
+  "rag": true,
+  "ragCfg": [
+    {
+      "id": "productKb",
+      "kbIds": [
+        "kbsmprb3w408mka",
+        "kbsmpwt0h6ujmzc",
+        "kbsmpx80ub5ibva",
+        "kbsjskpekffyrjs"
+      ],
+      "recall": {
+        "topK": 3
+      }
+    }
+  ],
+  "cfgRawBytes": 6216,
+  "urlLen": 16844,
+  "at": "2026-12-25T09:31:12.669Z",
+  "count": 3,
+  "firstMsP50": 1758,
+  "results": [
+    {
+      "id": "W2-01",
+      "group": "wave2",
+      "say": "我家箭牌马桶显示E8怎么办",
+      "a": "请先告诉我具体型号。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1575,
+      "doneMs": 6442,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-02",
+      "group": "wave2",
+      "say": "座温不热是怎么回事",
+      "a": "请先告诉我具体型号。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1758,
+      "doneMs": 6704,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-03",
+      "group": "wave2",
+      "say": "遥控器怎么对码",
+      "a": "请先告诉我具体型号，不同型号对码步骤可能不一样。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1883,
+      "doneMs": 6997,
+      "timedOut": false,
+      "note": "silence"
+    }
+  ]
+}

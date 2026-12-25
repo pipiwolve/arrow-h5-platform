@@ -1,0 +1,87 @@
+{
+  "tag": "appA-v50c-temp-sub5",
+  "appid": "appsk93a6bsmq4u",
+  "mode": "temp",
+  "rag": true,
+  "ragCfg": [
+    {
+      "id": "productKb",
+      "kbIds": [
+        "kbsmprb3w408mka",
+        "kbsmpwt0h6ujmzc",
+        "kbsmpx80ub5ibva",
+        "kbsjskpekffyrjs"
+      ],
+      "recall": {
+        "topK": 3
+      }
+    }
+  ],
+  "cfgRawBytes": 5974,
+  "urlLen": 16122,
+  "at": "2026-12-25T09:29:42.486Z",
+  "count": 5,
+  "firstMsP50": 2274,
+  "results": [
+    {
+      "id": "W1-08",
+      "group": "wave1",
+      "say": "安华NiL125臀洗怎么启动",
+      "a": "座圈感应到有人落座后，在停止或其他模式下按遥控器\"臀洗\"键，蜂鸣器鸣叫一声即可开始臀部移动清洗。90 秒后会自动结束，或者再次按下此键可提前停止。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2274,
+      "doneMs": 7480,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-01",
+      "group": "wave2",
+      "say": "我家箭牌马桶显示E8怎么办",
+      "a": "显示屏显示E8代表座圈温度探头超过50℃或短路，或者座圈温度探头断路。请先检查并尝试排解，若仍无法解决请联系销售单位或拨打客户服务中心电话。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1960,
+      "doneMs": 7050,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-02",
+      "group": "wave2",
+      "say": "座温不热是怎么回事",
+      "a": "座温不热可能是座圈温度探头超过50℃或短路、断路，或者是加热功能未开启。请检查设备状态，若仍无法解决请联系销售单位或拨打客户服务中心电话。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2938,
+      "doneMs": 7918,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-03",
+      "group": "wave2",
+      "say": "遥控器怎么对码",
+      "a": "对码方法是先断开产品电源，长按遥控器“停止”键直到所有提示灯闪烁后松开，再靠近产品接通电源即可。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2231,
+      "doneMs": 7542,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-25",
+      "group": "控制",
+      "say": "打开主卫马桶的座圈加热",
+      "a": "请问主卫马桶座温要调到几档？",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2478,
+      "doneMs": 7523,
+      "timedOut": false,
+      "note": "silence"
+    }
+  ]
+}

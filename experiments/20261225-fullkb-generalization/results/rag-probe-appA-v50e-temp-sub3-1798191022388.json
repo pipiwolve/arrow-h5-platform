@@ -1,0 +1,63 @@
+{
+  "tag": "appA-v50e-temp-sub3",
+  "appid": "appsk93a6bsmq4u",
+  "mode": "temp",
+  "rag": true,
+  "ragCfg": [
+    {
+      "id": "productKb",
+      "kbIds": [
+        "kbsmprb3w408mka",
+        "kbsmpwt0h6ujmzc",
+        "kbsmpx80ub5ibva",
+        "kbsjskpekffyrjs"
+      ],
+      "recall": {
+        "topK": 3
+      }
+    }
+  ],
+  "cfgRawBytes": 6040,
+  "urlLen": 16320,
+  "at": "2026-12-25T09:30:43.605Z",
+  "count": 3,
+  "firstMsP50": 1988,
+  "results": [
+    {
+      "id": "W2-01",
+      "group": "wave2",
+      "say": "我家箭牌马桶显示E8怎么办",
+      "a": "E8代表座圈温度探头超过50℃或短路，显示屏会显示E8且蜂鸣器响四声。请先按说明书方法排查，若无法解决请联系销售单位或拨打客户服务中心电话。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1988,
+      "doneMs": 6839,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-02",
+      "group": "wave2",
+      "say": "座温不热是怎么回事",
+      "a": "座温不热可能是加热管故障、电源未接通或温度设定过低。请先检查电源连接和温度设置，若问题依旧请联系售后。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 2316,
+      "doneMs": 7379,
+      "timedOut": false,
+      "note": "silence"
+    },
+    {
+      "id": "W2-03",
+      "group": "wave2",
+      "say": "遥控器怎么对码",
+      "a": "请先告诉我具体型号。",
+      "fc": null,
+      "licPass": true,
+      "firstMs": 1844,
+      "doneMs": 6963,
+      "timedOut": false,
+      "note": "silence"
+    }
+  ]
+}
